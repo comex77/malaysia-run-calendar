@@ -1,0 +1,43 @@
+name: Submit Running / Trail Event
+description: Suggest a Malaysia running, marathon, or trail event to add to wanji.my
+title: "[Event] "
+labels: ["event-submission"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Event Name
+      placeholder: "e.g. Penang Island Trail 2027"
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Event Date
+      placeholder: "e.g. 2027-08-15"
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Venue & State
+      placeholder: "e.g. Youth Park, Pulau Pinang"
+    validations:
+      required: true
+  - type: input
+    id: distances
+    attributes:
+      label: Distances
+      placeholder: "e.g. 5KM, 10KM, 21KM, 42KM"
+  - type: input
+    id: url
+    attributes:
+      label: Official Registration URL
+      placeholder: "https://..."
+    validations:
+      required: true
+  - type: input
+    id: price
+    attributes:
+      label: Starting Entry Fee (optional)
+      placeholder: "e.g. From RM 55"

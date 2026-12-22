@@ -183,8 +183,11 @@
     "venue": "Anywhere",
     "state": "Virtual",
     "type": "Virtual",
-    "distances": [],
-    "price": "",
+    "distances": [
+      "10KM",
+      "5KM"
+    ],
+    "price": "From RM 10",
     "status": "Open",
     "source": "Howei",
     "registration_url": "https://howei.com/event_details/decathlonmerdeka118virtualrun",
@@ -425,8 +428,10 @@
     "venue": "PPK Kampung Pelet, Permatang Pauh",
     "state": "Penang",
     "type": "Walk / Fun Run",
-    "distances": [],
-    "price": "",
+    "distances": [
+      "3KM"
+    ],
+    "price": "From RM 20",
     "status": "Open",
     "source": "Howei",
     "registration_url": "https://howei.com/event_details/bendangbriskwalk2026",
@@ -603,8 +608,10 @@
     "venue": "Padang Awam Seri Menanti, Kuala Pilah",
     "state": "Negeri Sembilan",
     "type": "Road / Fun Run",
-    "distances": [],
-    "price": "",
+    "distances": [
+      "5KM"
+    ],
+    "price": "From RM 35",
     "status": "Open",
     "source": "Howei",
     "registration_url": "https://howei.com/event_details/melewarfunrun30",
@@ -816,14 +823,20 @@
     "venue": "Dataran Putrajaya",
     "state": "Putrajaya",
     "type": "Road / Fun Run",
-    "distances": [],
-    "price": "",
+    "distances": [
+      "21KM",
+      "10KM",
+      "5KM",
+      "3KM"
+    ],
+    "price": "From RM 20",
     "status": "Open",
     "source": "RaceXasia",
     "registration_url": "https://www.racexasia.com/event/mamee-monster-run-2026-mamr26",
     "sources": [
       "RaceXasia"
-    ]
+    ],
+    "reg_close_date": "2026-12-31"
   },
   {
     "title": "New Year Heroes Charity Run - KL ( CPS / RaceXAsia )",
@@ -920,14 +933,17 @@
     "venue": "Penang Hill Heritage Arch, Penang Hilltop",
     "state": "Penang",
     "type": "Trail / Ultra",
-    "distances": [],
-    "price": "",
+    "distances": [
+      "2.36KM"
+    ],
+    "price": "From RM 79",
     "status": "Open",
     "source": "Howei",
     "registration_url": "https://howei.com/event_details/skyclimb2027penanghillhikingchallenge",
     "sources": [
       "Howei"
-    ]
+    ],
+    "reg_close_date": "2026-11-30"
   },
   {
     "title": "Stand Together Malaysia Virtual Marathon 2026 (Batch 2)",
@@ -990,8 +1006,10 @@
     "venue": "Padang Kota Lama",
     "state": "Malaysia",
     "type": "Multi-sport / Ride",
-    "distances": [],
-    "price": "",
+    "distances": [
+      "45KM"
+    ],
+    "price": "From RM 20",
     "status": "Open",
     "source": "Howei",
     "registration_url": "https://howei.com/event_details/cityrideedisike11",
@@ -1007,8 +1025,10 @@
     "venue": "Decathlon Klippa, Batu Kawan,",
     "state": "Penang",
     "type": "Road / Fun Run",
-    "distances": [],
-    "price": "",
+    "distances": [
+      "5KM"
+    ],
+    "price": "From RM 10",
     "status": "Open",
     "source": "Howei",
     "registration_url": "https://howei.com/event_details/decathlonklippaanniversaryfunrun2027",
@@ -1041,14 +1061,17 @@
     "venue": "Jazz Hotel Penang",
     "state": "Penang",
     "type": "Road / Fun Run",
-    "distances": [],
-    "price": "",
+    "distances": [
+      "7KM"
+    ],
+    "price": "From RM 55",
     "status": "Open",
     "source": "Howei",
     "registration_url": "https://howei.com/event_details/jazzpinkrunrunforanewyou",
     "sources": [
       "Howei"
-    ]
+    ],
+    "reg_close_date": "2026-12-31"
   },
   {
     "title": "Kota Kinabalu Marathon",
@@ -1077,8 +1100,10 @@
     "venue": "Bukit Jelutong Space U8",
     "state": "Selangor",
     "type": "Road / Fun Run",
-    "distances": [],
-    "price": "",
+    "distances": [
+      "4KM"
+    ],
+    "price": "From RM 39",
     "status": "Open",
     "source": "Howei",
     "registration_url": "https://howei.com/event_details/meowrunshahalam2027",
@@ -1162,8 +1187,10 @@
     "venue": "Jeti Mee Udang Pengkalan Tambang, Permatang Pasir",
     "state": "Malaysia",
     "type": "Road / Fun Run",
-    "distances": [],
-    "price": "",
+    "distances": [
+      "5KM"
+    ],
+    "price": "From RM 33",
     "status": "Open",
     "source": "Howei",
     "registration_url": "https://howei.com/event_details/denairun2027permatangpasir",
@@ -1321,14 +1348,18 @@
     "venue": "Lorong Sarawak, Taman Melawati",
     "state": "Sarawak",
     "type": "Road / Fun Run",
-    "distances": [],
-    "price": "",
+    "distances": [
+      "15KM",
+      "7KM"
+    ],
+    "price": "From RM 45",
     "status": "Open",
     "source": "RaceXasia",
     "registration_url": "https://www.racexasia.com/event/melawati-run-2027-wati27",
     "sources": [
       "RaceXasia"
-    ]
+    ],
+    "reg_close_date": "2027-01-15"
   },
   {
     "title": "New Year Run - Taiping",
@@ -1372,8 +1403,11 @@
     "venue": "Lebuh King, Georgetown",
     "state": "Penang",
     "type": "Road / Fun Run",
-    "distances": [],
-    "price": "",
+    "distances": [
+      "5KM",
+      "4.5KM"
+    ],
+    "price": "From RM 38",
     "status": "Open",
     "source": "Howei",
     "registration_url": "https://howei.com/event_details/tlmchinesenewyearrun2027",
@@ -1390,15 +1424,18 @@
     "state": "Virtual",
     "type": "Virtual",
     "distances": [
-      "42KM"
+      "42KM",
+      "21KM",
+      "5KM"
     ],
-    "price": "",
+    "price": "From RM 10",
     "status": "Open",
     "source": "RaceXasia",
     "registration_url": "https://www.racexasia.com/event/crossing-into-2027-virtual-marathon-civm26",
     "sources": [
       "RaceXasia"
-    ]
+    ],
+    "reg_close_date": "2027-01-05"
   },
   {
     "title": "Pirate Backyard Ultra Vol 5",
@@ -1463,8 +1500,10 @@
     "venue": "Pantai Lagenda Pekan",
     "state": "Pahang",
     "type": "Road / Fun Run",
-    "distances": [],
-    "price": "",
+    "distances": [
+      "7KM"
+    ],
+    "price": "From RM 35",
     "status": "Open",
     "source": "Howei",
     "registration_url": "https://howei.com/event_details/beachblaze",
@@ -1481,8 +1520,10 @@
     "venue": "C-MART Serai Wangi Mall",
     "state": "Malaysia",
     "type": "Road / Fun Run",
-    "distances": [],
-    "price": "",
+    "distances": [
+      "5KM"
+    ],
+    "price": "From RM 32",
     "status": "Open",
     "source": "Howei",
     "registration_url": "https://howei.com/event_details/funrunkarnivalsantaianakmuda",
@@ -1498,8 +1539,10 @@
     "venue": "Dataran Sungai Kechil, Nibong Tebal, Pulau Pinang",
     "state": "Penang",
     "type": "Walk / Fun Run",
-    "distances": [],
-    "price": "",
+    "distances": [
+      "3.5KM"
+    ],
+    "price": "From RM 35",
     "status": "Open",
     "source": "Howei",
     "registration_url": "https://howei.com/event_details/funwalksungaikechil",
@@ -1619,14 +1662,20 @@
     "venue": "Dataran Putrajaya",
     "state": "Putrajaya",
     "type": "Road / Fun Run",
-    "distances": [],
-    "price": "",
+    "distances": [
+      "21KM",
+      "10KM",
+      "5KM",
+      "3KM"
+    ],
+    "price": "From RM 35",
     "status": "Open",
     "source": "RaceXasia",
     "registration_url": "https://www.racexasia.com/event/maiwp-run-2027-mawp27",
     "sources": [
       "RaceXasia"
-    ]
+    ],
+    "reg_close_date": "2027-01-25"
   },
   {
     "title": "Malaysia-China Friendship Run 2027",
@@ -1636,14 +1685,19 @@
     "venue": "Dataran DBKL, Kuala Lumpur",
     "state": "Kuala Lumpur",
     "type": "Road / Fun Run",
-    "distances": [],
-    "price": "",
+    "distances": [
+      "7KM",
+      "5KM",
+      "3KM"
+    ],
+    "price": "From RM 35",
     "status": "Open",
     "source": "RaceXasia",
     "registration_url": "https://www.racexasia.com/event/malaysia-china-friendship-run-2027-mcfr27",
     "sources": [
       "RaceXasia"
-    ]
+    ],
+    "reg_close_date": "2027-01-10"
   },
   {
     "title": "New Year Run - Bukit Mertajam",
@@ -1670,8 +1724,11 @@
     "venue": "Firefly Sanctuary Nibong Tebal",
     "state": "Penang",
     "type": "Road / Fun Run",
-    "distances": [],
-    "price": "",
+    "distances": [
+      "5KM",
+      "4.7KM"
+    ],
+    "price": "From RM 30",
     "status": "Open",
     "source": "Howei",
     "registration_url": "https://howei.com/event_details/biribiricnyrun",
@@ -1688,9 +1745,12 @@
     "state": "Penang",
     "type": "Marathon / Half",
     "distances": [
-      "21KM"
+      "21KM",
+      "20KM",
+      "10KM",
+      "5KM"
     ],
-    "price": "",
+    "price": "From RM 65",
     "status": "Open",
     "source": "Howei",
     "registration_url": "https://howei.com/event_details/pantaimalindohalfmarathon2027",
@@ -1723,14 +1783,17 @@
     "venue": "Dataran DBKL, Kuala Lumpur",
     "state": "Kuala Lumpur",
     "type": "Road / Fun Run",
-    "distances": [],
-    "price": "",
+    "distances": [
+      "5KM"
+    ],
+    "price": "From RM 50",
     "status": "Open",
     "source": "RaceXasia",
     "registration_url": "https://www.racexasia.com/event/race-against-cancer-kl-car-free-morning-rccf27",
     "sources": [
       "RaceXasia"
-    ]
+    ],
+    "reg_close_date": "2027-01-30"
   },
   {
     "title": "Rakan Muda Half Marathon Series - Selangor Edition 2027",
@@ -1741,15 +1804,18 @@
     "state": "Selangor",
     "type": "Marathon / Half",
     "distances": [
-      "21KM"
+      "21KM",
+      "10KM",
+      "5KM"
     ],
-    "price": "",
+    "price": "From RM 45",
     "status": "Open",
     "source": "RaceXasia",
     "registration_url": "https://www.racexasia.com/event/rakan-muda-half-marathon-series-selangor-edition-2027-rmhm27",
     "sources": [
       "RaceXasia"
-    ]
+    ],
+    "reg_close_date": "2027-01-15"
   },
   {
     "title": "Shakeout Run 2026",
@@ -1759,14 +1825,18 @@
     "venue": "Dataran DBKL, Kuala Lumpur",
     "state": "Kuala Lumpur",
     "type": "Road / Fun Run",
-    "distances": [],
-    "price": "",
+    "distances": [
+      "5KM",
+      "3KM"
+    ],
+    "price": "From RM 29",
     "status": "Open",
     "source": "RaceXasia",
     "registration_url": "https://www.racexasia.com/event/shakeout-run-2026-skot26",
     "sources": [
       "RaceXasia"
-    ]
+    ],
+    "reg_close_date": "2027-01-20"
   },
   {
     "title": "Subang Jaya Half Marathon 2027",
@@ -1777,15 +1847,18 @@
     "state": "Selangor",
     "type": "Marathon / Half",
     "distances": [
-      "21KM"
+      "21KM",
+      "10KM",
+      "5KM"
     ],
-    "price": "",
+    "price": "From RM 40",
     "status": "Open",
     "source": "RaceXasia",
     "registration_url": "https://www.racexasia.com/event/subang-jaya-half-marathon-2027-sjhm27",
     "sources": [
       "RaceXasia"
-    ]
+    ],
+    "reg_close_date": "2026-12-31"
   },
   {
     "title": "The Joker Virtual Run 2026",
@@ -1812,8 +1885,11 @@
     "venue": "Anywhere",
     "state": "Virtual",
     "type": "Virtual",
-    "distances": [],
-    "price": "",
+    "distances": [
+      "31KM",
+      "5KM"
+    ],
+    "price": "From RM 21.90",
     "status": "Open",
     "source": "Howei",
     "registration_url": "https://howei.com/event_details/freshstartchallenge2027",
@@ -1994,8 +2070,10 @@
     "venue": "Dataran MBI",
     "state": "Malaysia",
     "type": "Walk / Fun Run",
-    "distances": [],
-    "price": "",
+    "distances": [
+      "5KM"
+    ],
+    "price": "From RM 40",
     "status": "Open",
     "source": "Howei",
     "registration_url": "https://howei.com/event_details/meowrunwalk",
@@ -2030,15 +2108,19 @@
     "venue": "Anywhere",
     "state": "Virtual",
     "type": "Virtual",
-    "distances": [],
-    "price": "",
+    "distances": [
+      "21KM",
+      "8KM"
+    ],
+    "price": "From RM 58",
     "status": "Open",
     "source": "RaceXasia",
     "registration_url": "https://www.racexasia.com/event/quantum-virtual-run-2027-qtvr27",
     "sources": [
       "RaceXasia",
       "Howei"
-    ]
+    ],
+    "reg_close_date": "2027-02-28"
   },
   {
     "title": "Borneo Ultra Trail Marathon",
@@ -2225,14 +2307,18 @@
     "venue": "Dataran Kemerdekaan Shah Alam",
     "state": "Selangor",
     "type": "Road / Fun Run",
-    "distances": [],
-    "price": "",
+    "distances": [
+      "5KM",
+      "3KM"
+    ],
+    "price": "From RM 17",
     "status": "Open",
     "source": "RaceXasia",
     "registration_url": "https://www.racexasia.com/event/muzik-run-rakan-muda-4-0-mzrm27",
     "sources": [
       "RaceXasia"
-    ]
+    ],
+    "reg_close_date": "2027-04-01"
   },
   {
     "title": "Unimaroon Half Marathon",
@@ -2370,9 +2456,14 @@
     "state": "Penang",
     "type": "Trail / Ultra",
     "distances": [
-      "42KM"
+      "89.2KM",
+      "44.6KM",
+      "35KM",
+      "24KM",
+      "19KM",
+      "11KM"
     ],
-    "price": "",
+    "price": "From RM 260",
     "status": "Open",
     "source": "Howei",
     "registration_url": "https://howei.com/event_details/marathondutranspenang2027",
@@ -2429,14 +2520,17 @@
     "venue": "Padang MBS, Seremban",
     "state": "Negeri Sembilan",
     "type": "Road / Fun Run",
-    "distances": [],
-    "price": "",
+    "distances": [
+      "5.5KM"
+    ],
+    "price": "From RM 40",
     "status": "Open",
     "source": "RaceXasia",
     "registration_url": "https://www.racexasia.com/event/kolej-jsj-run-2027-kjsj26",
     "sources": [
       "RaceXasia"
-    ]
+    ],
+    "reg_close_date": "2027-03-24"
   },
   {
     "title": "Melaka X-Trail",
@@ -2571,16 +2665,19 @@
     "state": "Perak",
     "type": "Marathon / Half",
     "distances": [
-      "21KM"
+      "21KM",
+      "10KM",
+      "5KM"
     ],
-    "price": "",
+    "price": "From RM 35",
     "status": "Open",
     "source": "RaceXasia",
     "registration_url": "https://www.racexasia.com/event/kuala-kangsar-half-marathon-2027-kkhm27",
     "sources": [
       "RaceXasia",
       "Howei"
-    ]
+    ],
+    "reg_close_date": "2027-03-31"
   },
   {
     "title": "MIRI MEOW RUN",
@@ -2624,14 +2721,21 @@
     "venue": "Fraser's Hill, Pahang",
     "state": "Pahang",
     "type": "Trail / Ultra",
-    "distances": [],
-    "price": "",
+    "distances": [
+      "100KM",
+      "53KM",
+      "50KM",
+      "25KM",
+      "10KM"
+    ],
+    "price": "From RM 100",
     "status": "Open",
     "source": "RaceXasia",
     "registration_url": "https://www.racexasia.com/event/frasers-hill-highland-ultra-2027-fhhu27",
     "sources": [
       "RaceXasia"
-    ]
+    ],
+    "reg_close_date": "2027-03-31"
   },
   {
     "title": "Fraser’s Hill Challenge",
@@ -2728,14 +2832,17 @@
     "venue": "Aeon Mall Alpha Angle",
     "state": "Malaysia",
     "type": "Road / Fun Run",
-    "distances": [],
-    "price": "",
+    "distances": [
+      "5KM"
+    ],
+    "price": "From RM 50",
     "status": "Open",
     "source": "RaceXasia",
     "registration_url": "https://www.racexasia.com/event/race-against-cancer-wangsa-maju-rcwm26",
     "sources": [
       "RaceXasia"
-    ]
+    ],
+    "reg_close_date": "2027-05-09"
   },
   {
     "title": "The Great Wall Marathon",
@@ -2820,7 +2927,7 @@
     "state": "Putrajaya",
     "type": "Road / Fun Run",
     "distances": [],
-    "price": "",
+    "price": "From RM 50",
     "status": "Open",
     "source": "Howei",
     "registration_url": "https://howei.com/event_details/lunamidnightrun",
@@ -2837,8 +2944,12 @@
     "venue": "Kompleks Perniagaan Guar Utama, Jalan Guar Utama 1, Taman Halaman Damai, 08800 Guar Chempedak",
     "state": "Kedah",
     "type": "Road / Fun Run",
-    "distances": [],
-    "price": "",
+    "distances": [
+      "10KM",
+      "5KM",
+      "3KM"
+    ],
+    "price": "From RM 39",
     "status": "Open",
     "source": "Howei",
     "registration_url": "https://howei.com/event_details/wusthaxwakafrun",
@@ -3031,15 +3142,18 @@
     "state": "Malaysia",
     "type": "Marathon / Half",
     "distances": [
-      "21KM"
+      "21KM",
+      "10KM",
+      "5KM"
     ],
-    "price": "",
+    "price": "From RM 45",
     "status": "Open",
     "source": "RaceXasia",
     "registration_url": "https://www.racexasia.com/event/durirun-balik-pulau-half-marathon-2027-bphm27",
     "sources": [
       "RaceXasia"
-    ]
+    ],
+    "reg_close_date": "2027-05-31"
   },
   {
     "title": "Perak Duathlon",
@@ -3049,14 +3163,19 @@
     "venue": "Perak",
     "state": "Perak",
     "type": "Multi-sport / Ride",
-    "distances": [],
-    "price": "",
+    "distances": [
+      "20KM",
+      "5KM",
+      "2.5KM"
+    ],
+    "price": "From RM 220",
     "status": "Open",
     "source": "RaceXasia",
     "registration_url": "https://www.racexasia.com/event/perak-multisport-festival-2027-perak-duathlon-pmdu27",
     "sources": [
       "RaceXasia"
-    ]
+    ],
+    "reg_close_date": "2027-05-31"
   },
   {
     "title": "Perak Multisport Festival 2027 (Aquathlon)",
@@ -3066,14 +3185,17 @@
     "venue": "Teluk Batik Beach, Lumut, Perak",
     "state": "Perak",
     "type": "Multi-sport / Ride",
-    "distances": [],
-    "price": "",
+    "distances": [
+      "5KM"
+    ],
+    "price": "From RM 200",
     "status": "Open",
     "source": "RaceXasia",
     "registration_url": "https://www.racexasia.com/event/perak-multisport-festival-2027-aquathlon-pmaq27",
     "sources": [
       "RaceXasia"
-    ]
+    ],
+    "reg_close_date": "2027-05-31"
   },
   {
     "title": "Perak Multisport Festival 2027 (Perak Duathlon)",
@@ -3083,14 +3205,19 @@
     "venue": "Teluk Batik Beach, Lumut, Perak",
     "state": "Perak",
     "type": "Multi-sport / Ride",
-    "distances": [],
-    "price": "",
+    "distances": [
+      "20KM",
+      "5KM",
+      "2.5KM"
+    ],
+    "price": "From RM 220",
     "status": "Open",
     "source": "RaceXasia",
     "registration_url": "https://www.racexasia.com/event/perak-multisport-festival-2027-perak-duathlon-pmdu27",
     "sources": [
       "RaceXasia"
-    ]
+    ],
+    "reg_close_date": "2027-05-31"
   },
   {
     "title": "Perak Multisport Festival 2027 (Perak Triathlon)",
@@ -3100,14 +3227,22 @@
     "venue": "Teluk Batik Beach, Lumut Perak",
     "state": "Perak",
     "type": "Multi-sport / Ride",
-    "distances": [],
-    "price": "",
+    "distances": [
+      "40KM",
+      "20KM",
+      "10KM",
+      "5KM",
+      "2.5KM",
+      "2KM"
+    ],
+    "price": "From RM 180",
     "status": "Open",
     "source": "RaceXasia",
     "registration_url": "https://www.racexasia.com/event/perak-multisport-festival-2027-perak-triathlon-pmtr27",
     "sources": [
       "RaceXasia"
-    ]
+    ],
+    "reg_close_date": "2027-05-31"
   },
   {
     "title": "Perak Triathlon",
@@ -3117,14 +3252,22 @@
     "venue": "Perak",
     "state": "Perak",
     "type": "Multi-sport / Ride",
-    "distances": [],
-    "price": "",
+    "distances": [
+      "40KM",
+      "20KM",
+      "10KM",
+      "5KM",
+      "2.5KM",
+      "2KM"
+    ],
+    "price": "From RM 180",
     "status": "Open",
     "source": "RaceXasia",
     "registration_url": "https://www.racexasia.com/event/perak-multisport-festival-2027-perak-triathlon-pmtr27",
     "sources": [
       "RaceXasia"
-    ]
+    ],
+    "reg_close_date": "2027-05-31"
   },
   {
     "title": "Run to Save Lives 7.0",
@@ -3349,14 +3492,21 @@
     "venue": "Taman Botani Garden Shah Alam, Selangor",
     "state": "Selangor",
     "type": "Trail / Ultra",
-    "distances": [],
-    "price": "",
+    "distances": [
+      "50KM",
+      "25KM",
+      "13KM",
+      "6KM",
+      "3KM"
+    ],
+    "price": "From RM 60",
     "status": "Open",
     "source": "RaceXasia",
     "registration_url": "https://www.racexasia.com/event/taman-botani-trail-ultra-2027-tbtu27",
     "sources": [
       "RaceXasia"
-    ]
+    ],
+    "reg_close_date": "2027-06-30"
   },
   {
     "title": "Cameron Ultra (CULTRA)",
@@ -3401,8 +3551,11 @@
     "venue": "Ukir Arena, Alor Setar, Kedah",
     "state": "Kedah",
     "type": "Road / Fun Run",
-    "distances": [],
-    "price": "",
+    "distances": [
+      "10KM",
+      "5KM"
+    ],
+    "price": "From RM 15",
     "status": "Open",
     "source": "Howei",
     "registration_url": "https://howei.com/event_details/alorsetar10",
@@ -3530,9 +3683,11 @@
     "state": "Perak",
     "type": "Marathon / Half",
     "distances": [
-      "21KM"
+      "21KM",
+      "10KM",
+      "5KM"
     ],
-    "price": "",
+    "price": "From RM 55",
     "status": "Open",
     "source": "Howei",
     "registration_url": "https://howei.com/event_details/taipinghalfmarathon2027",
@@ -3602,16 +3757,20 @@
     "state": "Perak",
     "type": "Trail / Ultra",
     "distances": [
-      "42KM"
+      "100KM",
+      "50KM",
+      "21KM",
+      "5KM"
     ],
-    "price": "",
+    "price": "From RM 60",
     "status": "Open",
     "source": "RaceXasia",
     "registration_url": "https://www.racexasia.com/event/pangkor-ultra-marathon-2027-pkum27",
     "sources": [
       "RaceXasia",
       "CheckPointSpot (via Info Larian)"
-    ]
+    ],
+    "reg_close_date": "2027-06-30"
   },
   {
     "title": "Batu Gajah Half Marathon",
@@ -3992,8 +4151,15 @@
     "venue": "Lapangan Memanah, Youth Park, Penang",
     "state": "Penang",
     "type": "Trail / Ultra",
-    "distances": [],
-    "price": "",
+    "distances": [
+      "200KM",
+      "100KM",
+      "60KM",
+      "50KM",
+      "40KM",
+      "25KM"
+    ],
+    "price": "From RM 50",
     "status": "Open",
     "source": "Howei",
     "registration_url": "https://howei.com/event_details/ultimatetrailsofpenang20267",

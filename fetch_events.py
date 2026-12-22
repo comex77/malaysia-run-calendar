@@ -583,6 +583,89 @@ def deduplicate(events: list[dict[str, Any]]) -> list[dict[str, Any]]:
     return list(by_key.values())
 
 
+def enrich_event_detail(ev: dict[str, Any]) -> None:
+    """Fetch RaceXasia / Howei detail page to extract distances, fee range, and reg close date."""
+    url = ev.get("registration_url", "")
+    if ev.get("status") != "Open":
+        return
+    if not ("racexasia.com/event/" in url or "howei.com/event_details/" in url):
+        return
+    try:
+        page_html = fetch_html(url)
+    except Exception:
+        return
+    text = re.sub(
+        r"\s+",
+        " ",
+        html_mod.unescape(re.sub(r"<script.*?</script>|<style.*?</style>|<[^>]+>", " ", page_html, flags=re.S)),
+    )
+    # Extract distances if missing or fewer than 2
+    if len(ev.get("distances", [])) < 2:
+        found: list[str] = []
+        seen: set[str] = set()
+        for m in re.finditer(r"\b(\d+(?:\.\d+)?)\s?km\b", text, re.I):
+            try:
+                num = float(m.group(1))
+            except ValueError:
+                continue
+            if num < 1 or num > 250:
+                continue
+            lbl = f"{int(num)}KM" if num.is_integer() else f"{num}KM"
+            if lbl not in seen:
+                seen.add(lbl)
+                found.append(lbl)
+        if found:
+            # Sort descending so flagship distance comes first
+            found.sort(key=lambda d: float(d[:-2]), reverse=True)
+            ev["distances"] = found[:6]
+
+    # Extract starting fee (ignore tiny RM3 processing fees)
+    if not ev.get("price"):
+        fees: list[float] = []
+        for m in re.finditer(r"\bRM\s?(\d{2,4}(?:\.\d{2})?)\b", text, re.I):
+            try:
+                val = float(m.group(1))
+            except ValueError:
+                continue
+            if 10 <= val <= 1500:
+                fees.append(val)
+        if fees:
+            low = min(fees)
+            ev["price"] = f"From RM {int(low)}" if low.is_integer() else f"From RM {low:.2f}"
+
+    # Extract registration close date (common on RaceXasia)
+    if not ev.get("reg_close_date"):
+        cm = re.search(
+            r"(?:registration\s+close[sd]?|closing\s+date)\s*:?\s*(\d{1,2}\s+[A-Za-z]{3,9}\s+\d{4})",
+            text,
+            re.I,
+        )
+        if cm:
+            parsed = parse_full_date(cm.group(1))
+            if parsed:
+                ev["reg_close_date"] = parsed
+
+
+def enrich_events(events: list[dict[str, Any]], max_items: int = 60) -> int:
+    from concurrent.futures import ThreadPoolExecutor
+
+    targets = [
+        ev
+        for ev in events
+        if ev.get("status") == "Open"
+        and (
+            "racexasia.com/event/" in ev.get("registration_url", "")
+            or "howei.com/event_details/" in ev.get("registration_url", "")
+        )
+        and (not ev.get("distances") or not ev.get("price") or not ev.get("reg_close_date"))
+    ][:max_items]
+    if not targets:
+        return 0
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        list(pool.map(enrich_event_detail, targets))
+    return len(targets)
+
+
 def main() -> None:
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     report: dict[str, Any] = {
@@ -623,6 +706,10 @@ def main() -> None:
 
     deduped = deduplicate(raw_events)
     deduped.sort(key=lambda e: (e["date"] is None, e["date"] or "9999-99-99", e["title"].lower()))
+
+    enriched_count = enrich_events(deduped)
+    report["enriched_count"] = enriched_count
+    print(f"[ENRICH] Checked {enriched_count} Open event detail pages (distances / fees / close dates)")
 
     report["raw_count"] = len(raw_events)
     report["deduped_count"] = len(deduped)
