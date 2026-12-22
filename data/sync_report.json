@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T05:10:22.689596+00:00",
+  "fetched_at": "2026-12-22T21:17:32.313968+00:00",
   "sources": [
     {
       "name": "RaceXasia",
@@ -28,8 +28,9 @@
     {
       "name": "Info Larian Malaysia",
       "url": "https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html",
-      "status": "ok",
-      "count": 173
+      "status": "error",
+      "error": "HTTP Error 429: Too Many Requests",
+      "count": 0
     },
     {
       "name": "UTMB World",
@@ -66,7 +67,7 @@
       "count": 0
     }
   ],
-  "enriched_count": 46,
-  "raw_count": 258,
-  "deduped_count": 230
+  "enriched_count": 44,
+  "raw_count": 85,
+  "deduped_count": 82
 }
