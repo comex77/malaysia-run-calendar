@@ -138,10 +138,6 @@
               <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 pulse-dot"></span>
               <span id="liveBadgeText">2026–2027 Live Feed</span>
             </span>
-            <div class="inline-flex items-center p-0.5 rounded-full bg-[var(--background)]/90 border border-[var(--border)] ml-auto sm:ml-0">
-              <button data-lang="en" class="lang-btn px-2 py-0.5 rounded-full text-xs font-bold cursor-pointer bg-[var(--primary)] text-[var(--primary-foreground)]">EN</button>
-              <button data-lang="bm" class="lang-btn px-2 py-0.5 rounded-full text-xs font-bold cursor-pointer text-[var(--muted-foreground)]">BM</button>
-            </div>
           </div>
 
           <h1 id="heroTitle" class="text-2xl sm:text-4xl font-extrabold tracking-tight text-[var(--foreground)] leading-[1.12]">
@@ -424,7 +420,6 @@
       selectedCategory: 'ALL',
       famousFilter: 'ALL',
       closingSoonOnly: false,
-      lang: 'en',
       adminMode: false,
     };
 
@@ -620,10 +615,10 @@
     function renderQuickChips() {
       const closingCnt = EVENTS.filter(isClosingSoon).length;
       const chips = [
-        { label: state.lang === 'bm' ? 'Semua Acara' : 'All Events', active: !state.type && !state.status && !state.savedOnly && !state.closingSoonOnly, action: () => { state.type = ''; state.status = ''; state.savedOnly = false; state.closingSoonOnly = false; } },
-        { label: `${state.lang === 'bm' ? 'Simpan' : 'Saved'} (${savedSet.size})`, active: state.savedOnly, action: () => { state.savedOnly = !state.savedOnly; } },
-        { label: `${state.lang === 'bm' ? 'Tutup Segera' : 'Closing Soon'} (${closingCnt})`, active: state.closingSoonOnly, action: () => { state.closingSoonOnly = !state.closingSoonOnly; } },
-        { label: state.lang === 'bm' ? 'Dibuka' : 'Open Now', active: state.status === 'Open' && !state.type, action: () => { state.type = ''; state.status = state.status === 'Open' ? '' : 'Open'; state.savedOnly = false; } },
+        { label: 'All Events', active: !state.type && !state.status && !state.savedOnly && !state.closingSoonOnly, action: () => { state.type = ''; state.status = ''; state.savedOnly = false; state.closingSoonOnly = false; } },
+        { label: `Saved (${savedSet.size})`, active: state.savedOnly, action: () => { state.savedOnly = !state.savedOnly; } },
+        { label: `Closing Soon (${closingCnt})`, active: state.closingSoonOnly, action: () => { state.closingSoonOnly = !state.closingSoonOnly; } },
+        { label: 'Open Now', active: state.status === 'Open' && !state.type, action: () => { state.type = ''; state.status = state.status === 'Open' ? '' : 'Open'; state.savedOnly = false; } },
         { label: 'Trail / Ultra', active: state.type === 'Trail / Ultra', action: () => { state.type = state.type === 'Trail / Ultra' ? '' : 'Trail / Ultra'; } },
         { label: 'Marathon / Half', active: state.type === 'Marathon / Half', action: () => { state.type = state.type === 'Marathon / Half' ? '' : 'Marathon / Half'; } },
         { label: 'Road / Fun Run', active: state.type === 'Road / Fun Run', action: () => { state.type = state.type === 'Road / Fun Run' ? '' : 'Road / Fun Run'; } },
@@ -791,7 +786,7 @@
               <div class="flex flex-wrap items-center gap-1.5">
                 <span class="px-2 py-0.5 rounded-full text-xs font-semibold border ${m.badge}">${escapeHtml(ev.type)}</span>
                 ${statusBadgeHtml(ev.status)}
-                ${isClosingSoon(ev) ? `<span class="px-2 py-0.5 rounded-full text-xs font-bold border border-rose-500/30 bg-rose-500/15 text-rose-600 dark:text-rose-300">${state.lang === 'bm' ? 'Tutup Segera' : 'Closing Soon'}</span>` : ''}
+                ${isClosingSoon(ev) ? `<span class="px-2 py-0.5 rounded-full text-xs font-bold border border-rose-500/30 bg-rose-500/15 text-rose-600 dark:text-rose-300">Closing Soon</span>` : ''}
                 ${cdBadge}
                 ${ev.price ? `<span class="px-2 py-0.5 rounded-full text-xs font-bold bg-[var(--secondary)] text-[var(--secondary-foreground)]">${escapeHtml(ev.price)}</span>` : ''}
                 ${multiBadge}
@@ -1082,7 +1077,7 @@
       document.getElementById('modalBadges').innerHTML = `
         <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold border ${mt.badge}">${escapeHtml(ev.type)}</span>
         ${statusBadgeHtml(ev.status)}
-        ${isClosingSoon(ev) ? `<span class="px-2.5 py-0.5 rounded-full text-xs font-bold border border-rose-500/30 bg-rose-500/15 text-rose-600 dark:text-rose-300">${state.lang === 'bm' ? 'Tutup Segera' : 'Closing Soon'}</span>` : ''}
+        ${isClosingSoon(ev) ? `<span class="px-2.5 py-0.5 rounded-full text-xs font-bold border border-rose-500/30 bg-rose-500/15 text-rose-600 dark:text-rose-300">Closing Soon</span>` : ''}
         ${cd && cd !== 'Passed' ? `<span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-[var(--secondary)] text-[var(--secondary-foreground)] tabular-nums">${escapeHtml(cd)}</span>` : ''}
       `;
       const cells = [
@@ -1508,53 +1503,6 @@
       });
     }
 
-    const I18N = {
-      en: {
-        live: '2026–2027 Live Feed',
-        title: 'Malaysia Running & Trail Calendar',
-        subtitle: 'Every upcoming road race, half marathon, full marathon, ultra, and mountain trail across Malaysia — pulled directly from local registration platforms with one-click calendar export.',
-        tab_explore: 'Explore',
-        tab_famous: 'Famous',
-        tab_categories: 'Categories',
-        tab_calendar: 'Month Grid',
-        tab_sources: 'Sources',
-        btn_share: 'Share',
-        btn_submit: 'Submit Event',
-        search_ph: 'Search race name, venue, state, or distance (e.g. Cameron, Penang, 50KM)...',
-      },
-      bm: {
-        live: 'Suapan Langsung 2026–2027',
-        title: 'Kalendar Larian & Trail Malaysia',
-        subtitle: 'Semua acara larian jalan raya, separuh maraton, maraton penuh, ultra & trail gunung di Malaysia — ditarik terus dari platform pendaftaran rasmi.',
-        tab_explore: 'Teroka',
-        tab_famous: 'Popular',
-        tab_categories: 'Kategori',
-        tab_calendar: 'Kalendar',
-        tab_sources: 'Sumber',
-        btn_share: 'Kongsi',
-        btn_submit: 'Hantar Acara',
-        search_ph: 'Cari nama acara, lokasi, negeri, atau jarak (cth. Cameron, Penang, 50KM)...',
-      },
-    };
-
-    function applyLang() {
-      const t = I18N[state.lang] || I18N.en;
-      document.getElementById('liveBadgeText').textContent = t.live;
-      document.getElementById('heroTitle').textContent = t.title;
-      document.getElementById('heroSubtitle').textContent = t.subtitle;
-      document.getElementById('searchInput').placeholder = t.search_ph;
-      document.querySelectorAll('[data-i18n]').forEach(el => {
-        const k = el.dataset.i18n;
-        if (t[k]) el.textContent = t[k];
-      });
-      document.querySelectorAll('.lang-btn').forEach(btn => {
-        const active = btn.dataset.lang === state.lang;
-        btn.classList.toggle('bg-[var(--primary)]', active);
-        btn.classList.toggle('text-[var(--primary-foreground)]', active);
-        btn.classList.toggle('text-[var(--muted-foreground)]', !active);
-      });
-    }
-
     function readUrlParams() {
       const p = new URLSearchParams(window.location.search);
       if (p.get('admin') === '1' || p.get('tab') === 'sources') {
@@ -1578,7 +1526,6 @@
       if (p.get('source') && state.adminMode) { state.source = p.get('source'); document.getElementById('sourceFilter').value = state.source; }
       if (p.get('status')) { state.status = p.get('status'); document.getElementById('statusFilter').value = state.status; }
       if (p.get('cat')) state.selectedCategory = p.get('cat');
-      if (p.get('lang') === 'bm') state.lang = 'bm';
     }
 
     function writeUrlParams() {
@@ -1591,14 +1538,12 @@
       if (state.source && state.adminMode) p.set('source', state.source);
       if (state.status) p.set('status', state.status);
       if (state.tab === 'categories' && state.selectedCategory !== 'ALL') p.set('cat', state.selectedCategory);
-      if (state.lang !== 'en') p.set('lang', state.lang);
       const qs = p.toString();
       const nextUrl = window.location.pathname + (qs ? `?${qs}` : '') + window.location.hash;
       try { window.history.replaceState(null, '', nextUrl); } catch {}
     }
 
     function render() {
-      applyLang();
       writeUrlParams();
       const filtered = getFilteredEvents();
       const unfiltered = !state.search && !state.type && !state.region && !state.source && !state.status && !state.savedOnly && !state.closingSoonOnly;
@@ -1630,13 +1575,9 @@
     document.querySelectorAll('.tab-btn').forEach(btn => {
       btn.addEventListener('click', () => { state.tab = btn.dataset.tab; render(); });
     });
-    document.querySelectorAll('.lang-btn').forEach(btn => {
-      btn.addEventListener('click', () => { state.lang = btn.dataset.lang; render(); });
-    });
     document.getElementById('shareUrlBtn').addEventListener('click', function () {
       const span = this.querySelector('[data-i18n="btn_share"]');
-      const def = (I18N[state.lang] || I18N.en).btn_share;
-      copyText(window.location.href, span || this, def);
+      copyText(window.location.href, span || this, 'Share');
     });
     document.getElementById('searchInput').addEventListener('input', e => {
       state.search = e.target.value;
