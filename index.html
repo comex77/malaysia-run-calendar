@@ -1,0 +1,1542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Malaysia Running &amp; Trail Calendar</title>
+  <meta name="description" content="Public calendar for Malaysia running, marathon, half marathon, trail & ultra events with direct registration links." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --background: #f8fafc;
+      --card: #ffffff;
+      --border: #e2e8f0;
+      --foreground: #0f172a;
+      --muted-foreground: #64748b;
+      --placeholder: #94a3b8;
+      --primary: #0f766e;
+      --primary-foreground: #ffffff;
+      --secondary: #f1f5f9;
+      --secondary-foreground: #0f172a;
+      --link: #0284c7;
+      --success: #059669;
+      --warning: #d97706;
+      --code-foreground: #0f766e;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --background: #0b1120;
+        --card: #111827;
+        --border: #1f2937;
+        --foreground: #f1f5f9;
+        --muted-foreground: #94a3b8;
+        --placeholder: #64748b;
+        --primary: #14b8a6;
+        --primary-foreground: #042f2e;
+        --secondary: #1e293b;
+        --secondary-foreground: #e2e8f0;
+        --link: #38bdf8;
+        --success: #34d399;
+        --warning: #fbbf24;
+        --code-foreground: #5eead4;
+      }
+    }
+    body {
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    .hero-surface {
+      background:
+        radial-gradient(ellipse 80% 70% at 88% 15%, rgba(16, 185, 129, 0.22), transparent 60%),
+        radial-gradient(ellipse 65% 60% at 12% 85%, rgba(14, 165, 233, 0.16), transparent 62%),
+        var(--card);
+    }
+    .tab-active {
+      background: var(--primary);
+      color: var(--primary-foreground);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.14);
+    }
+    .chip-active {
+      background: var(--primary);
+      color: var(--primary-foreground);
+      border-color: var(--primary);
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
+    }
+    .event-card {
+      transition: transform 160ms ease, box-shadow 160ms ease, border-color 160ms ease;
+    }
+    .event-card:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 8px 20px -10px rgba(0, 0, 0, 0.22);
+    }
+    .spotlight-card {
+      transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+    }
+    .spotlight-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 26px -12px rgba(0, 0, 0, 0.26);
+    }
+    .cal-day {
+      min-height: 94px;
+      transition: background-color 120ms ease;
+    }
+    .cal-day:hover { background: var(--secondary); }
+    .cal-day-selected { box-shadow: inset 0 0 0 2px var(--primary); }
+    .cal-today-num {
+      background: var(--primary);
+      color: var(--primary-foreground);
+    }
+    @media (max-width: 639px) {
+      .cal-day { min-height: 54px; }
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .modal-panel { animation: modalIn 180ms cubic-bezier(0.16, 1, 0.3, 1); }
+    @keyframes modalIn {
+      from { opacity: 0; transform: translateY(10px) scale(0.985); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    .bar-fill {
+      background: linear-gradient(90deg, #10b981, #0ea5e9);
+    }
+    .pulse-dot {
+      animation: pulseRing 2.2s ease-in-out infinite;
+    }
+    @keyframes pulseRing {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.45); }
+      50% { box-shadow: 0 0 0 5px rgba(16, 185, 129, 0); }
+    }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased m-0 p-0">
+  <div class="max-w-6xl mx-auto px-3 sm:px-6 py-4 sm:py-6 space-y-5">
+
+    <!-- Editorial Mountain Hero Banner -->
+    <header class="hero-surface relative overflow-hidden rounded-3xl border border-[var(--border)] shadow-sm">
+      <!-- Topographic SVG silhouette background -->
+      <svg class="absolute inset-x-0 bottom-0 w-full h-32 sm:h-40 opacity-[0.13] pointer-events-none select-none" viewBox="0 0 1200 220" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,190 L90,150 L170,170 L280,105 L380,145 L490,72 L595,130 L710,55 L825,120 L930,88 L1045,140 L1140,100 L1200,130 L1200,220 L0,220 Z" fill="currentColor" />
+        <path d="M0,205 Q160,165 320,185 T640,150 T960,175 T1200,155 L1200,220 L0,220 Z" fill="currentColor" opacity="0.55" />
+      </svg>
+
+      <div class="relative z-10 p-5 sm:p-7 flex flex-col lg:flex-row lg:items-center justify-between gap-5">
+        <div class="space-y-3 max-w-2xl min-w-0">
+          <div class="flex flex-wrap items-center gap-2 text-xs">
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full font-semibold bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border border-emerald-500/30">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 pulse-dot"></span>
+              2026–2027 Live Feed
+            </span>
+            <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[var(--background)]/80 border border-[var(--border)] text-[var(--muted-foreground)] font-medium">
+              MY · All 16 States &amp; Virtual
+            </span>
+          </div>
+
+          <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-[var(--foreground)] leading-[1.12]">
+            Malaysia Running &amp; Trail Calendar
+          </h1>
+          <p class="text-xs sm:text-sm text-[var(--muted-foreground)] leading-relaxed max-w-xl">
+            Every upcoming road race, half marathon, full marathon, ultra, and mountain trail across Malaysia — pulled directly from local registration platforms with one-click calendar export.
+          </p>
+
+          <!-- View Tabs inside Hero -->
+          <div class="flex flex-wrap items-center gap-2 pt-1">
+            <nav class="inline-flex items-center gap-1 p-1 rounded-xl bg-[var(--background)]/90 border border-[var(--border)] overflow-x-auto no-scrollbar whitespace-nowrap" aria-label="Calendar views">
+              <button data-tab="list" class="tab-btn inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold transition cursor-pointer tab-active">
+                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>
+                Explore
+              </button>
+              <button data-tab="famous" class="tab-btn inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold transition cursor-pointer text-[var(--muted-foreground)] hover:text-[var(--foreground)]">
+                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                Famous
+              </button>
+              <button data-tab="categories" class="tab-btn inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold transition cursor-pointer text-[var(--muted-foreground)] hover:text-[var(--foreground)]">
+                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+                Categories
+              </button>
+              <button data-tab="calendar" class="tab-btn inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold transition cursor-pointer text-[var(--muted-foreground)] hover:text-[var(--foreground)]">
+                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+                Month Grid
+              </button>
+              <button data-tab="sources" class="tab-btn inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold transition cursor-pointer text-[var(--muted-foreground)] hover:text-[var(--foreground)]">
+                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></svg>
+                Sources
+              </button>
+            </nav>
+            <button id="exportCsvBtn" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold bg-[var(--background)]/90 border border-[var(--border)] text-[var(--foreground)] hover:bg-[var(--secondary)] cursor-pointer transition whitespace-nowrap">
+              <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Export CSV
+            </button>
+          </div>
+        </div>
+
+        <!-- Next Race Spotlight Card -->
+        <div id="heroSpotlight" class="lg:w-[320px] shrink-0"></div>
+      </div>
+    </header>
+
+    <!-- Clickable KPI Strip -->
+    <section id="kpis" class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3"></section>
+
+    <!-- Featured Trail & Marathon Strip (shown on Explore when unfiltered) -->
+    <section id="spotlightSection" class="space-y-2.5">
+      <div class="flex items-center justify-between px-1">
+        <div class="flex items-center gap-2">
+          <span class="w-1.5 h-4 rounded-full bg-gradient-to-b from-emerald-500 to-sky-500"></span>
+          <h2 class="text-sm sm:text-base font-bold text-[var(--foreground)]">Flagship 2027 Highlights</h2>
+        </div>
+        <span class="text-xs text-[var(--muted-foreground)] hidden sm:inline">Scroll for major ultras &amp; marathons →</span>
+      </div>
+      <div id="spotlightStrip" class="flex gap-3 overflow-x-auto no-scrollbar pb-1"></div>
+    </section>
+
+    <!-- Search + Quick Chips + Filters -->
+    <section id="filterBar" class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-3 sm:p-4 space-y-3 shadow-sm">
+      <div class="flex flex-col sm:flex-row gap-2">
+        <div class="relative flex-1 min-w-0">
+          <svg class="w-4 h-4 text-[var(--muted-foreground)] absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input
+            id="searchInput"
+            type="text"
+            placeholder="Search race name, venue, state, or distance (e.g. Cameron, Penang, 50KM)..."
+            class="w-full pl-10 pr-8 py-2.5 text-xs sm:text-sm rounded-xl bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)] placeholder:text-[var(--placeholder)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]/40 focus:border-[var(--primary)] transition"
+          />
+          <button id="clearSearchBtn" class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-[var(--muted-foreground)] hover:text-[var(--foreground)] text-xs cursor-pointer" title="Clear search">✕</button>
+        </div>
+        <div class="flex items-center gap-2 shrink-0">
+          <button
+            id="toggleFiltersBtn"
+            class="sm:hidden flex-1 inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl text-xs font-semibold bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)] cursor-pointer"
+          >
+            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg>
+            Filters
+          </button>
+          <button
+            id="resetFiltersBtn"
+            class="px-3.5 py-2.5 rounded-xl text-xs font-semibold text-[var(--muted-foreground)] hover:text-[var(--foreground)] hover:bg-[var(--secondary)] bg-[var(--background)] border border-[var(--border)] cursor-pointer whitespace-nowrap transition"
+          >
+            Reset
+          </button>
+        </div>
+      </div>
+
+      <!-- Quick Category Chips -->
+      <div id="quickChips" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5"></div>
+
+      <!-- Dropdown Filters -->
+      <div id="filterSelects" class="hidden sm:grid sm:grid-cols-2 lg:grid-cols-4 gap-2 pt-1 border-t border-[var(--border)]/60 sm:border-0 sm:pt-0">
+        <select id="typeFilter" class="px-3 py-2 text-xs font-medium rounded-xl bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]/40">
+          <option value="">All Event Types</option>
+        </select>
+        <select id="stateFilter" class="px-3 py-2 text-xs font-medium rounded-xl bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]/40">
+          <option value="">All States / Regions</option>
+        </select>
+        <select id="sourceFilter" class="px-3 py-2 text-xs font-medium rounded-xl bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]/40">
+          <option value="">All Platforms</option>
+        </select>
+        <select id="statusFilter" class="px-3 py-2 text-xs font-medium rounded-xl bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]/40">
+          <option value="">All Statuses</option>
+          <option value="Open">Open Registration</option>
+          <option value="TBA">TBA (Link Pending)</option>
+          <option value="Closed">Closed / Sold Out</option>
+        </select>
+      </div>
+    </section>
+
+    <!-- List View -->
+    <section id="listSection" class="space-y-3">
+      <div id="monthJumpBar" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-0.5"></div>
+      <main id="listView" class="space-y-6"></main>
+    </section>
+
+    <!-- Famous / Marquee Events View -->
+    <section id="famousView" class="hidden space-y-4">
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 sm:p-5 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div>
+          <div class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-amber-600 dark:text-amber-400 mb-1">
+            <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            Marquee Series
+          </div>
+          <h2 class="text-base sm:text-xl font-extrabold text-[var(--foreground)] tracking-tight">Famous Malaysia Running &amp; Trail Events</h2>
+          <p class="text-xs sm:text-sm text-[var(--muted-foreground)] mt-0.5">Malaysia's iconic bucket-list road marathons, city series &amp; flagship ultras — including annual races awaiting 2027 dates.</p>
+        </div>
+        <div id="famousFilterPills" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar whitespace-nowrap shrink-0"></div>
+      </div>
+      <div id="famousGrid" class="grid grid-cols-1 md:grid-cols-2 gap-3.5"></div>
+    </section>
+
+    <!-- Auto-Separated Categories View -->
+    <section id="categoriesView" class="hidden space-y-4">
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-3 sm:p-4 shadow-sm space-y-3">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+          <div>
+            <h2 class="text-sm sm:text-base font-extrabold text-[var(--foreground)]">Auto-Separated Categories</h2>
+            <p class="text-xs text-[var(--muted-foreground)]">Automatically grouped from event titles &amp; distances. Multi-distance races appear under each matching category.</p>
+          </div>
+          <span id="catActiveSummary" class="text-xs font-semibold px-2.5 py-1 rounded-full bg-[var(--secondary)] text-[var(--secondary-foreground)] self-start sm:self-auto tabular-nums whitespace-nowrap"></span>
+        </div>
+        <div id="categoryTabs" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5"></div>
+      </div>
+      <div id="categoriesContent" class="space-y-6"></div>
+    </section>
+
+    <!-- Month Grid Calendar View -->
+    <section id="calendarView" class="hidden space-y-3">
+      <div class="flex flex-wrap items-center justify-between gap-2 bg-[var(--card)] border border-[var(--border)] rounded-2xl px-4 py-3 shadow-sm">
+        <div class="flex items-center gap-1.5">
+          <button id="prevMonthBtn" class="px-3 py-1.5 rounded-lg text-xs font-semibold border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--secondary)] cursor-pointer transition">← Prev</button>
+          <button id="nextMonthBtn" class="px-3 py-1.5 rounded-lg text-xs font-semibold border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--secondary)] cursor-pointer transition">Next →</button>
+        </div>
+        <h2 id="calMonthLabel" class="text-sm sm:text-base font-extrabold text-[var(--foreground)] tracking-tight">January 2027</h2>
+        <span id="calMonthCount" class="text-xs px-2.5 py-1 rounded-full bg-[var(--secondary)] text-[var(--secondary-foreground)] font-semibold tabular-nums"></span>
+      </div>
+
+      <div id="calLegend" class="flex flex-wrap items-center gap-x-3.5 gap-y-1.5 px-1 text-xs text-[var(--muted-foreground)]"></div>
+
+      <div class="overflow-x-auto">
+        <div class="min-w-[320px] bg-[var(--card)] border border-[var(--border)] rounded-2xl overflow-hidden shadow-sm">
+          <div class="grid grid-cols-7 border-b border-[var(--border)] text-center text-xs font-semibold text-[var(--muted-foreground)] bg-[var(--background)]">
+            <div class="py-2.5">Sun</div>
+            <div class="py-2.5">Mon</div>
+            <div class="py-2.5">Tue</div>
+            <div class="py-2.5">Wed</div>
+            <div class="py-2.5">Thu</div>
+            <div class="py-2.5">Fri</div>
+            <div class="py-2.5">Sat</div>
+          </div>
+          <div id="calendarGrid" class="grid grid-cols-7 divide-x divide-y divide-[var(--border)]"></div>
+        </div>
+      </div>
+
+      <div id="dayAgenda" class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 space-y-3 shadow-sm"></div>
+    </section>
+
+    <!-- Sources & Sync Report -->
+    <section id="sourcesView" class="hidden space-y-4">
+      <div class="grid grid-cols-1 lg:grid-cols-5 gap-4">
+        <div class="lg:col-span-2 bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 space-y-3.5 shadow-sm">
+          <div class="pb-2.5 border-b border-[var(--border)]">
+            <h2 class="text-sm font-bold text-[var(--foreground)]">Events by Platform</h2>
+            <p class="text-xs text-[var(--muted-foreground)] mt-0.5">Primary registration site after deduplication</p>
+          </div>
+          <div id="platformBars" class="space-y-3"></div>
+        </div>
+
+        <div class="lg:col-span-3 bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 space-y-3 shadow-sm">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-2.5 border-b border-[var(--border)]">
+            <div>
+              <h2 class="text-sm font-bold text-[var(--foreground)]">Aggregator Feed Status</h2>
+              <p id="syncTimestamp" class="text-xs text-[var(--muted-foreground)] mt-0.5"></p>
+            </div>
+            <span id="syncSummaryBadge" class="text-xs px-2.5 py-1 rounded-full bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border border-emerald-500/30 font-semibold self-start sm:self-auto tabular-nums"></span>
+          </div>
+          <div id="sourcesList" class="divide-y divide-[var(--border)]"></div>
+        </div>
+      </div>
+
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 shadow-sm">
+        <div class="space-y-1.5 min-w-0">
+          <div class="text-xs font-bold text-[var(--foreground)]">Refresh live data or download dataset</div>
+          <code id="refreshCmd" class="block text-xs text-[var(--code-foreground)] bg-[var(--background)] border border-[var(--border)] rounded-xl px-3 py-2 overflow-x-auto whitespace-nowrap">python3 /home/antigravity/malaysia-run-calendar/fetch_events.py</code>
+        </div>
+        <div class="flex items-center gap-2 shrink-0">
+          <button id="copyCmdBtn" class="px-3 py-2 rounded-xl text-xs font-semibold bg-[var(--secondary)] text-[var(--secondary-foreground)] hover:opacity-90 cursor-pointer transition">Copy cmd</button>
+          <button id="exportJsonBtn" class="px-3 py-2 rounded-xl text-xs font-semibold bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90 cursor-pointer transition">JSON</button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="pt-2 pb-4 text-center text-xs text-[var(--muted-foreground)]">
+      Built for the Malaysian running &amp; trail community · Verify final cut-off times &amp; entry fees on each official registration site.
+    </footer>
+  </div>
+
+  <!-- Event Detail Modal -->
+  <div id="eventModal" class="hidden fixed inset-0 z-50 flex items-end sm:items-center justify-center p-0 sm:p-4 bg-black/55 backdrop-blur-[2px]">
+    <div class="modal-panel w-full sm:max-w-lg bg-[var(--card)] border border-[var(--border)] rounded-t-3xl sm:rounded-3xl shadow-2xl overflow-hidden max-h-[92vh] flex flex-col">
+      <div id="modalAccentBar" class="h-2 w-full bg-[var(--primary)]"></div>
+      <div class="flex items-start justify-between gap-3 p-5 pb-3.5 border-b border-[var(--border)]">
+        <div class="min-w-0 space-y-2">
+          <div id="modalBadges" class="flex flex-wrap gap-1.5"></div>
+          <h3 id="modalTitle" class="text-base sm:text-xl font-extrabold text-[var(--foreground)] leading-snug tracking-tight"></h3>
+        </div>
+        <button id="closeModalBtn" class="px-2.5 py-1.5 rounded-xl text-xs font-semibold text-[var(--muted-foreground)] hover:text-[var(--foreground)] hover:bg-[var(--secondary)] border border-[var(--border)] cursor-pointer transition shrink-0">Close</button>
+      </div>
+      <div id="modalBody" class="p-5 space-y-3 overflow-y-auto"></div>
+      <div id="modalActions" class="p-4 sm:p-5 border-t border-[var(--border)] flex flex-wrap gap-2 bg-[var(--background)]"></div>
+    </div>
+  </div>
+
+  <script>
+    const PAYLOAD = /*__PAYLOAD_START__*/{"events":[{"title":"Fun Run Rahmah KPDN Negeri Johor 2026 (FRRKNJ2026)","date":"2026-12-12","date_display":"12th Dec 2026","time":"","venue":"Tapak Parkir B, Angsana Mall, Johor Bahru","state":"Johor","type":"Road / Fun Run","distances":[],"price":"","status":"Closed","source":"RaceXasia","registration_url":"https://www.racexasia.com/event/fun-run-rahmah-kpdn-negeri-johor-2026-frrknj2026-frrj26","sources":["RaceXasia"]},{"title":"CIDB Half Marathon 2026","date":"2026-12-13","date_display":"13th Dec 2026","time":"","venue":"Dataran Putrajaya","state":"Putrajaya","type":"Marathon / Half","distances":["21KM"],"price":"","status":"Closed","source":"RaceXasia","registration_url":"https://www.racexasia.com/event/cidb-half-marathon-2026-cidb26","sources":["RaceXasia"]},{"title":"Larian Kita Jubli Perak","date":"2026-12-13","date_display":"13th Dec 2026","time":"","venue":"Stadium Sultan Suleiman Klang","state":"Selangor","type":"Road / Fun Run","distances":[],"price":"","status":"Closed","source":"RaceXasia","registration_url":"https://www.racexasia.com/event/larian-kita-jubli-perak-lkjp26","sources":["RaceXasia"]},{"title":"Prihatin Run - Larian Rakan Muda 3.0","date":"2026-12-13","date_display":"13th Dec 2026","time":"","venue":"Dataran Kemerdekaan Shah Alam","state":"Selangor","type":"Road / Fun Run","distances":[],"price":"","status":"Closed","source":"RaceXasia","registration_url":"https://www.racexasia.com/event/prihatin-run-larian-rakan-muda-3-0-phrm26","sources":["RaceXasia"]},{"title":"Speedway Run","date":"2026-12-13","date_display":"13th Dec 2026","time":"","venue":"Dataran DBKL, Kuala Lumpur","state":"Kuala Lumpur","type":"Road / Fun Run","distances":[],"price":"","status":"Closed","source":"RaceXasia","registration_url":"https://www.racexasia.com/event/speedway-run-spdr26","sources":["RaceXasia"]},{"title":"Big Breakfast Run 2026","date":"2026-12-20","date_display":"20th Dec 2026","time":"","venue":"Dataran DBKL","state":"Kuala Lumpur","type":"Road / Fun Run","distances":[],"price":"","status":"Closed","source":"RaceXasia","registration_url":"https://www.racexasia.com/event/big-breakfast-run-2026-bbfr26","sources":["RaceXasia"]},{"title":"Shah Alam East Half Marathon 2026","date":"2026-12-20","date_display":"20th Dec 2026","time":"","venue":"Padang Kejiranan Komuniti Bukit Jelutong","state":"Selangor","type":"Marathon / Half","distances":["21KM"],"price":"","status":"Closed","source":"RaceXasia","registration_url":"https://www.racexasia.com/event/shah-alam-east-half-marathon-2026-sehm26","sources":["RaceXasia"]},{"title":"Malaysia Dominator Virtual Marathon 2026","date":"2026-12-25","date_display":"25th Dec 2026","time":"","venue":"Anywhere","state":"Virtual","type":"Virtual","distances":["42KM"],"price":"","status":"Closed","source":"RaceXasia","registration_url":"https://www.racexasia.com/event/malaysia-dominator-virtual-marathon-2026-mdvm26","sources":["RaceXasia"]},{"title":"OG 8th Anniversary Run - Bukit Mertajam","date":"2026-12-27","date_display":"27th Dec 2026","time":"07:00 AM","venue":"Penang","state":"Penang","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"JomRun","registration_url":"https://www.jomrun.com/event/OG-8th-Anniversary-Run-Bukit-Mertajam","sources":["JomRun"]},{"title":"The Good Vibes Run 2026","date":"2026-12-27","date_display":"27th Dec 2026","time":"","venue":"Dataran DBKL, Kuala Lumpur","state":"Kuala Lumpur","type":"Road / Fun Run","distances":[],"price":"","status":"Closed","source":"RaceXasia","registration_url":"https://www.racexasia.com/event/the-good-vibes-run-2026-tgvr26","sources":["RaceXasia"]},{"title":"Decathlon Merdeka 118 Virtual Run","date":"2026-12-31","date_display":"Thu, 31 Dec 2026","time":"Anytime","venue":"Anywhere","state":"Virtual","type":"Virtual","distances":[],"price":"","status":"Open","source":"Howei","registration_url":"https://howei.com/event_details/decathlonmerdeka118virtualrun","sources":["Howei"]},{"title":"Saya Anak Malaysia 1.0 Virtual Run 2026","date":"2026-12-31","date_display":"31st Dec 2026","time":"","venue":"Anywhere","state":"Virtual","type":"Virtual","distances":[],"price":"","status":"Closed","source":"RaceXasia","registration_url":"https://www.racexasia.com/event/saya-anak-malaysia-1-0-virtual-run-2026-amvr26","sources":["RaceXasia"]},{"title":"Saya Anak Malaysia 2.0 Virtual Run 2026","date":"2026-12-31","date_display":"31st Dec 2026","time":"","venue":"Anywhere","state":"Virtual","type":"Virtual","distances":[],"price":"","status":"Closed","source":"RaceXasia","registration_url":"https://www.racexasia.com/event/saya-anak-malaysia-2-0-virtual-run-2026-alvr26","sources":["RaceXasia"]},{"title":"Experience Kedah After Dark Run","date":"2027-01-01","date_display":"Fri, 01 Jan 2027","time":"","venue":"Kedah","state":"Kedah","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"NR Global (ExperienceNR)","registration_url":"https://experiencenr.com/events/experience-kedah-after-dark-run-2027","sources":["NR Global (ExperienceNR)"]},{"title":"KL New Year Run 2027","date":"2027-01-01","date_display":"1st Jan 2027","time":"","venue":"Dataran Merdeka, Kuala Lumpur","state":"Kuala Lumpur","type":"Road / Fun Run","distances":[],"price":"","status":"Closed","source":"RaceXasia","registration_url":"https://www.racexasia.com/event/kl-new-year-run-2027-nykl27","sources":["RaceXasia"]},{"title":"New Year Resolution Charity Run ( JomRun / CPS )","date":"2027-01-01","date_display":"Fri, 01 Jan 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"JomRun","registration_url":"https://www.jomrun.com/event/New-Year-Resolution-Charity-Run-2027","sources":["JomRun"]},{"title":"New Year Tasik Melati Run","date":"2027-01-01","date_display":"1-2 Jan 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"Info Larian Malaysia","registration_url":"https://kakirunning.my/event/new-year-tasik-melati-run-2027-9th-edition/","sources":["Info Larian Malaysia"]},{"title":"Putrajaya New Year Run 2027","date":"2027-01-01","date_display":"1st Jan 2027","time":"","venue":"Dataran Putrajaya","state":"Putrajaya","type":"Road / Fun Run","distances":[],"price":"","status":"Closed","source":"RaceXasia","registration_url":"https://www.racexasia.com/event/putrajaya-new-year-run-2027-ptny27","sources":["RaceXasia"]},{"title":"Subuh 5KM","date":"2027-01-01","date_display":"Fri, 01 Jan 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Road / Fun Run","distances":["5KM"],"price":"","status":"Open","source":"CheckPointSpot (via Info Larian)","registration_url":"https://checkpointspot.asia/event/subuh-5km-run","sources":["CheckPointSpot (via Info Larian)"]},{"title":"Bukit Kiara Challenge ( CPS / RaceXAsia )","date":"2027-01-02","date_display":"2-3 Jan 2027","time":"","venue":"Kuala Lumpur","state":"Kuala Lumpur","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"CheckPointSpot (via Info Larian)","registration_url":"https://checkpointspot.asia/event/bukit-kiara-ultra-2027","sources":["CheckPointSpot (via Info Larian)"]},{"title":"Bukit Kiara Ultra Challenge 2027","date":"2027-01-02","date_display":"2nd Jan 2027","time":"","venue":"Wisma WIM, TTDI, Kuala Lumpur","state":"Kuala Lumpur","type":"Trail / Ultra","distances":[],"price":"","status":"Closed","source":"RaceXasia","registration_url":"https://www.racexasia.com/event/bukit-kiara-ultra-challenge-2027-bkuc27","sources":["RaceXasia"]},{"title":"Kopi Lari 7km Morning Run -Kedah","date":"2027-01-02","date_display":"Sat, 02 Jan 2027","time":"","venue":"Kedah","state":"Kedah","type":"Road / Fun Run","distances":["7KM"],"price":"","status":"Open","source":"CheckPointSpot (via Info Larian)","registration_url":"https://checkpointspot.asia/event/kopi-lari-7KM-morning-run-2027-volume-II","sources":["CheckPointSpot (via Info Larian)"]},{"title":"New Year @ Tasik Melati Run","date":"2027-01-02","date_display":"Sat, 02 Jan 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"NR Global (ExperienceNR)","registration_url":"https://experiencenr.com/events/new-year-tasik-melati-run-2027-9th-edition","sources":["NR Global (ExperienceNR)"]},{"title":"New Year Run - Alor Setar","date":"2027-01-02","date_display":"Sat, 02 Jan 2027","time":"","venue":"Kedah","state":"Kedah","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"JomRun","registration_url":"https://www.jomrun.com/event/New-Year-Run-2027-Alor-Setar","sources":["JomRun"]},{"title":"Bendang Briskwalk 2027","date":"2027-01-03","date_display":"Sun, 3 Jan 2027","time":"7.45 AM","venue":"PPK Kampung Pelet, Permatang Pauh","state":"Penang","type":"Walk / Fun Run","distances":[],"price":"","status":"Open","source":"Howei","registration_url":"https://howei.com/event_details/bendangbriskwalk2026","sources":["Howei"]},{"title":"Golden Paddy. Half Marathon","date":"2027-01-03","date_display":"Sun, 03 Jan 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Marathon / Half","distances":["21KM"],"price":"","status":"Closed","source":"Info Larian Malaysia","registration_url":"https://sbrcwalkrun.com/event/GPHM27","sources":["Info Larian Malaysia"]},{"title":"Icare Rx Charity Run","date":"2027-01-03","date_display":"Sun, 03 Jan 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"CheckPointSpot (via Info Larian)","registration_url":"https://checkpointspot.asia/event/icare-rx-charity-run-2027","sources":["CheckPointSpot (via Info Larian)"]},{"title":"Matcha 5km Ipoh Fun Run","date":"2027-01-03","date_display":"Sun, 03 Jan 2027","time":"","venue":"Perak","state":"Perak","type":"Road / Fun Run","distances":["5KM"],"price":"","status":"Open","source":"Info Larian Malaysia","registration_url":"http://t2u.asia/e/52980","sources":["Info Larian Malaysia"]},{"title":"Melaka World Heritage Half Marathon Hey V Run 7.0","date":"2027-01-03","date_display":"Sun, 03 Jan 2027","time":"","venue":"Melaka","state":"Melaka","type":"Marathon / Half","distances":["21KM"],"price":"","status":"Open","source":"CheckPointSpot (via Info Larian)","registration_url":"https://checkpointspot.asia/event/melaka-world-heritage-half-marathon27","sources":["CheckPointSpot (via Info Larian)"]},{"title":"UiTM Ultra Vol 9","date":"2027-01-08","date_display":"8-10 Jan 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Trail / Ultra","distances":[],"price":"","status":"Closed","source":"Info Larian Malaysia","registration_url":"https://uitmultra.com/","sources":["Info Larian Malaysia"]},{"title":"16 Sierra Candytopia Run","date":"2027-01-09","date_display":"Sat, 09 Jan 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"JomRun","registration_url":"https://www.jomrun.com/event/16-Sierra-Candytopia-Run","sources":["JomRun"]},{"title":"AZH New Year Charity Run","date":"2027-01-09","date_display":"Sat, 09 Jan 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"CheckPointSpot (via Info Larian)","registration_url":"https://checkpointspot.asia/event/azh-new-year-charity-run27","sources":["CheckPointSpot (via Info Larian)"]},{"title":"B-Quick Khao Yai Marathon","date":"2027-01-09","date_display":"9-10 Jan 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Marathon / Half","distances":["42KM"],"price":"","status":"Open","source":"Info Larian Malaysia","registration_url":"https://run.checkrace.com/event/kym27","sources":["Info Larian Malaysia"]},{"title":"Happy Steps Glow Walk 2027","date":"2027-01-09","date_display":"9th Jan 2027","time":"06:00 PM","venue":"Malaysia (check event page)","state":"Malaysia","type":"Walk / Fun Run","distances":[],"price":"","status":"Open","source":"JomRun","registration_url":"https://www.jomrun.com/event/Happy-Steps-Glow-Walk-2027","sources":["JomRun"]},{"title":"Melewar Fun Run 3.0","date":"2027-01-09","date_display":"Sat, 9 Jan 2027","time":"7.00 AM","venue":"Padang Awam Seri Menanti, Kuala Pilah","state":"Negeri Sembilan","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"Howei","registration_url":"https://howei.com/event_details/melewarfunrun30","sources":["Howei","Info Larian Malaysia"]},{"title":"OG Night Rush","date":"2027-01-09","date_display":"Sat, 09 Jan 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"JomRun","registration_url":"https://www.jomrun.com/event/OG-NIGHT-RUSH-2027","sources":["JomRun"]},{"title":"Pekan Rabu Half Marathon","date":"2027-01-09","date_display":"Sat, 09 Jan 2027","time":"","venue":"Pahang","state":"Pahang","type":"Marathon / Half","distances":["21KM"],"price":"","status":"Open","source":"Howei","registration_url":"https://howei.com/registration/2630/token/ILM","sources":["Howei"]},{"title":"Southville City Roborun 7km","date":"2027-01-09","date_display":"Sat, 09 Jan 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Road / Fun Run","distances":["7KM"],"price":"","status":"Open","source":"JomRun","registration_url":"https://www.jomrun.com/event/Southville-City-RoboRun-7KM-Powered-by-Mah-Sing","sources":["JomRun"]},{"title":"Chinese New Year Run 2027 Powered by JomRun®","date":"2027-01-10","date_display":"10th Jan 2027","time":"06:15 AM","venue":"Malaysia (check event page)","state":"Malaysia","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"JomRun","registration_url":"https://www.jomrun.com/event/Chinese-New-Year-Run-2027-Powered-by-JomRun","sources":["JomRun"]},{"title":"Dua Malaysia","date":"2027-01-10","date_display":"Sun, 10 Jan 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"Info Larian Malaysia","registration_url":"https://duamalaysia.com/","sources":["Info Larian Malaysia"]},{"title":"Indoor Steps Challenge 2026","date":"2027-01-10","date_display":"10th Jan 2027","time":"","venue":"Anywhere","state":"Virtual","type":"Virtual","distances":[],"price":"","status":"Closed","source":"RaceXasia","registration_url":"https://www.racexasia.com/event/indoor-steps-challenge-2026-iscv26","sources":["RaceXasia"]},{"title":"Johor Bahru City Half Marathon","date":"2027-01-10","date_display":"Sun, 10 Jan 2027","time":"","venue":"Johor","state":"Johor","type":"Marathon / Half","distances":["21KM"],"price":"","status":"Open","source":"JomRun","registration_url":"https://www.jomrun.com/event/Johor-Bahru-City-Half-Marathon-2027-Powered-by-JomRun","sources":["JomRun"]},{"title":"Kopi Bara Run - Taiping","date":"2027-01-10","date_display":"Sun, 10 Jan 2027","time":"","venue":"Perak","state":"Perak","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"Howei","registration_url":"https://howei.com/registration/2645/token/ILM","sources":["Howei"]},{"title":"Kuching Half Marathon","date":"2027-01-10","date_display":"Sun, 10 Jan 2027","time":"","venue":"Sarawak","state":"Sarawak","type":"Marathon / Half","distances":["21KM"],"price":"","status":"Open","source":"JomRun","registration_url":"https://www.jomrun.com/event/Kuching-Half-Marathon-2027-Powered-By-Ultron","sources":["JomRun"]},{"title":"Larian Semangat Johor","date":"2027-01-10","date_display":"Sun, 10 Jan 2027","time":"","venue":"Johor","state":"Johor","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"JomRun","registration_url":"https://www.jomrun.com/event/Larian-Semangat-Johor-Powered-By-JomRun","sources":["JomRun"]},{"title":"Mamee Monster Run ( CPS / Raceroster ) NEW DATE","date":"2027-01-10","date_display":"Sun, 10 Jan 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"CheckPointSpot (via Info Larian)","registration_url":"https://checkpointspot.asia/event/mamee-monster-run-2026","sources":["CheckPointSpot (via Info Larian)"]},{"title":"Mamee Monster Run 2026","date":"2027-01-10","date_display":"10th Jan 2027","time":"","venue":"Dataran Putrajaya","state":"Putrajaya","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"RaceXasia","registration_url":"https://www.racexasia.com/event/mamee-monster-run-2026-mamr26","sources":["RaceXasia"]},{"title":"New Year Heroes Charity Run - KL ( CPS / RaceXAsia )","date":"2027-01-10","date_display":"Sun, 10 Jan 2027","time":"","venue":"Kuala Lumpur","state":"Kuala Lumpur","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"CheckPointSpot (via Info Larian)","registration_url":"https://checkpointspot.asia/event/new-year-heroes-charity-run-2027","sources":["CheckPointSpot (via Info Larian)"]},{"title":"New Year Heroes Charity Run 2027","date":"2027-01-10","date_display":"10th Jan 2027","time":"","venue":"Alam Damai Recreation Park, Taman Alam Damai, KL","state":"Kuala Lumpur","type":"Road / Fun Run","distances":[],"price":"","status":"Closed","source":"RaceXasia","registration_url":"https://www.racexasia.com/event/new-year-heroes-charity-run-2027-nyhc27","sources":["RaceXasia"]},{"title":"New Year Run - Seri Manjung","date":"2027-01-10","date_display":"Sun, 10 Jan 2027","time":"","venue":"Perak","state":"Perak","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"JomRun","registration_url":"https://www.jomrun.com/event/New-Year-Run-2027-Seri-Manjung","sources":["JomRun"]},{"title":"No Retreat No Surrender Virtual Marathon 2026","date":"2027-01-10","date_display":"10th Jan 2027","time":"","venue":"Anywhere","state":"Virtual","type":"Virtual","distances":["42KM"],"price":"","status":"Closed","source":"RaceXasia","registration_url":"https://www.racexasia.com/event/no-retreat-no-surrender-virtual-marathon-2026-nrsv26","sources":["RaceXasia"]},{"title":"SkyClimb - Penang Hill Hiking Challenge","date":"2027-01-10","date_display":"Sun, 10 Jan 2027","time":"","venue":"Penang","state":"Penang","type":"Trail / Ultra","distances":[],"price":"","status":"Open","source":"Howei","registration_url":"https://howei.com/registration/2652/token/ILM","sources":["Howei"]},{"title":"SkyClimb 2027- Penang Hill Hiking Challenge","date":"2027-01-10","date_display":"Sun, 10 Jan 2027","time":"07:30 AM","venue":"Penang Hill Heritage Arch, Penang Hilltop","state":"Penang","type":"Trail / Ultra","distances":[],"price":"","status":"Open","source":"Howei","registration_url":"https://howei.com/event_details/skyclimb2027penanghillhikingchallenge","sources":["Howei"]},{"title":"Stand Together Malaysia Virtual Marathon 2026 (Batch 2)","date":"2027-01-10","date_display":"10th Jan 2027","time":"","venue":"Anywhere","state":"Virtual","type":"Virtual","distances":["42KM"],"price":"","status":"Closed","source":"RaceXasia","registration_url":"https://www.racexasia.com/event/stand-together-malaysia-virtual-marathon-2026-batch-2-stmv26","sources":["RaceXasia"]},{"title":"Route 68 Ultra","date":"2027-01-13","date_display":"13-17 Jan 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Trail / Ultra","distances":[],"price":"","status":"Open","source":"CheckPointSpot (via Info Larian)","registration_url":"https://checkpointspot.asia/event/route68-2027","sources":["CheckPointSpot (via Info Larian)"]},{"title":"Blooming Butterfly Fun Run","date":"2027-01-17","date_display":"Sun, 17 Jan 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"HeyJom (via Info Larian)","registration_url":"https://www.heyjom.com/event/blooming-butterfly-fun-run","sources":["HeyJom (via Info Larian)"]},{"title":"City Ride Edisi Ke-11","date":"2027-01-17","date_display":"Sun, 17 Jan 2027","time":"7:00 AM","venue":"Padang Kota Lama","state":"Malaysia","type":"Multi-sport / Ride","distances":[],"price":"","status":"Open","source":"Howei","registration_url":"https://howei.com/event_details/cityrideedisike11","sources":["Howei"]},{"title":"Decathlon Klippa Fun Run 2027","date":"2027-01-17","date_display":"Sun, 17 Jan 2027","time":"7.00 AM","venue":"Decathlon Klippa, Batu Kawan,","state":"Penang","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"Howei","registration_url":"https://howei.com/event_details/decathlonklippaanniversaryfunrun2027","sources":["Howei"]},{"title":"Jazz Pink Run","date":"2027-01-17","date_display":"Sun, 17 Jan 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"Info Larian Malaysia","registration_url":"http://t2u.asia/e/53102","sources":["Info Larian Malaysia"]},{"title":"Jazz Pink Run: Run for a New You","date":"2027-01-17","date_display":"Sun, 17 Jan 2027","time":"7.00 AM","venue":"Jazz Hotel Penang","state":"Penang","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"Howei","registration_url":"https://howei.com/event_details/jazzpinkrunrunforanewyou","sources":["Howei"]},{"title":"Kota Kinabalu Marathon","date":"2027-01-17","date_display":"Sun, 17 Jan 2027","time":"","venue":"Sabah","state":"Sabah","type":"Marathon / Half","distances":["42KM"],"price":"","status":"Open","source":"JomRun","registration_url":"https://www.jomrun.com/event/Kota-Kinabalu-Marathon-2027-Powered-By-JomRun","sources":["JomRun"]},{"title":"Meow Run Shah Alam 2027","date":"2027-01-17","date_display":"Sun, 17 Jan 2027","time":"19:00-22:00","venue":"Bukit Jelutong Space U8","state":"Selangor","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"Howei","registration_url":"https://howei.com/event_details/meowrunshahalam2027","sources":["Howei"]},{"title":"Nasi Lemak New Year Run - Miri","date":"2027-01-17","date_display":"Sun, 17 Jan 2027","time":"","venue":"Sarawak","state":"Sarawak","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"JomRun","registration_url":"https://www.jomrun.com/event/Nasi-Lemak-New-Year-Run-2027","sources":["JomRun"]},{"title":"New Year Run - Ipoh","date":"2027-01-17","date_display":"Sun, 17 Jan 2027","time":"","venue":"Perak","state":"Perak","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"JomRun","registration_url":"https://www.jomrun.com/event/New-Year-Run-2027-Ipoh","sources":["JomRun"]},{"title":"Nutriplus Makan Run Fest","date":"2027-01-17","date_display":"Sun, 17 Jan 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"CheckPointSpot (via Info Larian)","registration_url":"https://checkpointspot.asia/event/nutriplus-makan-run-fest-2026","sources":["CheckPointSpot (via Info Larian)"]},{"title":"Run Snap Repeat","date":"2027-01-17","date_display":"Sun, 17 Jan 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Road / Fun Run","distances":[],"price":"","status":"Closed","source":"Info Larian Malaysia","registration_url":"http://t2u.asia/e/52124","sources":["Info Larian Malaysia"]},{"title":"Denai Run 2027 @ Permatang Pasir","date":"2027-01-23","date_display":"Sat, 23 Jan 2027","time":"07:45 AM","venue":"Jeti Mee Udang Pengkalan Tambang, Permatang Pasir","state":"Malaysia","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"Howei","registration_url":"https://howei.com/event_details/denairun2027permatangpasir","sources":["Howei"]},{"title":"Puncak Alam Night Run","date":"2027-01-23","date_display":"Sat, 23 Jan 2027","time":"","venue":"Selangor","state":"Selangor","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"CheckPointSpot (via Info Larian)","registration_url":"https://checkpointspot.asia/event/puncak-alam-night-run-2027","sources":["CheckPointSpot (via Info Larian)"]},{"title":"Tok Dun MD2 Challenge","date":"2027-01-23","date_display":"Sat, 23 Jan 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"Info Larian Malaysia","registration_url":"https://kakirunning.my/event/tok-dun-md2-challenge/","sources":["Info Larian Malaysia"]},{"title":"Twincity Marathon","date":"2027-01-23","date_display":"23-24 Jan 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Marathon / Half","distances":["42KM"],"price":"","status":"Closed","source":"Info Larian Malaysia","registration_url":"https://twincitymarathon.com/","sources":["Info Larian Malaysia"]},{"title":"Bintulu Half Marathon","date":"2027-01-24","date_display":"Sun, 24 Jan 2027","time":"","venue":"Sarawak","state":"Sarawak","type":"Marathon / Half","distances":["21KM"],"price":"","status":"Open","source":"JomRun","registration_url":"https://www.jomrun.com/event/Bintulu-Half-Marathon-2027-Powered-by-JomRun","sources":["JomRun"]},{"title":"Costume Fun Run","date":"2027-01-24","date_display":"Sun, 24 Jan 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"CheckPointSpot (via Info Larian)","registration_url":"https://checkpointspot.asia/event/costume-fun-run-2026","sources":["CheckPointSpot (via Info Larian)"]},{"title":"Jesselton Half Marathon","date":"2027-01-24","date_display":"Sun, 24 Jan 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Marathon / Half","distances":["21KM"],"price":"","status":"Open","source":"Ticket2U (via Info Larian)","registration_url":"https://www.ticket2u.com.my/event/51688/jesselton-half-marathon-2027","sources":["Ticket2U (via Info Larian)"]},{"title":"Larian Denai Gantok","date":"2027-01-24","date_display":"Sun, 24 Jan 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Road / Fun Run","distances":[],"price":"","status":"TBA","source":"Info Larian Malaysia","registration_url":"https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html","sources":["Info Larian Malaysia"]},{"title":"Lunar New Year Run","date":"2027-01-24","date_display":"Sun, 24 Jan 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"HeyJom (via Info Larian)","registration_url":"https://www.heyjom.com/event/lunar-new-year-run-2027","sources":["HeyJom (via Info Larian)"]},{"title":"Melawati Run 2027","date":"2027-01-24","date_display":"24th Jan 2027","time":"","venue":"Lorong Sarawak, Taman Melawati","state":"Sarawak","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"RaceXasia","registration_url":"https://www.racexasia.com/event/melawati-run-2027-wati27","sources":["RaceXasia"]},{"title":"New Year Run - Taiping","date":"2027-01-24","date_display":"Sun, 24 Jan 2027","time":"","venue":"Perak","state":"Perak","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"JomRun","registration_url":"https://www.jomrun.com/event/New-Year-Run-2027-Taiping","sources":["JomRun"]},{"title":"Santorini Botani Run","date":"2027-01-24","date_display":"Sun, 24 Jan 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"HeyJom (via Info Larian)","registration_url":"https://www.heyjom.com/event/santorini-botani-run-2027","sources":["HeyJom (via Info Larian)"]},{"title":"TLM Chinese New Year Run 2027","date":"2027-01-24","date_display":"Sun, 24 Jan 2027","time":"7:00 AM","venue":"Lebuh King, Georgetown","state":"Penang","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"Howei","registration_url":"https://howei.com/event_details/tlmchinesenewyearrun2027","sources":["Howei"]},{"title":"Crossing Into 2027 Virtual Marathon","date":"2027-01-25","date_display":"25th Jan 2027","time":"","venue":"Anywhere","state":"Virtual","type":"Virtual","distances":["42KM"],"price":"","status":"Open","source":"RaceXasia","registration_url":"https://www.racexasia.com/event/crossing-into-2027-virtual-marathon-civm26","sources":["RaceXasia"]},{"title":"Pirate Backyard Ultra Vol 5","date":"2027-01-29","date_display":"Fri, 29 Jan 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Trail / Ultra","distances":[],"price":"","status":"Open","source":"CheckPointSpot (via Info Larian)","registration_url":"https://checkpointspot.asia/event/pirate-backyard-ultra-2027","sources":["CheckPointSpot (via Info Larian)"]},{"title":"SARUNG STRIDE & STRIVE","date":"2027-01-29","date_display":"Fri, 29 Jan 2027","time":"","venue":"KANGAR, Perlis","state":"Perlis","type":"Road / Fun Run","distances":["12KM","5KM","1KM"],"price":"From RM 35","status":"Open","source":"NR Global (ExperienceNR)","registration_url":"https://experiencenr.com/events/sarung-stride-strive","sources":["NR Global (ExperienceNR)"]},{"title":"Ang Pau Run","date":"2027-01-30","date_display":"Sat, 30 Jan 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"JomRun","registration_url":"https://www.jomrun.com/event/2027-Ang-Pau-Run","sources":["JomRun"]},{"title":"Beach Blaze","date":"2027-01-30","date_display":"Sat, 30 Jan 2027","time":"7.00 AM","venue":"Pantai Lagenda Pekan","state":"Pahang","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"Howei","registration_url":"https://howei.com/event_details/beachblaze","sources":["Howei","Info Larian Malaysia"]},{"title":"Fun Run Karnival Santai Anak Muda","date":"2027-01-30","date_display":"Sat, 30 Jan 2027","time":"7.45 AM","venue":"C-MART Serai Wangi Mall","state":"Malaysia","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"Howei","registration_url":"https://howei.com/event_details/funrunkarnivalsantaianakmuda","sources":["Howei"]},{"title":"Fun Walk Sungai Kechil","date":"2027-01-30","date_display":"Sat, 30 Jan 2027","time":"07:00 AM","venue":"Dataran Sungai Kechil, Nibong Tebal, Pulau Pinang","state":"Penang","type":"Walk / Fun Run","distances":[],"price":"","status":"Open","source":"Howei","registration_url":"https://howei.com/event_details/funwalksungaikechil","sources":["Howei"]},{"title":"Love Kidney Night Fun Run","date":"2027-01-30","date_display":"Sat, 30 Jan 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"CheckPointSpot (via Info Larian)","registration_url":"https://checkpointspot.asia/event/LOVE-KIDNEY-NIGHT-FUN-RUN-2027","sources":["CheckPointSpot (via Info Larian)"]},{"title":"Nature Run X","date":"2027-01-30","date_display":"Sat, 30 Jan 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"HeyJom (via Info Larian)","registration_url":"https://www.heyjom.com/event/nature-run-x","sources":["HeyJom (via Info Larian)"]},{"title":"New Year Run - Sg Petani","date":"2027-01-30","date_display":"Sat, 30 Jan 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"JomRun","registration_url":"https://www.jomrun.com/event/New-Year-Run-2027-Sungai-Petani","sources":["JomRun"]},{"title":"Sarung Stride & Strive","date":"2027-01-30","date_display":"Sat, 30 Jan 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"NR Global (ExperienceNR)","registration_url":"https://experiencenr.com/events/sarung-stride-strive","sources":["NR Global (ExperienceNR)"]},{"title":"Borneo Half Marathon","date":"2027-01-31","date_display":"Sun, 31 Jan 2027","time":"","venue":"Sarawak","state":"Sarawak","type":"Marathon / Half","distances":["21KM"],"price":"","status":"Open","source":"Info Larian Malaysia","registration_url":"http://t2u.asia/e/51414","sources":["Info Larian Malaysia"]},{"title":"KL Bar Run","date":"2027-01-31","date_display":"Sun, 31 Jan 2027","time":"","venue":"Kuala Lumpur","state":"Kuala Lumpur","type":"Road / Fun Run","distances":[],"price":"","status":"TBA","source":"Info Larian Malaysia","registration_url":"https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html","sources":["Info Larian Malaysia"]},{"title":"MAIWP RUN 2027","date":"2027-01-31","date_display":"31st Jan 2027","time":"","venue":"Dataran Putrajaya","state":"Putrajaya","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"RaceXasia","registration_url":"https://www.racexasia.com/event/maiwp-run-2027-mawp27","sources":["RaceXasia"]},{"title":"Malaysia-China Friendship Run 2027","date":"2027-01-31","date_display":"31st Jan 2027","time":"","venue":"Dataran DBKL, Kuala Lumpur","state":"Kuala Lumpur","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"RaceXasia","registration_url":"https://www.racexasia.com/event/malaysia-china-friendship-run-2027-mcfr27","sources":["RaceXasia"]},{"title":"New Year Run - Bukit Mertajam","date":"2027-01-31","date_display":"Sun, 31 Jan 2027","time":"","venue":"Penang","state":"Penang","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"JomRun","registration_url":"https://www.jomrun.com/event/New-Year-Run-2027-Bukit-Mertajam","sources":["JomRun"]},{"title":"Nibong Tebal Biri Biri CNY Run 2027","date":"2027-01-31","date_display":"Sun, 31 Jan 2027","time":"07:00","venue":"Firefly Sanctuary Nibong Tebal","state":"Penang","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"Howei","registration_url":"https://howei.com/event_details/biribiricnyrun","sources":["Howei"]},{"title":"Pantai Malindo Half Marathon 2027","date":"2027-01-31","date_display":"Sun, 31 Jan 2027","time":"5:00 AM","venue":"SRJK(C) Yu Chye, Penang","state":"Penang","type":"Marathon / Half","distances":["21KM"],"price":"","status":"Open","source":"Howei","registration_url":"https://howei.com/event_details/pantaimalindohalfmarathon2027","sources":["Howei"]},{"title":"Race Against Cancer","date":"2027-01-31","date_display":"Sun, 31 Jan 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"HeyJom (via Info Larian)","registration_url":"https://www.heyjom.com/event/race-against-cancer-kl-car-free-morning","sources":["HeyJom (via Info Larian)"]},{"title":"Race Against Cancer KL Car-Free Morning","date":"2027-01-31","date_display":"31st Jan 2027","time":"","venue":"Dataran DBKL, Kuala Lumpur","state":"Kuala Lumpur","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"RaceXasia","registration_url":"https://www.racexasia.com/event/race-against-cancer-kl-car-free-morning-rccf27","sources":["RaceXasia"]},{"title":"Rakan Muda Half Marathon Series - Selangor Edition 2027","date":"2027-01-31","date_display":"31st Jan 2027","time":"","venue":"Dataran Kemerdekaan Shah Alam","state":"Selangor","type":"Marathon / Half","distances":["21KM"],"price":"","status":"Open","source":"RaceXasia","registration_url":"https://www.racexasia.com/event/rakan-muda-half-marathon-series-selangor-edition-2027-rmhm27","sources":["RaceXasia"]},{"title":"Shakeout Run 2026","date":"2027-01-31","date_display":"31st Jan 2027","time":"","venue":"Dataran DBKL, Kuala Lumpur","state":"Kuala Lumpur","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"RaceXasia","registration_url":"https://www.racexasia.com/event/shakeout-run-2026-skot26","sources":["RaceXasia"]},{"title":"Subang Jaya Half Marathon 2027","date":"2027-01-31","date_display":"31st Jan 2027","time":"","venue":"Arena MBSJ Subang Jaya","state":"Selangor","type":"Marathon / Half","distances":["21KM"],"price":"","status":"Open","source":"RaceXasia","registration_url":"https://www.racexasia.com/event/subang-jaya-half-marathon-2027-sjhm27","sources":["RaceXasia"]},{"title":"The Joker Virtual Run 2026","date":"2027-01-31","date_display":"31st Jan 2027","time":"","venue":"Anywhere","state":"Virtual","type":"Virtual","distances":[],"price":"","status":"Closed","source":"RaceXasia","registration_url":"https://www.racexasia.com/event/the-joker-virtual-run-2026-tjvr26","sources":["RaceXasia"]},{"title":"Fresh Start Challenge 2027","date":"2027-02-28","date_display":"Sun, 28 Feb 2027","time":"12:00 AM","venue":"Anywhere","state":"Virtual","type":"Virtual","distances":[],"price":"","status":"Open","source":"Howei","registration_url":"https://howei.com/event_details/freshstartchallenge2027","sources":["Howei"]},{"title":"Pacemakers Anniversary Run ( Heyjom / CPS )","date":"2027-02-28","date_display":"Sun, 28 Feb 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"HeyJom (via Info Larian)","registration_url":"https://www.heyjom.com/event/pacemakers-anniversary-run-2027","sources":["HeyJom (via Info Larian)"]},{"title":"Miri Marathon","date":"2027-03-21","date_display":"Sun, 21 Mar 2027","time":"","venue":"Sarawak","state":"Sarawak","type":"Marathon / Half","distances":["42KM"],"price":"","status":"Open","source":"Info Larian Malaysia","registration_url":"http://www.marathonmiri.com","sources":["Info Larian Malaysia"]},{"title":"Pink Dumbell Run","date":"2027-03-21","date_display":"Sun, 21 Mar 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"Info Larian Malaysia","registration_url":"http://t2u.asia/e/50855","sources":["Info Larian Malaysia"]},{"title":"Seoul Marathon","date":"2027-03-21","date_display":"Sun, 21 Mar 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Marathon / Half","distances":["42KM"],"price":"","status":"Open","source":"Info Larian Malaysia","registration_url":"http://en.dongma.club","sources":["Info Larian Malaysia"]},{"title":"LANGKAWI KILIM ULTRA TRAIL 2027","date":"2027-03-26","date_display":"Fri, 26 Mar 2027","time":"","venue":"LANGKAWI ISLAND, Kedah","state":"Kedah","type":"Trail / Ultra","distances":["50KM","30KM","15KM","5KM"],"price":"From RM 30","status":"Open","source":"NR Global (ExperienceNR)","registration_url":"https://experiencenr.com/events/langkawi-kilim-ultra-trail-2027-2","sources":["NR Global (ExperienceNR)","Info Larian Malaysia"]},{"title":"March RunFest: Grand Prix Race","date":"2027-03-26","date_display":"26-28 Mar 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"CheckPointSpot (via Info Larian)","registration_url":"https://checkpointspot.asia/event/runfest-grand-prix-race-2027","sources":["CheckPointSpot (via Info Larian)"]},{"title":"Bukit Lagong Challenge","date":"2027-03-27","date_display":"27-28 Mar 2027","time":"","venue":"Selangor","state":"Selangor","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"CheckPointSpot (via Info Larian)","registration_url":"https://checkpointspot.asia/event/bukit-lagong-challenge-2027","sources":["CheckPointSpot (via Info Larian)"]},{"title":"Raya Run","date":"2027-03-27","date_display":"Sat, 27 Mar 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"Info Larian Malaysia","registration_url":"http://t2u.asia/e/53363","sources":["Info Larian Malaysia"]},{"title":"5km Meow Run & Walk","date":"2027-03-28","date_display":"Sun, 28 Mar 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Walk / Fun Run","distances":["5KM"],"price":"","status":"Open","source":"CheckPointSpot (via Info Larian)","registration_url":"https://checkpointspot.asia/event/5km-meow-run-walk2027","sources":["CheckPointSpot (via Info Larian)"]},{"title":"Meow Run & Walk","date":"2027-03-28","date_display":"Sun, 28 Mar 2027","time":"07:30","venue":"Dataran MBI","state":"Malaysia","type":"Walk / Fun Run","distances":[],"price":"","status":"Open","source":"Howei","registration_url":"https://howei.com/event_details/meowrunwalk","sources":["Howei"]},{"title":"Tawau City Half Marathon","date":"2027-03-28","date_display":"Sun, 28 Mar 2027","time":"","venue":"Sabah","state":"Sabah","type":"Marathon / Half","distances":["21KM"],"price":"","status":"Open","source":"Info Larian Malaysia","registration_url":"https://tinyurl.com/TawauCityHalfMarathon2027","sources":["Info Larian Malaysia"]},{"title":"QUANTUM Virtual Run 2027","date":"2027-03-31","date_display":"31st Mar 2027","time":"Anytime","venue":"Anywhere","state":"Virtual","type":"Virtual","distances":[],"price":"","status":"Open","source":"RaceXasia","registration_url":"https://www.racexasia.com/event/quantum-virtual-run-2027-qtvr27","sources":["RaceXasia","Howei"]},{"title":"Borneo Ultra Trail Marathon","date":"2027-04-03","date_display":"3-4 Apr 2027","time":"","venue":"Sarawak","state":"Sarawak","type":"Trail / Ultra","distances":["42KM"],"price":"","status":"Open","source":"Info Larian Malaysia","registration_url":"https://www.borneoultra.com/butm/registration","sources":["Info Larian Malaysia"]},{"title":"Kipmall Night Run","date":"2027-04-03","date_display":"Sat, 03 Apr 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"CheckPointSpot (via Info Larian)","registration_url":"https://checkpointspot.asia/event/kipmall-night-run-2027","sources":["CheckPointSpot (via Info Larian)"]},{"title":"Telok Melano Ultra","date":"2027-04-03","date_display":"3-4 Apr 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Trail / Ultra","distances":[],"price":"","status":"Open","source":"GetBIIb (via Info Larian)","registration_url":"https://getbiib.com/events/1832","sources":["GetBIIb (via Info Larian)"]},{"title":"Cybercity Half Marathon","date":"2027-04-04","date_display":"Sun, 04 Apr 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Marathon / Half","distances":["21KM"],"price":"","status":"Open","source":"Info Larian Malaysia","registration_url":"https://tinyurl.com/CybercityHalfMarathon2027","sources":["Info Larian Malaysia"]},{"title":"Kuching Comic Run","date":"2027-04-04","date_display":"Sun, 04 Apr 2027","time":"","venue":"Sarawak","state":"Sarawak","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"CheckPointSpot (via Info Larian)","registration_url":"https://checkpointspot.asia/event/kuching-comic-run-2027","sources":["CheckPointSpot (via Info Larian)"]},{"title":"Merchandise Cybercity Half Marathon 2027","date":"2027-04-04","date_display":"4th Apr 2027","time":"04:00 AM","venue":"Malaysia (check event page)","state":"Malaysia","type":"Marathon / Half","distances":["21KM"],"price":"","status":"Open","source":"JomRun","registration_url":"https://www.jomrun.com/event/Merchandise-Cybercity-Half-Marathon-2027","sources":["JomRun"]},{"title":"Selama Ultra ( Howei / TimeTrack / CPS ) (Highlight)","date":"2027-04-08","date_display":"8-11 Apr 2027","time":"","venue":"Perak","state":"Perak","type":"Trail / Ultra","distances":[],"price":"","status":"Open","source":"Howei","registration_url":"https://howei.com/registration/2350/token/ILM","sources":["Howei"]},{"title":"Cameron Night Run","date":"2027-04-10","date_display":"10-11 Apr 2027","time":"","venue":"Pahang","state":"Pahang","type":"Road / Fun Run","distances":[],"price":"","status":"Closed","source":"CheckPointSpot (via Info Larian)","registration_url":"https://checkpointspot.asia/event/camrun2027","sources":["CheckPointSpot (via Info Larian)"]},{"title":"Malaysia Music Night Run","date":"2027-04-10","date_display":"Sat, 10 Apr 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"HeyJom (via Info Larian)","registration_url":"https://www.heyjom.com/event/malaysia-music-night-run-2027","sources":["HeyJom (via Info Larian)"]},{"title":"Borneo Runfest","date":"2027-04-11","date_display":"11th Apr 2027","time":"03:40 AM","venue":"Sarawak","state":"Sarawak","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"JomRun","registration_url":"https://www.jomrun.com/event/Borneo-Runfest","sources":["JomRun","Info Larian Malaysia"]},{"title":"Muzik Run - Rakan Muda 4.0","date":"2027-04-11","date_display":"11th Apr 2027","time":"","venue":"Dataran Kemerdekaan Shah Alam","state":"Selangor","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"RaceXasia","registration_url":"https://www.racexasia.com/event/muzik-run-rakan-muda-4-0-mzrm27","sources":["RaceXasia"]},{"title":"Unimaroon Half Marathon","date":"2027-04-11","date_display":"Sun, 11 Apr 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Marathon / Half","distances":["21KM"],"price":"","status":"Open","source":"HeyJom (via Info Larian)","registration_url":"https://www.heyjom.com/event/unimaroon-half-marathon-2027","sources":["HeyJom (via Info Larian)"]},{"title":"JBUtrails","date":"2027-04-17","date_display":"17-18 Apr 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"CheckPointSpot (via Info Larian)","registration_url":"https://checkpointspot.asia/event/jbutrails-2027","sources":["CheckPointSpot (via Info Larian)"]},{"title":"Run for Hopes Charity Fun Run","date":"2027-04-17","date_display":"Sat, 17 Apr 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"HeyJom (via Info Larian)","registration_url":"https://www.heyjom.com/event/run-for-hopes-charity-fun-run-2027","sources":["HeyJom (via Info Larian)"]},{"title":"Iskandar City Half Marathon","date":"2027-04-18","date_display":"Sun, 18 Apr 2027","time":"","venue":"Johor","state":"Johor","type":"Marathon / Half","distances":["21KM"],"price":"","status":"Open","source":"Info Larian Malaysia","registration_url":"https://tinyurl.com/IskandarCityHalfMarathon2027","sources":["Info Larian Malaysia"]},{"title":"Kuching Half Marathon Heritage Run ( CPS / GetBiib )","date":"2027-04-18","date_display":"Sun, 18 Apr 2027","time":"","venue":"Sarawak","state":"Sarawak","type":"Marathon / Half","distances":["21KM"],"price":"","status":"Open","source":"CheckPointSpot (via Info Larian)","registration_url":"https://checkpointspot.asia/event/kuching-half-marathon-heritage-run-2027","sources":["CheckPointSpot (via Info Larian)"]},{"title":"Run Toward the Light","date":"2027-04-18","date_display":"18th Apr 2027","time":"","venue":"Taman Tasik Titiwangsa","state":"Malaysia","type":"Road / Fun Run","distances":[],"price":"","status":"Closed","source":"RaceXasia","registration_url":"https://www.racexasia.com/event/run-toward-the-light-rttl27","sources":["RaceXasia"]},{"title":"Sandakan Half Marathon","date":"2027-04-18","date_display":"Sun, 18 Apr 2027","time":"","venue":"Sabah","state":"Sabah","type":"Marathon / Half","distances":["21KM"],"price":"","status":"Open","source":"Info Larian Malaysia","registration_url":"https://tinyurl.com/SandakanHalfMarathon2027","sources":["Info Larian Malaysia"]},{"title":"Marathon Du Trans Penang 2027","date":"2027-04-24","date_display":"Sat, 24 Apr 2027","time":"7.00 PM - 7.00 PM","venue":"Country Home and Cafe","state":"Penang","type":"Trail / Ultra","distances":["42KM"],"price":"","status":"Open","source":"Howei","registration_url":"https://howei.com/event_details/marathondutranspenang2027","sources":["Howei"]},{"title":"PENDANG HALF MARATHON 2027","date":"2027-04-24","date_display":"Sat, 24 Apr 2027","time":"","venue":"PENDANG, Kedah","state":"Kedah","type":"Marathon / Half","distances":["21KM","10KM","5KM"],"price":"From RM 45","status":"Open","source":"NR Global (ExperienceNR)","registration_url":"https://experiencenr.com/events/pendang-half-marathon-2027","sources":["NR Global (ExperienceNR)","Howei"]},{"title":"Georgetown Half Marathon 2027 Powered by JomRun®","date":"2027-04-25","date_display":"25th Apr 2027","time":"03:30 AM","venue":"Penang","state":"Penang","type":"Marathon / Half","distances":["21KM"],"price":"","status":"Open","source":"JomRun","registration_url":"https://www.jomrun.com/event/Georgetown-Half-Marathon-2027-Powered-by-JomRun","sources":["JomRun"]},{"title":"Kolej JSJ Run 2027","date":"2027-04-25","date_display":"25th Apr 2027","time":"","venue":"Padang MBS, Seremban","state":"Negeri Sembilan","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"RaceXasia","registration_url":"https://www.racexasia.com/event/kolej-jsj-run-2027-kjsj26","sources":["RaceXasia"]},{"title":"Melaka X-Trail","date":"2027-04-25","date_display":"Sun, 25 Apr 2027","time":"","venue":"Melaka","state":"Melaka","type":"Trail / Ultra","distances":[],"price":"","status":"Open","source":"Info Larian Malaysia","registration_url":"https://cps4.me/melaka-x-trail-2027","sources":["Info Larian Malaysia"]},{"title":"Pet Walk 3.0","date":"2027-04-25","date_display":"Sun, 25 Apr 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Walk / Fun Run","distances":[],"price":"","status":"Open","source":"CheckPointSpot (via Info Larian)","registration_url":"https://checkpointspot.asia/event/pet-walk-2027","sources":["CheckPointSpot (via Info Larian)"]},{"title":"Direct","date":"2027-04-30","date_display":"Fri, 30 Apr 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"Info Larian Malaysia","registration_url":"https://terengganumarathon.com/?ref=145","sources":["Info Larian Malaysia"]},{"title":"KANGAR ULTRA 2027","date":"2027-04-30","date_display":"Fri, 30 Apr 2027","time":"","venue":"KANGAR, Perlis","state":"Perlis","type":"Trail / Ultra","distances":["75KM","50KM","25KM","5KM"],"price":"From RM 30","status":"Open","source":"NR Global (ExperienceNR)","registration_url":"https://experiencenr.com/events/kangar-ultra-2027-2","sources":["NR Global (ExperienceNR)"]},{"title":"Direct","date":"2027-05-01","date_display":"Sat, 01 May 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"Info Larian Malaysia","registration_url":"https://kakirunning.my/event/kangar-ultra-2027/","sources":["Info Larian Malaysia"]},{"title":"Trans Mount Lambak Trail","date":"2027-05-01","date_display":"1-2 May 2027","time":"","venue":"Johor","state":"Johor","type":"Trail / Ultra","distances":[],"price":"","status":"Open","source":"Info Larian Malaysia","registration_url":"https://cps4.me/trans-mount-lambak-trail-2027","sources":["Info Larian Malaysia"]},{"title":"Watergate 24H","date":"2027-05-01","date_display":"1-2 May 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"Info Larian Malaysia","registration_url":"https://emas.etranspay.com/emas/portal/event/watergate-2027-14th-edition","sources":["Info Larian Malaysia"]},{"title":"Kuala Kangsar Half Marathon 2027","date":"2027-05-02","date_display":"2nd May 2027","time":"3:00 AM/ 3:30 AM/ 7:00 AM","venue":"PPD Kuala Kangsar, Perak, Malaysia","state":"Perak","type":"Marathon / Half","distances":["21KM"],"price":"","status":"Open","source":"RaceXasia","registration_url":"https://www.racexasia.com/event/kuala-kangsar-half-marathon-2027-kkhm27","sources":["RaceXasia","Howei"]},{"title":"MIRI MEOW RUN","date":"2027-05-02","date_display":"2nd May 2027","time":"06:30 AM","venue":"Sarawak","state":"Sarawak","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"JomRun","registration_url":"https://www.jomrun.com/event/Miri-Meow-Run-2027","sources":["JomRun"]},{"title":"Army Run","date":"2027-05-08","date_display":"Sat, 08 May 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"CheckPointSpot (via Info Larian)","registration_url":"https://checkpointspot.asia/event/Army-Run-2027","sources":["CheckPointSpot (via Info Larian)"]},{"title":"Frasers Hill Highland Ultra 2027","date":"2027-05-08","date_display":"8th May 2027","time":"","venue":"Fraser's Hill, Pahang","state":"Pahang","type":"Trail / Ultra","distances":[],"price":"","status":"Open","source":"RaceXasia","registration_url":"https://www.racexasia.com/event/frasers-hill-highland-ultra-2027-fhhu27","sources":["RaceXasia"]},{"title":"Fraser’s Hill Challenge","date":"2027-05-08","date_display":"8-9 May 2027","time":"","venue":"Pahang","state":"Pahang","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"Ticket2U (via Info Larian)","registration_url":"https://www.ticket2u.com.my/event/53098/fraser-s-hill-highland-ultra","sources":["Ticket2U (via Info Larian)"]},{"title":"Kailas Penang Skyrace","date":"2027-05-08","date_display":"8-9 May 2027","time":"","venue":"Penang","state":"Penang","type":"Trail / Ultra","distances":[],"price":"","status":"Open","source":"Howei","registration_url":"https://howei.com/registration/2438/token/ILM","sources":["Howei"]},{"title":"The Magnificient Batangsi Ultra","date":"2027-05-08","date_display":"8-9 May 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Trail / Ultra","distances":[],"price":"","status":"TBA","source":"Info Larian Malaysia","registration_url":"https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html","sources":["Info Larian Malaysia"]},{"title":"Tuba Ocean Run","date":"2027-05-08","date_display":"Sat, 08 May 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"CheckPointSpot (via Info Larian)","registration_url":"https://checkpointspot.asia/event/TUBA-OCEAN-RUN-2027","sources":["CheckPointSpot (via Info Larian)"]},{"title":"Borneo International Marathon","date":"2027-05-09","date_display":"Sun, 09 May 2027","time":"","venue":"Sarawak","state":"Sarawak","type":"Marathon / Half","distances":["42KM"],"price":"","status":"Open","source":"Info Larian Malaysia","registration_url":"http://www.borneomarathon.com","sources":["Info Larian Malaysia"]},{"title":"Race Against Cancer @ Wangsa Maju","date":"2027-05-09","date_display":"9th May 2027","time":"","venue":"Aeon Mall Alpha Angle","state":"Malaysia","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"RaceXasia","registration_url":"https://www.racexasia.com/event/race-against-cancer-wangsa-maju-rcwm26","sources":["RaceXasia"]},{"title":"The Great Wall Marathon","date":"2027-05-15","date_display":"Sat, 15 May 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Marathon / Half","distances":["42KM"],"price":"","status":"Open","source":"Info Larian Malaysia","registration_url":"https://great-wall-marathon.com/registration","sources":["Info Larian Malaysia"]},{"title":"HSL Samarathon","date":"2027-05-16","date_display":"Sun, 16 May 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Marathon / Half","distances":[],"price":"","status":"Open","source":"Info Larian Malaysia","registration_url":"http://lapromenademall.com.my/2027samarathon","sources":["Info Larian Malaysia"]},{"title":"Melaka 24H Ultra Marathon","date":"2027-05-22","date_display":"22-23 May 2027","time":"","venue":"Melaka","state":"Melaka","type":"Trail / Ultra","distances":["42KM"],"price":"","status":"TBA","source":"Info Larian Malaysia","registration_url":"https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html","sources":["Info Larian Malaysia"]},{"title":"One Run Malaysia Half Marathon","date":"2027-05-22","date_display":"Sat, 22 May 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Marathon / Half","distances":["21KM"],"price":"","status":"TBA","source":"Info Larian Malaysia","registration_url":"https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html","sources":["Info Larian Malaysia"]},{"title":"Luna Midnight Run","date":"2027-05-29","date_display":"Sat, 29 May 2027","time":"7.00 PM","venue":"Putrajaya, Anjung Floria, Putrajaya","state":"Putrajaya","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"Howei","registration_url":"https://howei.com/event_details/lunamidnightrun","sources":["Howei","HeyJom (via Info Larian)"]},{"title":"Wustha X Wakaf Run","date":"2027-05-29","date_display":"Sat, 29 May 2027","time":"7.00 AM","venue":"Kompleks Perniagaan Guar Utama, Jalan Guar Utama 1, Taman Halaman Damai, 08800 Guar Chempedak","state":"Kedah","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"Howei","registration_url":"https://howei.com/event_details/wusthaxwakafrun","sources":["Howei"]},{"title":"International Lubuk Batu Challenge","date":"2027-06-04","date_display":"4-5 Jun 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Road / Fun Run","distances":[],"price":"","status":"TBA","source":"Info Larian Malaysia","registration_url":"https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html","sources":["Info Larian Malaysia"]},{"title":"Hidden Village Trail Adventure","date":"2027-06-05","date_display":"Sat, 05 Jun 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Trail / Ultra","distances":[],"price":"","status":"Open","source":"Info Larian Malaysia","registration_url":"https://www.timetrack.asia/hidden-village-trail-adventure-2027/","sources":["Info Larian Malaysia"]},{"title":"Sintok Trail Experience","date":"2027-06-05","date_display":"5-6 Jun 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Trail / Ultra","distances":[],"price":"","status":"Open","source":"Howei","registration_url":"https://howei.com/registration/2410/token/ILM","sources":["Howei"]},{"title":"Taman Jaya Ultra","date":"2027-06-05","date_display":"5-7 Jun 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Trail / Ultra","distances":[],"price":"","status":"TBA","source":"Info Larian Malaysia","registration_url":"https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html","sources":["Info Larian Malaysia"]},{"title":"Hulu Selangor Adventure Challenge","date":"2027-06-12","date_display":"Sat, 12 Jun 2027","time":"","venue":"Selangor","state":"Selangor","type":"Road / Fun Run","distances":[],"price":"","status":"TBA","source":"Info Larian Malaysia","registration_url":"https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html","sources":["Info Larian Malaysia"]},{"title":"Jagoi Ultra","date":"2027-06-12","date_display":"12-13 Jun 2027","time":"","venue":"Sarawak","state":"Sarawak","type":"Trail / Ultra","distances":[],"price":"","status":"Open","source":"Info Larian Malaysia","registration_url":"https://cps4.me/jagoi-ultra-2027","sources":["Info Larian Malaysia"]},{"title":"Score Marathon","date":"2027-06-12","date_display":"12-13 Jun 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Marathon / Half","distances":["42KM"],"price":"","status":"TBA","source":"Info Larian Malaysia","registration_url":"https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html","sources":["Info Larian Malaysia"]},{"title":"Hulu Selangor Half Marathon","date":"2027-06-13","date_display":"Sun, 13 Jun 2027","time":"","venue":"Selangor","state":"Selangor","type":"Marathon / Half","distances":["21KM"],"price":"","status":"TBA","source":"Info Larian Malaysia","registration_url":"https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html","sources":["Info Larian Malaysia"]},{"title":"Kunak Half Marathon","date":"2027-06-13","date_display":"Sun, 13 Jun 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Marathon / Half","distances":["21KM"],"price":"","status":"TBA","source":"Info Larian Malaysia","registration_url":"https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html","sources":["Info Larian Malaysia"]},{"title":"Trail Des Gombak","date":"2027-06-18","date_display":"18-20 Jun 2027","time":"","venue":"Selangor","state":"Selangor","type":"Trail / Ultra","distances":[],"price":"","status":"Open","source":"CheckPointSpot (via Info Larian)","registration_url":"https://checkpointspot.asia/event/trail_des_gombak_2027","sources":["CheckPointSpot (via Info Larian)"]},{"title":"Durirun Balik Pulau Half Marathon 2027","date":"2027-06-20","date_display":"20th Jun 2027","time":"","venue":"Kompleks Sukan Balik Pulau","state":"Malaysia","type":"Marathon / Half","distances":["21KM"],"price":"","status":"Open","source":"RaceXasia","registration_url":"https://www.racexasia.com/event/durirun-balik-pulau-half-marathon-2027-bphm27","sources":["RaceXasia"]},{"title":"Perak Duathlon","date":"2027-06-20","date_display":"Sun, 20 Jun 2027","time":"","venue":"Perak","state":"Perak","type":"Multi-sport / Ride","distances":[],"price":"","status":"Open","source":"RaceXasia","registration_url":"https://www.racexasia.com/event/perak-multisport-festival-2027-perak-duathlon-pmdu27","sources":["RaceXasia"]},{"title":"Perak Multisport Festival 2027 (Aquathlon)","date":"2027-06-20","date_display":"20th Jun 2027","time":"","venue":"Teluk Batik Beach, Lumut, Perak","state":"Perak","type":"Multi-sport / Ride","distances":[],"price":"","status":"Open","source":"RaceXasia","registration_url":"https://www.racexasia.com/event/perak-multisport-festival-2027-aquathlon-pmaq27","sources":["RaceXasia"]},{"title":"Perak Multisport Festival 2027 (Perak Duathlon)","date":"2027-06-20","date_display":"20th Jun 2027","time":"","venue":"Teluk Batik Beach, Lumut, Perak","state":"Perak","type":"Multi-sport / Ride","distances":[],"price":"","status":"Open","source":"RaceXasia","registration_url":"https://www.racexasia.com/event/perak-multisport-festival-2027-perak-duathlon-pmdu27","sources":["RaceXasia"]},{"title":"Perak Multisport Festival 2027 (Perak Triathlon)","date":"2027-06-20","date_display":"20th Jun 2027","time":"","venue":"Teluk Batik Beach, Lumut Perak","state":"Perak","type":"Multi-sport / Ride","distances":[],"price":"","status":"Open","source":"RaceXasia","registration_url":"https://www.racexasia.com/event/perak-multisport-festival-2027-perak-triathlon-pmtr27","sources":["RaceXasia"]},{"title":"Perak Triathlon","date":"2027-06-20","date_display":"Sun, 20 Jun 2027","time":"","venue":"Perak","state":"Perak","type":"Multi-sport / Ride","distances":[],"price":"","status":"Open","source":"RaceXasia","registration_url":"https://www.racexasia.com/event/perak-multisport-festival-2027-perak-triathlon-pmtr27","sources":["RaceXasia"]},{"title":"Run to Save Lives 7.0","date":"2027-06-20","date_display":"Sun, 20 Jun 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"Info Larian Malaysia","registration_url":"http://t2u.asia/e/52743","sources":["Info Larian Malaysia"]},{"title":"Forest Endurance Run","date":"2027-06-26","date_display":"Sat, 26 Jun 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"CheckPointSpot (via Info Larian)","registration_url":"https://checkpointspot.asia/event/forest-endurance-run-2027","sources":["CheckPointSpot (via Info Larian)"]},{"title":"Majestic Machang Ultra","date":"2027-07-01","date_display":"1-3 Jul 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Trail / Ultra","distances":[],"price":"","status":"TBA","source":"Info Larian Malaysia","registration_url":"https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html","sources":["Info Larian Malaysia"]},{"title":"Powerman Malaysia","date":"2027-07-02","date_display":"2-4 Jul 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Road / Fun Run","distances":[],"price":"","status":"TBA","source":"Info Larian Malaysia","registration_url":"https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html","sources":["Info Larian Malaysia"]},{"title":"Semenyih Ultra Marathon","date":"2027-07-03","date_display":"3-4 Jul 2027","time":"","venue":"Selangor","state":"Selangor","type":"Trail / Ultra","distances":["42KM"],"price":"","status":"Open","source":"CheckPointSpot (via Info Larian)","registration_url":"https://checkpointspot.asia/event/semenyih-ultra-2027","sources":["CheckPointSpot (via Info Larian)"]},{"title":"Taiping 24H","date":"2027-07-03","date_display":"3-4 Jul 2027","time":"","venue":"Perak","state":"Perak","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"CheckPointSpot (via Info Larian)","registration_url":"https://checkpointspot.asia/event/taiping-24h-2027","sources":["CheckPointSpot (via Info Larian)"]},{"title":"Asics Marathon De Paris","date":"2027-07-04","date_display":"Sun, 04 Jul 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Marathon / Half","distances":["42KM"],"price":"","status":"Open","source":"Info Larian Malaysia","registration_url":"https://in.reg.asicsmarathondeparis.com/marathon-2027","sources":["Info Larian Malaysia"]},{"title":"Miri Half Marathon 2027 Powered By JomRun®","date":"2027-07-04","date_display":"4th Jul 2027","time":"03:30 AM","venue":"Sarawak","state":"Sarawak","type":"Marathon / Half","distances":["21KM"],"price":"","status":"Open","source":"JomRun","registration_url":"https://www.jomrun.com/event/Miri-Half-Marathon-2027-Powered-By-JomRun","sources":["JomRun","Info Larian Malaysia"]},{"title":"Muallim Cross Country Run","date":"2027-07-04","date_display":"Sun, 04 Jul 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Road / Fun Run","distances":[],"price":"","status":"TBA","source":"Info Larian Malaysia","registration_url":"https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html","sources":["Info Larian Malaysia"]},{"title":"Pantai Remis Half Marathon","date":"2027-07-04","date_display":"Sun, 04 Jul 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Marathon / Half","distances":["21KM"],"price":"","status":"TBA","source":"Info Larian Malaysia","registration_url":"https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html","sources":["Info Larian Malaysia"]},{"title":"Ipoh Half Marathon","date":"2027-07-11","date_display":"Sun, 11 Jul 2027","time":"","venue":"Perak","state":"Perak","type":"Marathon / Half","distances":["21KM"],"price":"","status":"TBA","source":"Info Larian Malaysia","registration_url":"https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html","sources":["Info Larian Malaysia"]},{"title":"Taman Botani Trail Run","date":"2027-07-11","date_display":"Sun, 11 Jul 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Trail / Ultra","distances":[],"price":"","status":"Open","source":"CheckPointSpot (via Info Larian)","registration_url":"https://checkpointspot.asia/event/taman-botani-trail-ultra-2027","sources":["CheckPointSpot (via Info Larian)"]},{"title":"Taman Botani Trail Ultra 2027","date":"2027-07-11","date_display":"11th Jul 2027","time":"","venue":"Taman Botani Garden Shah Alam, Selangor","state":"Selangor","type":"Trail / Ultra","distances":[],"price":"","status":"Open","source":"RaceXasia","registration_url":"https://www.racexasia.com/event/taman-botani-trail-ultra-2027-tbtu27","sources":["RaceXasia"]},{"title":"Cameron Ultra (CULTRA)","date":"2027-07-16","date_display":"16-18 Jul 2027","time":"","venue":"Pahang","state":"Pahang","type":"Trail / Ultra","distances":[],"price":"","status":"TBA","source":"Info Larian Malaysia","registration_url":"https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html","sources":["Info Larian Malaysia"]},{"title":"Seremban Half 2027 Powered By JomRun®","date":"2027-07-18","date_display":"18th Jul 2027","time":"03:40 AM","venue":"Negeri Sembilan","state":"Negeri Sembilan","type":"Marathon / Half","distances":[],"price":"","status":"Open","source":"JomRun","registration_url":"https://www.jomrun.com/event/Seremban-Half-2027-Powered-By-JomRun","sources":["JomRun","Info Larian Malaysia"]},{"title":"Alor Setar 10","date":"2027-07-24","date_display":"Sat, 24 Jul 2027","time":"5.00 AM","venue":"Ukir Arena, Alor Setar, Kedah","state":"Kedah","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"Howei","registration_url":"https://howei.com/event_details/alorsetar10","sources":["Howei"]},{"title":"THE AMAZING GEORACE 100K @ YAN","date":"2027-07-30","date_display":"Fri, 30 Jul 2027","time":"","venue":"Yan, Kedah","state":"Kedah","type":"Trail / Ultra","distances":["100KM","50KM","25KM","5KM"],"price":"From RM 40","status":"Open","source":"NR Global (ExperienceNR)","registration_url":"https://experiencenr.com/events/the-amazing-georace-100k-yan","sources":["NR Global (ExperienceNR)"]},{"title":"Kadamaian Ultra","date":"2027-07-31","date_display":"Sat, 31 Jul 2027","time":"","venue":"Sabah","state":"Sabah","type":"Trail / Ultra","distances":[],"price":"","status":"Open","source":"Info Larian Malaysia","registration_url":"https://cps4.me/KAR27","sources":["Info Larian Malaysia"]},{"title":"Bintulu Marathon","date":"2027-08-01","date_display":"Sun, 01 Aug 2027","time":"","venue":"Sarawak","state":"Sarawak","type":"Marathon / Half","distances":["42KM"],"price":"","status":"TBA","source":"Info Larian Malaysia","registration_url":"https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html","sources":["Info Larian Malaysia"]},{"title":"Kadamaian Ultra","date":"2027-08-01","date_display":"Sun, 01 Aug 2027","time":"","venue":"Sabah","state":"Sabah","type":"Trail / Ultra","distances":[],"price":"","status":"Open","source":"Info Larian Malaysia","registration_url":"https://cps4.me/KAR27","sources":["Info Larian Malaysia"]},{"title":"Padang Besar Border Night Run 2.0","date":"2027-08-07","date_display":"7-8 Aug 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"Info Larian Malaysia","registration_url":"https://www.mep21-online.com/event-info.php?eid=20092","sources":["Info Larian Malaysia"]},{"title":"Sarawak Energy Marathon","date":"2027-08-08","date_display":"Sun, 08 Aug 2027","time":"","venue":"Sarawak","state":"Sarawak","type":"Marathon / Half","distances":["42KM"],"price":"","status":"TBA","source":"Info Larian Malaysia","registration_url":"https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html","sources":["Info Larian Malaysia"]},{"title":"Taiping Half Marathon 2027","date":"2027-08-08","date_display":"Sun, 8 Aug 2027","time":"4.30 AM","venue":"Dataran Warisan, Taiping,","state":"Perak","type":"Marathon / Half","distances":["21KM"],"price":"","status":"Open","source":"Howei","registration_url":"https://howei.com/event_details/taipinghalfmarathon2027","sources":["Howei"]},{"title":"Trail Des Fraser","date":"2027-08-13","date_display":"13-15 Aug 2027","time":"","venue":"Pahang","state":"Pahang","type":"Trail / Ultra","distances":[],"price":"","status":"TBA","source":"Info Larian Malaysia","registration_url":"https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html","sources":["Info Larian Malaysia"]},{"title":"Malaysia Marathon","date":"2027-08-15","date_display":"Sun, 15 Aug 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Marathon / Half","distances":["42KM"],"price":"","status":"Open","source":"CheckPointSpot (via Info Larian)","registration_url":"https://checkpointspot.asia/event/malaysia-marathon-2027","sources":["CheckPointSpot (via Info Larian)"]},{"title":"Pahang Eco","date":"2027-08-20","date_display":"20-22 Aug 2027","time":"","venue":"Pahang","state":"Pahang","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"GetBIIb (via Info Larian)","registration_url":"https://getbiib.com/events/1838/","sources":["GetBIIb (via Info Larian)"]},{"title":"Pangkor Ultra Marathon 2027","date":"2027-08-21","date_display":"21st Aug 2027","time":"","venue":"Arena Pangkor, Pulau Pangkor, Perak","state":"Perak","type":"Trail / Ultra","distances":["42KM"],"price":"","status":"Open","source":"RaceXasia","registration_url":"https://www.racexasia.com/event/pangkor-ultra-marathon-2027-pkum27","sources":["RaceXasia","CheckPointSpot (via Info Larian)"]},{"title":"Batu Gajah Half Marathon","date":"2027-08-22","date_display":"Sun, 22 Aug 2027","time":"","venue":"Perak","state":"Perak","type":"Marathon / Half","distances":["21KM"],"price":"","status":"Open","source":"NAISC2GO (via Info Larian)","registration_url":"https://naisc2go.com/bghm-2027","sources":["NAISC2GO (via Info Larian)"]},{"title":"Cyberjaya Forest Half Marathon","date":"2027-08-22","date_display":"Sun, 22 Aug 2027","time":"","venue":"Selangor","state":"Selangor","type":"Marathon / Half","distances":["21KM"],"price":"","status":"TBA","source":"Info Larian Malaysia","registration_url":"https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html","sources":["Info Larian Malaysia"]},{"title":"TCS Sydney Marathon","date":"2027-08-29","date_display":"Sun, 29 Aug 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Marathon / Half","distances":["42KM"],"price":"","status":"Open","source":"Info Larian Malaysia","registration_url":"https://raceroster.com/events/2027/139230/2027-tcs-sydney-marathon-presented-by-asics","sources":["Info Larian Malaysia"]},{"title":"ALOR SETAR MARATHON 2027","date":"2027-09-03","date_display":"Fri, 3 Sept 2027","time":"6.30 PM","venue":"ALOR SETAR, Kedah","state":"Kedah","type":"Marathon / Half","distances":["42KM","21KM","10KM","5KM","1KM"],"price":"From RM 25","status":"Open","source":"NR Global (ExperienceNR)","registration_url":"https://experiencenr.com/events/alor-setar-marathon-2027-2","sources":["NR Global (ExperienceNR)","Howei"]},{"title":"Malaysia Ultra Trail by UTMB","date":"2027-09-03","date_display":"3-4 Sep 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Trail / Ultra","distances":[],"price":"","status":"Open","source":"UTMB World","registration_url":"https://malaysia.utmb.world/","sources":["UTMB World"]},{"title":"Alor Setar Marathon","date":"2027-09-04","date_display":"Sat, 04 Sep 2027","time":"","venue":"Kedah","state":"Kedah","type":"Marathon / Half","distances":["42KM"],"price":"","status":"Open","source":"Howei","registration_url":"https://howei.com/registration/2612/token/ILM","sources":["Howei"]},{"title":"Malaysia Ultra-Trail by UTMB 2027","date":"2027-09-04","date_display":"Sat, 04 Sep 2027 - Sun, 05 Sep 2027","time":"05:00 AM","venue":"Jalan Kota / Dataran Warisan, Taiping, Perak","state":"Perak","type":"Trail / Ultra","distances":["100KM","50KM","25KM"],"price":"","status":"Open","source":"UTMB World","registration_url":"https://malaysia.utmb.world/runners/event-schedule","sources":["UTMB World"]},{"title":"Tanjong Karang Half Marathon","date":"2027-09-04","date_display":"Sat, 04 Sep 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Marathon / Half","distances":["21KM"],"price":"","status":"TBA","source":"Info Larian Malaysia","registration_url":"https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html","sources":["Info Larian Malaysia"]},{"title":"Kota Bharu Half Marathon","date":"2027-09-11","date_display":"Sat, 11 Sep 2027","time":"","venue":"Kelantan","state":"Kelantan","type":"Marathon / Half","distances":["21KM"],"price":"","status":"TBA","source":"Info Larian Malaysia","registration_url":"https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html","sources":["Info Larian Malaysia"]},{"title":"Oceanman Malaysia","date":"2027-09-11","date_display":"11-12 Sep 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Multi-sport / Ride","distances":[],"price":"","status":"Open","source":"CheckPointSpot (via Info Larian)","registration_url":"https://checkpointspot.asia/event/oceanman_malaysia_2027","sources":["CheckPointSpot (via Info Larian)"]},{"title":"Pahang Ultra","date":"2027-09-11","date_display":"11-12 Sep 2027","time":"","venue":"Pahang","state":"Pahang","type":"Trail / Ultra","distances":[],"price":"","status":"TBA","source":"Info Larian Malaysia","registration_url":"https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html","sources":["Info Larian Malaysia"]},{"title":"SP Half Marathon","date":"2027-09-11","date_display":"Sat, 11 Sep 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Marathon / Half","distances":["21KM"],"price":"","status":"TBA","source":"Info Larian Malaysia","registration_url":"https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html","sources":["Info Larian Malaysia"]},{"title":"TMBT Ultra Trail Marathon","date":"2027-09-11","date_display":"11-12 Sep 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Trail / Ultra","distances":["42KM"],"price":"","status":"TBA","source":"Info Larian Malaysia","registration_url":"https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html","sources":["Info Larian Malaysia"]},{"title":"Tunggul Melati Trail","date":"2027-09-17","date_display":"17-19 Sep 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Trail / Ultra","distances":[],"price":"","status":"Open","source":"CheckPointSpot (via Info Larian)","registration_url":"https://checkpointspot.asia/event/tunggul-melati-trail-2027","sources":["CheckPointSpot (via Info Larian)"]},{"title":"Malaysia Sarong Music Run","date":"2027-09-18","date_display":"Sat, 18 Sep 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Road / Fun Run","distances":[],"price":"","status":"Open","source":"CheckPointSpot (via Info Larian)","registration_url":"https://checkpointspot.asia/event/malaysia-sarong-music-run2027","sources":["CheckPointSpot (via Info Larian)"]},{"title":"KANGAR HALF 2027","date":"2027-10-01","date_display":"Fri, 1 Oct 2027","time":"","venue":"ARAU, Perlis","state":"Perlis","type":"Marathon / Half","distances":["21KM"],"price":"From RM 70","status":"Open","source":"NR Global (ExperienceNR)","registration_url":"https://experiencenr.com/events/kangar-half-2027","sources":["NR Global (ExperienceNR)"]},{"title":"Kuala Lumpur Standard Chartered Marathon","date":"2027-10-02","date_display":"2-3 Oct 2027","time":"","venue":"Kuala Lumpur","state":"Kuala Lumpur","type":"Marathon / Half","distances":["42KM"],"price":"","status":"TBA","source":"Info Larian Malaysia","registration_url":"https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html","sources":["Info Larian Malaysia"]},{"title":"Muallim Ultra","date":"2027-10-08","date_display":"8-9 Oct 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Trail / Ultra","distances":[],"price":"","status":"TBA","source":"Info Larian Malaysia","registration_url":"https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html","sources":["Info Larian Malaysia"]},{"title":"Perlis Ultramarathon 4.0","date":"2027-10-08","date_display":"8-9 Oct 2027","time":"","venue":"Perlis","state":"Perlis","type":"Road / Fun Run","distances":[],"price":"","status":"TBA","source":"Info Larian Malaysia","registration_url":"https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html","sources":["Info Larian Malaysia"]},{"title":"Mount Panti Ultra","date":"2027-10-09","date_display":"9-10 Oct 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Trail / Ultra","distances":[],"price":"","status":"TBA","source":"Info Larian Malaysia","registration_url":"https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html","sources":["Info Larian Malaysia"]},{"title":"Ultimate Trails of Penang 2027","date":"2027-10-14","date_display":"Thu, 14 Oct 2027","time":"6:00 PM","venue":"Lapangan Memanah, Youth Park, Penang","state":"Penang","type":"Trail / Ultra","distances":[],"price":"","status":"Open","source":"Howei","registration_url":"https://howei.com/event_details/ultimatetrailsofpenang20267","sources":["Howei"]},{"title":"Kuching Marathon","date":"2027-10-17","date_display":"Sun, 17 Oct 2027","time":"","venue":"Sarawak","state":"Sarawak","type":"Marathon / Half","distances":["42KM"],"price":"","status":"TBA","source":"Info Larian Malaysia","registration_url":"https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html","sources":["Info Larian Malaysia"]},{"title":"Malaysia Taman Negara Ultra","date":"2027-10-22","date_display":"22-24 Oct 2027","time":"","venue":"Pahang","state":"Pahang","type":"Trail / Ultra","distances":[],"price":"","status":"Open","source":"CheckPointSpot (via Info Larian)","registration_url":"https://checkpointspot.asia/event/malaysia-taman-negara-ultra-2027","sources":["CheckPointSpot (via Info Larian)"]},{"title":"ULTRA JERAI GEOPARK TRAIL 2027","date":"2027-11-19","date_display":"Fri, 19 Nov 2027","time":"","venue":"JERAI, Kedah","state":"Kedah","type":"Trail / Ultra","distances":["75KM","50KM","25KM","10KM","5KM"],"price":"From RM 35","status":"Open","source":"NR Global (ExperienceNR)","registration_url":"https://experiencenr.com/events/ultra-jerai-geopark-trail-2027","sources":["NR Global (ExperienceNR)"]},{"title":"Trail Des Lenggeng","date":"2027-11-26","date_display":"26-28 Nov 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Trail / Ultra","distances":[],"price":"","status":"TBA","source":"Info Larian Malaysia","registration_url":"https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html","sources":["Info Larian Malaysia"]},{"title":"Muallim Half Marathon","date":"2027-12-19","date_display":"Sun, 19 Dec 2027","time":"","venue":"Malaysia (check event page)","state":"Malaysia","type":"Marathon / Half","distances":["21KM"],"price":"","status":"Open","source":"AbsoluteGo (via Info Larian)","registration_url":"https://absolutego.my/event/muallim-half-marathon-2027","sources":["AbsoluteGo (via Info Larian)"]}],"report":{"fetched_at":"2026-12-22T04:35:11.722744+00:00","sources":[{"name":"RaceXasia","url":"https://www.racexasia.com/events","status":"ok","count":41},{"name":"NR Global (ExperienceNR)","url":"https://experiencenr.com/events","status":"ok","count":8},{"name":"Howei","url":"https://howei.com/events","status":"ok","count":26},{"name":"JomRun","url":"https://www.jomrun.com/events","status":"ok","count":9},{"name":"Info Larian Malaysia","url":"https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html","status":"ok","count":173},{"name":"UTMB World","url":"https://malaysia.utmb.world/runners/event-schedule","status":"ok","count":1},{"name":"CheckPointSpot","url":"https://checkpointspot.asia/events","status":"skipped","note":"HTTP 403 (bot protection) — add via organizer CSV/feed or manual sync","count":0},{"name":"Ticket2U","url":"https://www.ticket2u.com.my/event/list/?cc=sport&scc=running","status":"skipped","note":"HTTP 403 (bot protection) — add via organizer CSV/feed or manual sync","count":0},{"name":"HeyJom","url":"https://www.heyjom.com/event/search?section=feature_event","status":"skipped","note":"Client-rendered via Helocity JS app — needs API endpoint or headless browser integration","count":0},{"name":"LGRA Running","url":"https://www.lgrarunning.com/race-calendar","status":"skipped","note":"Client-rendered SPA — needs API endpoint integration","count":0}],"raw_count":258,"deduped_count":230}}/*__PAYLOAD_END__*/;
+
+    const EVENTS = PAYLOAD.events || [];
+    const REPORT = PAYLOAD.report || { sources: [] };
+    const TODAY_ISO = '2026-12-22';
+    const SAVED_KEY = 'my_run_cal_saved_v1';
+
+    function loadSaved() {
+      try {
+        const raw = localStorage.getItem(SAVED_KEY);
+        return new Set(raw ? JSON.parse(raw) : []);
+      } catch {
+        return new Set();
+      }
+    }
+    const savedSet = loadSaved();
+    function persistSaved() {
+      try { localStorage.setItem(SAVED_KEY, JSON.stringify([...savedSet])); } catch {}
+    }
+    function eventKey(ev) {
+      return `${ev.date || ''}|${ev.title}`;
+    }
+
+    const state = {
+      tab: 'list',
+      search: '',
+      type: '',
+      region: '',
+      source: '',
+      status: '',
+      savedOnly: false,
+      calYear: 2027,
+      calMonth: 0,
+      selectedDate: null,
+      selectedCategory: 'ALL',
+      famousFilter: 'ALL',
+    };
+
+    const TYPE_META = {
+      'Trail / Ultra': {
+        badge: 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border-emerald-500/30',
+        dot: 'bg-emerald-500',
+        bib: 'bg-emerald-600 text-white',
+        bar: 'bg-gradient-to-b from-emerald-400 to-teal-600',
+        grad: 'from-emerald-500/15 via-teal-500/10 to-transparent',
+      },
+      'Marathon / Half': {
+        badge: 'bg-blue-500/15 text-blue-700 dark:text-blue-300 border-blue-500/30',
+        dot: 'bg-blue-500',
+        bib: 'bg-blue-600 text-white',
+        bar: 'bg-gradient-to-b from-sky-400 to-blue-600',
+        grad: 'from-blue-500/15 via-sky-500/10 to-transparent',
+      },
+      'Road / Fun Run': {
+        badge: 'bg-amber-500/15 text-amber-700 dark:text-amber-300 border-amber-500/30',
+        dot: 'bg-amber-500',
+        bib: 'bg-amber-500 text-white',
+        bar: 'bg-gradient-to-b from-amber-400 to-orange-500',
+        grad: 'from-amber-500/15 via-orange-500/10 to-transparent',
+      },
+      'Virtual': {
+        badge: 'bg-purple-500/15 text-purple-700 dark:text-purple-300 border-purple-500/30',
+        dot: 'bg-purple-500',
+        bib: 'bg-purple-600 text-white',
+        bar: 'bg-gradient-to-b from-purple-400 to-indigo-600',
+        grad: 'from-purple-500/15 via-indigo-500/10 to-transparent',
+      },
+      'Walk / Fun Run': {
+        badge: 'bg-pink-500/15 text-pink-700 dark:text-pink-300 border-pink-500/30',
+        dot: 'bg-pink-500',
+        bib: 'bg-pink-600 text-white',
+        bar: 'bg-gradient-to-b from-pink-400 to-rose-500',
+        grad: 'from-pink-500/15 via-rose-500/10 to-transparent',
+      },
+      'Multi-sport / Ride': {
+        badge: 'bg-cyan-500/15 text-cyan-700 dark:text-cyan-300 border-cyan-500/30',
+        dot: 'bg-cyan-500',
+        bib: 'bg-cyan-600 text-white',
+        bar: 'bg-gradient-to-b from-cyan-400 to-sky-600',
+        grad: 'from-cyan-500/15 via-sky-500/10 to-transparent',
+      },
+    };
+    const DEFAULT_META = {
+      badge: 'bg-[var(--secondary)] text-[var(--secondary-foreground)] border-[var(--border)]',
+      dot: 'bg-[var(--primary)]',
+      bib: 'bg-[var(--primary)] text-[var(--primary-foreground)]',
+      bar: 'bg-[var(--primary)]',
+      grad: 'from-[var(--secondary)] to-transparent',
+    };
+    const metaFor = (t) => TYPE_META[t] || DEFAULT_META;
+
+    function escapeHtml(str) {
+      return String(str || '').replace(/[&<>"']/g, s => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+      }[s]));
+    }
+
+    function countdownLabel(iso) {
+      if (!iso) return '';
+      const today = new Date(TODAY_ISO + 'T00:00:00');
+      const target = new Date(iso + 'T00:00:00');
+      const diff = Math.round((target - today) / 86400000);
+      if (diff === 0) return 'Today!';
+      if (diff === 1) return 'Tomorrow';
+      if (diff > 1 && diff < 30) return `In ${diff}d`;
+      if (diff >= 30 && diff < 365) return `In ${Math.round(diff / 30)}mo`;
+      if (diff < 0) return 'Passed';
+      return '';
+    }
+
+    function statusBadgeHtml(status) {
+      if (status === 'Open') {
+        return `<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-xs font-semibold border text-[var(--success)] border-[var(--success)]/30 bg-[var(--success)]/10"><span class="w-1.5 h-1.5 rounded-full bg-[var(--success)]"></span>Open</span>`;
+      }
+      if (status === 'TBA') {
+        return `<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-xs font-semibold border text-[var(--warning)] border-[var(--warning)]/30 bg-[var(--warning)]/10">TBA</span>`;
+      }
+      return `<span class="px-2 py-0.5 rounded-full text-xs font-medium border text-[var(--muted-foreground)] border-[var(--border)] bg-[var(--background)]">Closed</span>`;
+    }
+
+    function heartSvg(filled) {
+      return filled
+        ? `<svg class="w-4 h-4 text-rose-500 fill-rose-500" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>`
+        : `<svg class="w-4 h-4 text-[var(--muted-foreground)]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>`;
+    }
+
+    function renderHeroSpotlight() {
+      const next = EVENTS.find(e => e.date && e.date >= TODAY_ISO && e.status === 'Open' && e.type !== 'Virtual')
+        || EVENTS.find(e => e.date && e.date >= TODAY_ISO);
+      const box = document.getElementById('heroSpotlight');
+      if (!next) { box.innerHTML = ''; return; }
+      const idx = EVENTS.indexOf(next);
+      const cd = countdownLabel(next.date);
+      box.innerHTML = `
+        <div class="rounded-2xl bg-[var(--background)]/92 border border-[var(--border)] p-4 shadow-md backdrop-blur-sm space-y-2.5">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">Next Upcoming</span>
+            ${cd ? `<span class="px-2 py-0.5 rounded-full text-xs font-bold bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 tabular-nums">${escapeHtml(cd)}</span>` : ''}
+          </div>
+          <div>
+            <button data-ev-idx="${idx}" class="open-ev-btn text-left font-bold text-sm sm:text-base text-[var(--foreground)] hover:text-[var(--link)] transition cursor-pointer leading-snug line-clamp-2">
+              ${escapeHtml(next.title)}
+            </button>
+            <div class="text-xs text-[var(--muted-foreground)] mt-1">${escapeHtml(next.date_display || next.date)} · ${escapeHtml(next.state)}</div>
+          </div>
+          <div class="flex items-center gap-2 pt-0.5">
+            <a href="${escapeHtml(next.registration_url)}" target="_blank" rel="noopener noreferrer" class="flex-1 text-center px-3 py-2 rounded-xl text-xs font-bold bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90 transition">
+              Register ↗
+            </a>
+            <button data-ev-idx="${idx}" class="open-ev-btn px-3 py-2 rounded-xl text-xs font-semibold border border-[var(--border)] bg-[var(--card)] hover:bg-[var(--secondary)] cursor-pointer transition">
+              Details
+            </button>
+          </div>
+        </div>`;
+    }
+
+    function renderSpotlightStrip() {
+      const patterns = [
+        /utmb/i, /cameron ultra/i, /ultimate trails of penang/i,
+        /taman negara ultra/i, /standard chartered/i, /borneo international/i,
+        /route 68 ultra/i, /terengganu marathon/i, /penang skyrace/i
+      ];
+      const picks = [];
+      const used = new Set();
+      for (const re of patterns) {
+        const hit = EVENTS.find(e => re.test(e.title) && !used.has(e.title));
+        if (hit) { used.add(hit.title); picks.push(hit); }
+      }
+      if (picks.length < 6) {
+        EVENTS.filter(e => (e.type === 'Trail / Ultra' || e.type === 'Marathon / Half') && e.status === 'Open' && !used.has(e.title))
+          .slice(0, 6 - picks.length).forEach(e => picks.push(e));
+      }
+
+      document.getElementById('spotlightStrip').innerHTML = picks.map(ev => {
+        const idx = EVENTS.indexOf(ev);
+        const m = metaFor(ev.type);
+        const cd = countdownLabel(ev.date);
+        const ds = dayShort(ev.date);
+        return `
+          <button data-ev-idx="${idx}" class="open-ev-btn spotlight-card shrink-0 w-[238px] sm:w-[258px] text-left rounded-2xl border border-[var(--border)] bg-gradient-to-br ${m.grad} bg-[var(--card)] p-3.5 space-y-2.5 cursor-pointer hover:border-[var(--primary)]/50">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2 py-0.5 rounded-full text-xs font-semibold border ${m.badge}">${escapeHtml(ev.type)}</span>
+              <span class="text-xs font-bold tabular-nums text-[var(--muted-foreground)]">${escapeHtml(cd || ds.mon + ' ' + ds.day)}</span>
+            </div>
+            <div class="font-bold text-sm text-[var(--foreground)] leading-snug line-clamp-2 min-h-[2.6em]">${escapeHtml(ev.title)}</div>
+            <div class="flex items-center justify-between text-xs text-[var(--muted-foreground)] pt-1 border-t border-[var(--border)]/60">
+              <span class="truncate pr-2">${escapeHtml(ds.day)} ${escapeHtml(ds.mon)} · ${escapeHtml(ev.state)}</span>
+              <span class="font-semibold text-[var(--foreground)] shrink-0">${escapeHtml(ev.status)}</span>
+            </div>
+          </button>`;
+      }).join('');
+    }
+
+    function populateFilters() {
+      const types = [...new Set(EVENTS.map(e => e.type))].sort();
+      const states = [...new Set(EVENTS.map(e => e.state))].sort();
+      const sources = [...new Set(EVENTS.flatMap(e => e.sources || [e.source]))].sort();
+
+      const addOpts = (id, items) => {
+        const el = document.getElementById(id);
+        items.forEach(item => {
+          const opt = document.createElement('option');
+          opt.value = item;
+          opt.textContent = item;
+          el.appendChild(opt);
+        });
+      };
+      addOpts('typeFilter', types);
+      addOpts('stateFilter', states);
+      addOpts('sourceFilter', sources);
+
+      document.getElementById('calLegend').innerHTML = Object.entries(TYPE_META).map(([name, m]) => `
+        <span class="inline-flex items-center gap-1.5 font-medium">
+          <span class="w-2.5 h-2.5 rounded-full ${m.dot}"></span>${escapeHtml(name)}
+        </span>`).join('');
+    }
+
+    function renderQuickChips() {
+      const chips = [
+        { label: 'All Events', active: !state.type && !state.status && !state.savedOnly, action: () => { state.type = ''; state.status = ''; state.savedOnly = false; } },
+        { label: `Saved (${savedSet.size})`, active: state.savedOnly, action: () => { state.savedOnly = !state.savedOnly; } },
+        { label: 'Open Now', active: state.status === 'Open' && !state.type, action: () => { state.type = ''; state.status = state.status === 'Open' ? '' : 'Open'; state.savedOnly = false; } },
+        { label: 'Trail / Ultra', active: state.type === 'Trail / Ultra', action: () => { state.type = state.type === 'Trail / Ultra' ? '' : 'Trail / Ultra'; } },
+        { label: 'Marathon / Half', active: state.type === 'Marathon / Half', action: () => { state.type = state.type === 'Marathon / Half' ? '' : 'Marathon / Half'; } },
+        { label: 'Road / Fun Run', active: state.type === 'Road / Fun Run', action: () => { state.type = state.type === 'Road / Fun Run' ? '' : 'Road / Fun Run'; } },
+        { label: 'Virtual', active: state.type === 'Virtual', action: () => { state.type = state.type === 'Virtual' ? '' : 'Virtual'; } },
+        { label: 'TBA', active: state.status === 'TBA', action: () => { state.status = state.status === 'TBA' ? '' : 'TBA'; } },
+      ];
+      const container = document.getElementById('quickChips');
+      container.innerHTML = chips.map((c, i) => `
+        <button data-chip="${i}" class="chip-btn px-3 py-1.5 rounded-full text-xs font-semibold border whitespace-nowrap transition cursor-pointer ${c.active ? 'chip-active' : 'bg-[var(--background)] text-[var(--muted-foreground)] border-[var(--border)] hover:text-[var(--foreground)]'}">
+          ${escapeHtml(c.label)}
+        </button>`).join('');
+      container.querySelectorAll('.chip-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          chips[Number(btn.dataset.chip)].action();
+          document.getElementById('typeFilter').value = state.type;
+          document.getElementById('statusFilter').value = state.status;
+          render();
+        });
+      });
+    }
+
+    function getFilteredEvents() {
+      const q = state.search.trim().toLowerCase();
+      return EVENTS.filter(ev => {
+        if (state.savedOnly && !savedSet.has(eventKey(ev))) return false;
+        if (state.type && ev.type !== state.type) return false;
+        if (state.region && ev.state !== state.region) return false;
+        if (state.source && !(ev.sources || [ev.source]).includes(state.source)) return false;
+        if (state.status && ev.status !== state.status) return false;
+        if (q) {
+          const hay = [
+            ev.title, ev.venue, ev.state, ev.type, ev.source,
+            (ev.sources || []).join(' '),
+            (ev.distances || []).join(' '), ev.date_display
+          ].join(' ').toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+    }
+
+    function renderKPIs(filtered) {
+      const openCount = filtered.filter(e => e.status === 'Open').length;
+      const trailCount = filtered.filter(e => e.type === 'Trail / Ultra').length;
+      const marathonCount = filtered.filter(e => e.type === 'Marathon / Half').length;
+      const cards = [
+        { key: 'all', label: 'Matching Races', value: filtered.length, sub: `of ${EVENTS.length} total`, dot: 'bg-slate-400', active: !state.type && !state.status && !state.savedOnly && state.tab !== 'sources' },
+        { key: 'open', label: 'Open Registration', value: openCount, sub: `${filtered.filter(e => e.status === 'TBA').length} TBA · ${filtered.filter(e => e.status === 'Closed').length} closed`, dot: 'bg-emerald-500', active: state.status === 'Open' },
+        { key: 'trail', label: 'Trail & Ultra', value: trailCount, sub: 'highland & jungle', dot: 'bg-teal-500', active: state.type === 'Trail / Ultra' },
+        { key: 'marathon', label: 'Marathon & Half', value: marathonCount, sub: '21KM & 42KM road', dot: 'bg-blue-500', active: state.type === 'Marathon / Half' },
+      ];
+      document.getElementById('kpis').innerHTML = cards.map(c => `
+        <button data-kpi="${c.key}" class="kpi-btn text-left bg-[var(--card)] border rounded-2xl p-3.5 sm:p-4 transition cursor-pointer hover:border-[var(--primary)]/60 shadow-sm ${c.active ? 'border-[var(--primary)] ring-2 ring-[var(--primary)]/20' : 'border-[var(--border)]'}">
+          <div class="flex items-center gap-1.5 text-xs font-semibold text-[var(--muted-foreground)]">
+            <span class="w-2 h-2 rounded-full ${c.dot}"></span>
+            <span class="truncate">${escapeHtml(c.label)}</span>
+          </div>
+          <div class="text-2xl sm:text-3xl font-extrabold tabular-nums text-[var(--foreground)] mt-1 leading-none">${c.value}</div>
+          <div class="text-xs text-[var(--muted-foreground)] mt-1.5 truncate">${escapeHtml(c.sub)}</div>
+        </button>`).join('');
+
+      document.querySelectorAll('.kpi-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const k = btn.dataset.kpi;
+          state.tab = state.tab === 'sources' ? 'list' : state.tab;
+          state.savedOnly = false;
+          if (k === 'all') { state.type = ''; state.status = ''; }
+          if (k === 'open') { state.status = state.status === 'Open' ? '' : 'Open'; }
+          if (k === 'trail') { state.type = state.type === 'Trail / Ultra' ? '' : 'Trail / Ultra'; }
+          if (k === 'marathon') { state.type = state.type === 'Marathon / Half' ? '' : 'Marathon / Half'; }
+          document.getElementById('typeFilter').value = state.type;
+          document.getElementById('statusFilter').value = state.status;
+          render();
+        });
+      });
+    }
+
+    function monthLabel(iso) {
+      if (!iso) return 'Date TBA';
+      const [y, m] = iso.split('-').map(Number);
+      return new Date(y, m - 1, 1).toLocaleDateString('en-MY', { month: 'long', year: 'numeric' });
+    }
+
+    function monthShort(iso) {
+      const [y, m] = iso.split('-').map(Number);
+      return new Date(y, m - 1, 1).toLocaleDateString('en-MY', { month: 'short' }) + ' ' + String(y).slice(2);
+    }
+
+    function dayShort(iso) {
+      if (!iso) return { day: '?', mon: 'TBA', wk: '' };
+      const [y, m, d] = iso.split('-').map(Number);
+      const dt = new Date(y, m - 1, d);
+      return {
+        day: String(d).padStart(2, '0'),
+        mon: dt.toLocaleDateString('en-MY', { month: 'short' }),
+        wk: dt.toLocaleDateString('en-MY', { weekday: 'short' }),
+      };
+    }
+
+    function eventCardHtml(ev) {
+      const idx = EVENTS.indexOf(ev);
+      const ds = dayShort(ev.date);
+      const m = metaFor(ev.type);
+      const cd = countdownLabel(ev.date);
+      const isSaved = savedSet.has(eventKey(ev));
+      const distHtml = (ev.distances || []).slice(0, 5).map(d =>
+        `<span class="px-2 py-0.5 rounded-md text-xs font-mono font-semibold bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)]">${escapeHtml(d)}</span>`
+      ).join('');
+      const srcList = ev.sources || [ev.source];
+      const srcLabel = srcList[0].replace(' (via Info Larian)', '');
+      const multiBadge = srcList.length > 1 ? `<span class="px-2 py-0.5 rounded-full text-xs font-medium bg-[var(--secondary)] text-[var(--secondary-foreground)]">${srcList.length} sources</span>` : '';
+      const cdBadge = cd && cd !== 'Passed'
+        ? `<span class="px-2 py-0.5 rounded-full text-xs font-semibold bg-[var(--background)] border border-[var(--border)] text-[var(--muted-foreground)] tabular-nums">${escapeHtml(cd)}</span>`
+        : '';
+
+      const actionBtn = ev.status === 'Closed'
+        ? `<a href="${escapeHtml(ev.registration_url)}" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl text-xs font-semibold border border-[var(--border)] bg-[var(--background)] text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition whitespace-nowrap text-center">View ↗</a>`
+        : ev.status === 'TBA'
+          ? `<a href="${escapeHtml(ev.registration_url)}" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-[var(--secondary)] text-[var(--secondary-foreground)] hover:opacity-90 transition whitespace-nowrap text-center">Source ↗</a>`
+          : `<a href="${escapeHtml(ev.registration_url)}" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90 transition whitespace-nowrap text-center shadow-sm">Register ↗</a>`;
+
+      return `
+        <article class="event-card group bg-[var(--card)] border border-[var(--border)] hover:border-[var(--primary)]/50 rounded-2xl overflow-hidden flex shadow-sm">
+          <div class="w-1.5 shrink-0 ${m.bar}"></div>
+          <div class="flex-1 min-w-0 p-3.5 sm:p-4 flex flex-col sm:flex-row sm:items-center gap-3.5">
+            <!-- Race-bib style date badge -->
+            <div class="flex items-center justify-between sm:justify-start gap-3 sm:w-16 shrink-0">
+              <div class="w-14 sm:w-16 rounded-xl border border-[var(--border)] overflow-hidden bg-[var(--background)] text-center shadow-xs shrink-0">
+                <div class="text-xs uppercase font-bold tracking-wide py-0.5 leading-none ${m.bib}">${ds.mon}</div>
+                <div class="py-1 leading-none">
+                  <div class="text-xl font-extrabold tabular-nums text-[var(--foreground)]">${ds.day}</div>
+                  <div class="text-xs text-[var(--muted-foreground)] font-medium mt-0.5">${escapeHtml(ds.wk)}</div>
+                </div>
+              </div>
+              <button data-save-idx="${idx}" class="save-btn sm:hidden p-2 rounded-xl border border-[var(--border)] bg-[var(--background)] cursor-pointer" title="${isSaved ? 'Remove bookmark' : 'Save race'}">
+                ${heartSvg(isSaved)}
+              </button>
+            </div>
+
+            <!-- Event info -->
+            <div class="flex-1 min-w-0 space-y-1.5">
+              <div class="flex flex-wrap items-center gap-1.5">
+                <span class="px-2 py-0.5 rounded-full text-xs font-semibold border ${m.badge}">${escapeHtml(ev.type)}</span>
+                ${statusBadgeHtml(ev.status)}
+                ${cdBadge}
+                ${ev.price ? `<span class="px-2 py-0.5 rounded-full text-xs font-bold bg-[var(--secondary)] text-[var(--secondary-foreground)]">${escapeHtml(ev.price)}</span>` : ''}
+                ${multiBadge}
+              </div>
+
+              <button data-ev-idx="${idx}" class="open-ev-btn block text-left font-bold text-sm sm:text-base text-[var(--foreground)] group-hover:text-[var(--link)] transition cursor-pointer leading-snug">
+                ${escapeHtml(ev.title)}
+              </button>
+
+              <div class="flex flex-wrap items-center gap-x-3.5 gap-y-1 text-xs text-[var(--muted-foreground)]">
+                <span class="inline-flex items-center gap-1 min-w-0">
+                  <svg class="w-3.5 h-3.5 shrink-0 opacity-75" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                  <span class="truncate">${escapeHtml(ev.venue || ev.state)}</span>
+                </span>
+                ${ev.time ? `
+                  <span class="inline-flex items-center gap-1">
+                    <svg class="w-3.5 h-3.5 shrink-0 opacity-75" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                    ${escapeHtml(ev.time)}
+                  </span>` : ''}
+                <span class="inline-flex items-center gap-1">
+                  <svg class="w-3.5 h-3.5 shrink-0 opacity-75" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/></svg>
+                  ${escapeHtml(srcLabel)}
+                </span>
+              </div>
+
+              ${distHtml ? `<div class="flex flex-wrap gap-1 pt-0.5">${distHtml}</div>` : ''}
+            </div>
+
+            <!-- Actions -->
+            <div class="flex sm:flex-col items-center sm:items-stretch gap-2 shrink-0 pt-1 sm:pt-0">
+              <div class="flex items-center gap-1.5 w-full">
+                ${actionBtn.replace('px-3.5', 'flex-1 px-3.5')}
+                <button data-save-idx="${idx}" class="save-btn hidden sm:inline-flex items-center justify-center p-2 rounded-xl border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--secondary)] cursor-pointer transition" title="${isSaved ? 'Remove bookmark' : 'Save race'}">
+                  ${heartSvg(isSaved)}
+                </button>
+              </div>
+              <button data-ev-idx="${idx}" class="open-ev-btn px-3 py-1.5 rounded-xl text-xs font-semibold border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] hover:bg-[var(--secondary)] transition cursor-pointer whitespace-nowrap">
+                Details
+              </button>
+            </div>
+          </div>
+        </article>`;
+    }
+
+    function renderList(filtered) {
+      const container = document.getElementById('listView');
+      const jumpBar = document.getElementById('monthJumpBar');
+
+      if (!filtered.length) {
+        jumpBar.innerHTML = '';
+        container.innerHTML = `
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-10 text-center space-y-2 shadow-sm">
+            <div class="text-sm font-bold text-[var(--foreground)]">${state.savedOnly ? 'No saved races yet' : 'No events match your filters'}</div>
+            <p class="text-xs text-[var(--muted-foreground)]">${state.savedOnly ? 'Tap the heart icon on any race card to build your personal 2027 race list.' : 'Try broadening your search or clearing the active filters.'}</p>
+            <button id="emptyResetBtn" class="mt-2 px-4 py-2 rounded-xl text-xs font-bold bg-[var(--primary)] text-[var(--primary-foreground)] cursor-pointer">Show all races</button>
+          </div>`;
+        document.getElementById('emptyResetBtn').onclick = resetAllFilters;
+        return;
+      }
+
+      const groups = new Map();
+      filtered.forEach(ev => {
+        const key = ev.date ? ev.date.slice(0, 7) : 'TBA';
+        if (!groups.has(key)) groups.set(key, []);
+        groups.get(key).push(ev);
+      });
+
+      const entries = [...groups.entries()];
+      jumpBar.innerHTML = entries.map(([ym, items]) => {
+        const lbl = ym === 'TBA' ? 'TBA' : monthShort(ym + '-01');
+        return `<a href="#month-${ym}" class="px-3 py-1 rounded-full text-xs font-semibold bg-[var(--card)] border border-[var(--border)] text-[var(--muted-foreground)] hover:text-[var(--foreground)] hover:border-[var(--primary)]/60 whitespace-nowrap transition tabular-nums">${escapeHtml(lbl)} <span class="opacity-60">${items.length}</span></a>`;
+      }).join('');
+
+      container.innerHTML = entries.map(([ym, items]) => {
+        const heading = ym === 'TBA' ? 'Date TBA' : monthLabel(ym + '-01');
+        return `
+          <div id="month-${ym}" class="space-y-2.5 scroll-mt-4">
+            <div class="flex items-center justify-between px-1 pb-1.5 border-b border-[var(--border)]">
+              <h2 class="text-base sm:text-lg font-extrabold tracking-tight text-[var(--foreground)]">${escapeHtml(heading)}</h2>
+              <span class="px-2 py-0.5 rounded-full text-xs font-semibold bg-[var(--secondary)] text-[var(--secondary-foreground)] tabular-nums">${items.length}</span>
+            </div>
+            <div class="space-y-2.5">${items.map(eventCardHtml).join('')}</div>
+          </div>`;
+      }).join('');
+    }
+
+    function renderDayAgenda(filtered) {
+      const box = document.getElementById('dayAgenda');
+      const ymPrefix = `${state.calYear}-${String(state.calMonth + 1).padStart(2, '0')}`;
+      const targetDate = state.selectedDate && state.selectedDate.startsWith(ymPrefix) ? state.selectedDate : null;
+
+      if (!targetDate) {
+        const monthEvents = filtered.filter(e => e.date && e.date.startsWith(ymPrefix));
+        box.innerHTML = `
+          <div class="flex items-center justify-between">
+            <h3 class="text-xs sm:text-sm font-bold text-[var(--foreground)]">Select any day to view its full race lineup</h3>
+            <span class="text-xs text-[var(--muted-foreground)] tabular-nums">${monthEvents.length} in this month</span>
+          </div>
+          <p class="text-xs text-[var(--muted-foreground)]">On mobile, colored dots show event categories — tap a date cell to expand all races.</p>`;
+        return;
+      }
+
+      const items = filtered.filter(e => e.date === targetDate);
+      const niceDate = new Date(targetDate + 'T00:00:00').toLocaleDateString('en-MY', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+      if (!items.length) {
+        box.innerHTML = `<div class="text-xs sm:text-sm font-bold text-[var(--foreground)]">${escapeHtml(niceDate)}</div><p class="text-xs text-[var(--muted-foreground)]">No matching events on this date.</p>`;
+        return;
+      }
+      box.innerHTML = `
+        <div class="flex items-center justify-between pb-1.5 border-b border-[var(--border)]">
+          <h3 class="text-xs sm:text-sm font-bold text-[var(--foreground)]">${escapeHtml(niceDate)}</h3>
+          <span class="text-xs font-semibold text-[var(--muted-foreground)] tabular-nums">${items.length} event${items.length > 1 ? 's' : ''}</span>
+        </div>
+        <div class="space-y-2.5 pt-1">${items.map(eventCardHtml).join('')}</div>`;
+    }
+
+    function renderCalendar(filtered) {
+      const y = state.calYear;
+      const m = state.calMonth;
+      document.getElementById('calMonthLabel').textContent = new Date(y, m, 1).toLocaleDateString('en-MY', { month: 'long', year: 'numeric' });
+
+      const firstDay = new Date(y, m, 1).getDay();
+      const daysInMonth = new Date(y, m + 1, 0).getDate();
+      const ymPrefix = `${y}-${String(m + 1).padStart(2, '0')}`;
+      const monthTotal = filtered.filter(e => e.date && e.date.startsWith(ymPrefix)).length;
+      document.getElementById('calMonthCount').textContent = `${monthTotal} event${monthTotal === 1 ? '' : 's'}`;
+
+      const byDate = {};
+      filtered.forEach(ev => {
+        if (!ev.date) return;
+        if (!byDate[ev.date]) byDate[ev.date] = [];
+        byDate[ev.date].push(ev);
+      });
+
+      const cells = [];
+      for (let i = 0; i < firstDay; i++) {
+        cells.push(`<div class="cal-day bg-[var(--background)]/40 p-1.5"></div>`);
+      }
+      for (let d = 1; d <= daysInMonth; d++) {
+        const iso = `${ymPrefix}-${String(d).padStart(2, '0')}`;
+        const items = byDate[iso] || [];
+        const isToday = iso === TODAY_ISO;
+        const selectedCls = state.selectedDate === iso ? 'cal-day-selected bg-[var(--secondary)]/60' : 'bg-[var(--card)]';
+        const badges = items.slice(0, 3).map(ev => {
+          const idx = EVENTS.indexOf(ev);
+          const mt = metaFor(ev.type);
+          return `<button data-ev-idx="${idx}" title="${escapeHtml(ev.title)}" class="open-ev-btn block w-full text-left truncate px-1.5 py-0.5 rounded-md text-xs font-semibold border cursor-pointer ${mt.badge}">${escapeHtml(ev.title)}</button>`;
+        }).join('');
+        const extra = items.length > 3 ? `<div class="text-xs font-semibold text-[var(--muted-foreground)] px-1">+${items.length - 3} more</div>` : '';
+        const dots = items.slice(0, 5).map(ev => `<span class="w-1.5 h-1.5 rounded-full ${metaFor(ev.type).dot}"></span>`).join('');
+        cells.push(`
+          <div data-date="${iso}" class="day-cell cal-day p-1.5 space-y-1 cursor-pointer ${selectedCls}">
+            <div class="flex items-center justify-between">
+              <span class="inline-flex items-center justify-center w-6 h-6 rounded-full text-xs font-bold tabular-nums ${isToday ? 'cal-today-num' : (items.length ? 'text-[var(--foreground)]' : 'text-[var(--muted-foreground)]')}">${d}</span>
+              ${items.length > 0 ? `<span class="sm:hidden text-xs font-semibold text-[var(--muted-foreground)] tabular-nums">${items.length}</span>` : ''}
+            </div>
+            <div class="space-y-1 hidden sm:block">${badges}${extra}</div>
+            ${items.length ? `<div class="sm:hidden flex flex-wrap gap-1 px-0.5">${dots}</div>` : ''}
+          </div>`);
+      }
+      document.getElementById('calendarGrid').innerHTML = cells.join('');
+      document.querySelectorAll('.day-cell').forEach(cell => {
+        cell.addEventListener('click', e => {
+          if (e.target.closest('.open-ev-btn')) return;
+          state.selectedDate = cell.dataset.date;
+          renderCalendar(filtered);
+        });
+      });
+      renderDayAgenda(filtered);
+    }
+
+    function renderSources() {
+      const ts = REPORT.fetched_at ? new Date(REPORT.fetched_at).toLocaleString('en-MY', { dateStyle: 'medium', timeStyle: 'short' }) : 'Unknown';
+      document.getElementById('syncTimestamp').textContent = `Last synced: ${ts}`;
+      document.getElementById('syncSummaryBadge').textContent = `${REPORT.deduped_count || EVENTS.length} unique · ${REPORT.raw_count || EVENTS.length} raw`;
+
+      const counts = {};
+      EVENTS.forEach(e => {
+        const key = (e.source || 'Other').replace(' (via Info Larian)', '');
+        counts[key] = (counts[key] || 0) + 1;
+      });
+      const sorted = Object.entries(counts).sort((a, b) => b[1] - a[1]);
+      const maxVal = sorted.length ? sorted[0][1] : 1;
+      document.getElementById('platformBars').innerHTML = sorted.map(([name, cnt]) => {
+        const pct = Math.max(4, Math.round((cnt / maxVal) * 100));
+        return `
+          <div class="space-y-1">
+            <div class="flex items-center justify-between text-xs">
+              <span class="font-semibold text-[var(--foreground)] truncate pr-2">${escapeHtml(name)}</span>
+              <span class="font-mono font-bold tabular-nums text-[var(--muted-foreground)] shrink-0">${cnt}</span>
+            </div>
+            <div class="h-2.5 rounded-full bg-[var(--background)] overflow-hidden border border-[var(--border)]/60">
+              <div class="h-full rounded-full bar-fill" style="width:${pct}%"></div>
+            </div>
+          </div>`;
+      }).join('');
+
+      document.getElementById('sourcesList').innerHTML = (REPORT.sources || []).map(s => {
+        const badge = s.status === 'ok'
+          ? `<span class="px-2 py-0.5 rounded-full text-xs font-semibold bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 tabular-nums">Synced · ${s.count}</span>`
+          : `<span class="px-2 py-0.5 rounded-full text-xs font-semibold bg-amber-500/15 text-amber-700 dark:text-amber-300">${s.status === 'error' ? 'Error' : 'Skipped'}</span>`;
+        const note = s.note || s.error || 'Direct HTTP listing parser (zero dependencies).';
+        return `
+          <div class="py-2.5 flex items-start justify-between gap-3">
+            <div class="min-w-0">
+              <div class="flex flex-wrap items-center gap-2">
+                <a href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer" class="text-xs sm:text-sm font-bold text-[var(--foreground)] hover:text-[var(--link)]">${escapeHtml(s.name)} ↗</a>
+                ${badge}
+              </div>
+              <p class="text-xs text-[var(--muted-foreground)] mt-0.5">${escapeHtml(note)}</p>
+            </div>
+          </div>`;
+      }).join('');
+    }
+
+    function buildGoogleCalUrl(ev) {
+      if (!ev.date) return '#';
+      const start = ev.date.replace(/-/g, '');
+      const d = new Date(ev.date + 'T00:00:00');
+      d.setDate(d.getDate() + 1);
+      const end = d.toISOString().slice(0, 10).replace(/-/g, '');
+      const params = new URLSearchParams({
+        action: 'TEMPLATE',
+        text: ev.title,
+        dates: `${start}/${end}`,
+        location: ev.venue || ev.state || 'Malaysia',
+        details: `Registration: ${ev.registration_url}\nSource: ${(ev.sources || [ev.source]).join(', ')}${ev.distances?.length ? '\nDistances: ' + ev.distances.join(', ') : ''}`
+      });
+      return `https://calendar.google.com/calendar/render?${params.toString()}`;
+    }
+
+    function downloadFile(content, filename, mime) {
+      const blob = new Blob([content], { type: mime });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      a.click();
+      URL.revokeObjectURL(url);
+    }
+
+    function downloadIcs(ev) {
+      if (!ev.date) return;
+      const start = ev.date.replace(/-/g, '');
+      const d = new Date(ev.date + 'T00:00:00');
+      d.setDate(d.getDate() + 1);
+      const end = d.toISOString().slice(0, 10).replace(/-/g, '');
+      const ics = [
+        'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Malaysia Run Calendar//EN',
+        'BEGIN:VEVENT',
+        `DTSTART;VALUE=DATE:${start}`,
+        `DTEND;VALUE=DATE:${end}`,
+        `SUMMARY:${ev.title.replace(/,/g, '\\,')}`,
+        `LOCATION:${(ev.venue || ev.state || 'Malaysia').replace(/,/g, '\\,')}`,
+        `DESCRIPTION:Register at ${ev.registration_url}`,
+        `URL:${ev.registration_url}`,
+        'END:VEVENT', 'END:VCALENDAR'
+      ].join('\r\n');
+      downloadFile(ics, `${ev.title.toLowerCase().replace(/[^a-z0-9]+/g, '-').slice(0, 40)}.ics`, 'text/calendar;charset=utf-8');
+    }
+
+    function exportCsv() {
+      const cols = ['title', 'date', 'time', 'venue', 'state', 'type', 'distances', 'price', 'status', 'source', 'registration_url'];
+      const esc = (v) => `"${String(v ?? '').replace(/"/g, '""')}"`;
+      const rows = [cols.join(',')].concat(
+        getFilteredEvents().map(ev => cols.map(c => esc(Array.isArray(ev[c]) ? ev[c].join(' | ') : ev[c])).join(','))
+      );
+      downloadFile(rows.join('\n'), 'malaysia-running-events.csv', 'text/csv;charset=utf-8');
+    }
+
+    function copyText(text, btn, defaultLabel) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => {
+          btn.textContent = 'Copied!';
+          setTimeout(() => { btn.textContent = defaultLabel; }, 1400);
+        });
+      }
+    }
+
+    function openModal(idx) {
+      const ev = EVENTS[idx];
+      if (!ev) return;
+      const mt = metaFor(ev.type);
+      const isSaved = savedSet.has(eventKey(ev));
+      const cd = countdownLabel(ev.date);
+      document.getElementById('modalAccentBar').className = `h-2 w-full ${mt.bar}`;
+      document.getElementById('modalTitle').textContent = ev.title;
+      document.getElementById('modalBadges').innerHTML = `
+        <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold border ${mt.badge}">${escapeHtml(ev.type)}</span>
+        ${statusBadgeHtml(ev.status)}
+        ${cd && cd !== 'Passed' ? `<span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-[var(--secondary)] text-[var(--secondary-foreground)] tabular-nums">${escapeHtml(cd)}</span>` : ''}
+      `;
+      const cells = [
+        ['Date', ev.date_display || ev.date || 'TBA'],
+        ['Flag-off', ev.time || 'Check site'],
+        ['State / Region', ev.state || 'Malaysia'],
+        ['Starting Fee', ev.price || 'Check site'],
+        ['Distances', (ev.distances || []).length ? ev.distances.join(', ') : 'Check site'],
+        ['Listed On', (ev.sources || [ev.source]).join(', ')],
+      ];
+      document.getElementById('modalBody').innerHTML = `
+        <div class="p-3.5 rounded-2xl bg-[var(--background)] border border-[var(--border)]">
+          <div class="text-xs font-medium text-[var(--muted-foreground)] mb-0.5">Venue / Location</div>
+          <div class="text-xs sm:text-sm font-bold text-[var(--foreground)]">${escapeHtml(ev.venue || ev.state || 'Malaysia')}</div>
+        </div>
+        <div class="grid grid-cols-2 gap-2.5">
+          ${cells.map(([k, v]) => `
+            <div class="p-3 rounded-2xl bg-[var(--background)] border border-[var(--border)]">
+              <div class="text-xs font-medium text-[var(--muted-foreground)]">${escapeHtml(k)}</div>
+              <div class="text-xs sm:text-sm font-bold text-[var(--foreground)] mt-0.5 break-words">${escapeHtml(v)}</div>
+            </div>`).join('')}
+        </div>`;
+
+      const actions = document.getElementById('modalActions');
+      actions.innerHTML = `
+        <a href="${escapeHtml(ev.registration_url)}" target="_blank" rel="noopener noreferrer"
+           class="flex-1 text-center px-4 py-2.5 rounded-xl text-xs font-bold bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90 transition shadow-sm">
+          ${ev.status === 'TBA' ? 'Open Source Page ↗' : 'Open Registration Site ↗'}
+        </a>
+        <button id="modalSaveBtn" class="inline-flex items-center justify-center px-3 py-2.5 rounded-xl border border-[var(--border)] bg-[var(--card)] hover:bg-[var(--secondary)] cursor-pointer transition" title="Save race">
+          ${heartSvg(isSaved)}
+        </button>
+        <button id="copyLinkBtn" class="px-3 py-2.5 rounded-xl text-xs font-semibold border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] hover:bg-[var(--secondary)] cursor-pointer transition">Copy</button>
+        <a href="${escapeHtml(buildGoogleCalUrl(ev))}" target="_blank" rel="noopener noreferrer"
+           class="px-3 py-2.5 rounded-xl text-xs font-semibold border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] hover:bg-[var(--secondary)] transition">+ Google Cal</a>
+        <button id="downloadIcsBtn" class="px-3 py-2.5 rounded-xl text-xs font-semibold border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] hover:bg-[var(--secondary)] cursor-pointer transition">.ics</button>`;
+      document.getElementById('downloadIcsBtn').onclick = () => downloadIcs(ev);
+      document.getElementById('copyLinkBtn').onclick = function () { copyText(ev.registration_url, this, 'Copy'); };
+      document.getElementById('modalSaveBtn').onclick = function () {
+        const key = eventKey(ev);
+        if (savedSet.has(key)) savedSet.delete(key); else savedSet.add(key);
+        persistSaved();
+        this.innerHTML = heartSvg(savedSet.has(key));
+        render();
+      };
+      document.getElementById('eventModal').classList.remove('hidden');
+    }
+
+    function resetAllFilters() {
+      state.search = state.type = state.region = state.source = state.status = '';
+      state.savedOnly = false;
+      ['searchInput', 'typeFilter', 'stateFilter', 'sourceFilter', 'statusFilter'].forEach(id => {
+        document.getElementById(id).value = '';
+      });
+      document.getElementById('clearSearchBtn').classList.add('hidden');
+      render();
+    }
+
+    const CATEGORY_DEFS = [
+      { id: 'Full Marathon', label: 'Full Marathon (42KM)', short: 'Full Marathon', desc: '42.2KM & full marathons', bar: 'bg-gradient-to-r from-blue-500 to-indigo-500', badge: 'bg-blue-500/15 text-blue-700 dark:text-blue-300 border-blue-500/30' },
+      { id: 'Half Marathon', label: 'Half Marathon (21KM)', short: 'Half Marathon', desc: '21.1KM & half marathons', bar: 'bg-gradient-to-r from-sky-500 to-cyan-500', badge: 'bg-sky-500/15 text-sky-700 dark:text-sky-300 border-sky-500/30' },
+      { id: 'Trail / Ultra', label: 'Trail & Ultra', short: 'Trail / Ultra', desc: 'Mountain, jungle & ultra distance races', bar: 'bg-gradient-to-r from-emerald-500 to-teal-500', badge: 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border-emerald-500/30' },
+      { id: '10KM', label: '10KM Races', short: '10KM', desc: '10KM / 12KM road & park runs', bar: 'bg-gradient-to-r from-violet-500 to-purple-500', badge: 'bg-violet-500/15 text-violet-700 dark:text-violet-300 border-violet-500/30' },
+      { id: '5KM / Fun Run', label: '5KM & Fun Run', short: '5KM / Fun Run', desc: '5KM, 3KM, charity, glow & family walks', bar: 'bg-gradient-to-r from-amber-500 to-orange-500', badge: 'bg-amber-500/15 text-amber-700 dark:text-amber-300 border-amber-500/30' },
+      { id: 'Virtual', label: 'Virtual Runs', short: 'Virtual', desc: 'Run anytime, anywhere', bar: 'bg-gradient-to-r from-purple-500 to-fuchsia-500', badge: 'bg-purple-500/15 text-purple-700 dark:text-purple-300 border-purple-500/30' },
+      { id: 'Multi-sport', label: 'Multi-sport & Ride', short: 'Multi-sport', desc: 'Triathlon, duathlon, aquathlon & cycling', bar: 'bg-gradient-to-r from-cyan-500 to-teal-500', badge: 'bg-cyan-500/15 text-cyan-700 dark:text-cyan-300 border-cyan-500/30' },
+      { id: 'Other Road', label: 'Other Road Runs', short: 'Other Road', desc: 'Distance not specified in listing title', bar: 'bg-gradient-to-r from-slate-400 to-slate-500', badge: 'bg-[var(--secondary)] text-[var(--secondary-foreground)] border-[var(--border)]' },
+    ];
+
+    function getEventCategories(ev) {
+      const t = (ev.title || '').toLowerCase();
+      const dists = (ev.distances || []).join(' ').toLowerCase();
+      const comb = `${t} ${dists}`;
+      const cats = [];
+      if (ev.type === 'Virtual' || /\bvirtual\b/.test(comb)) cats.push('Virtual');
+      if (ev.type === 'Trail / Ultra' || /\b(ultra|trails?|skyrace|skyclimb|utmb|backyard|georace|100k|50k)\b/.test(comb)) cats.push('Trail / Ultra');
+      if (ev.type === 'Multi-sport / Ride' || /\b(triathlon|duathlon|aquathlon|cycling|ride|oceanman|hyrox|hybrid)\b/.test(comb)) cats.push('Multi-sport');
+      if (/\b(42(\.\d+)?\s?km?|full\s+marathon|(?<!half\s)(?<!ultra\s)(?<!virtual\s)marathon|klscm|samarathon)\b/.test(comb) && !/\bhalf\s+marathon\b/.test(t)) cats.push('Full Marathon');
+      if (/\b(21(\.\d+)?\s?km?|half\s+marathon|\bhalf\b|\bhm\b)\b/.test(comb)) cats.push('Half Marathon');
+      if (/\b(10(\.\d+)?\s?km?|12\s?km?)\b/.test(comb)) cats.push('10KM');
+      if (/\b(5(\.\d+)?\s?km?|3(\.\d+)?\s?km?|fun\s+run|walk|briskwalk|color|colour|glow|neon|meow|comic|charity\s+run|subuh)\b/.test(comb)) cats.push('5KM / Fun Run');
+      return cats.length ? cats : ['Other Road'];
+    }
+
+    function renderCategories(filtered) {
+      const buckets = {};
+      CATEGORY_DEFS.forEach(c => { buckets[c.id] = []; });
+      filtered.forEach(ev => {
+        getEventCategories(ev).forEach(catId => {
+          if (buckets[catId]) buckets[catId].push(ev);
+        });
+      });
+
+      const tabsEl = document.getElementById('categoryTabs');
+      const allBtn = `<button data-cat="ALL" class="cat-tab-btn px-3 py-1.5 rounded-xl text-xs font-semibold border whitespace-nowrap transition cursor-pointer ${state.selectedCategory === 'ALL' ? 'chip-active' : 'bg-[var(--background)] text-[var(--muted-foreground)] border-[var(--border)] hover:text-[var(--foreground)]'}">All Categories <span class="opacity-70 tabular-nums ml-0.5">${filtered.length}</span></button>`;
+      const catBtns = CATEGORY_DEFS.map(c => {
+        const cnt = buckets[c.id].length;
+        const active = state.selectedCategory === c.id;
+        return `<button data-cat="${escapeHtml(c.id)}" class="cat-tab-btn px-3 py-1.5 rounded-xl text-xs font-semibold border whitespace-nowrap transition cursor-pointer ${active ? 'chip-active' : 'bg-[var(--background)] text-[var(--muted-foreground)] border-[var(--border)] hover:text-[var(--foreground)]'}">${escapeHtml(c.short)} <span class="opacity-70 tabular-nums ml-0.5">${cnt}</span></button>`;
+      }).join('');
+      tabsEl.innerHTML = allBtn + catBtns;
+
+      tabsEl.querySelectorAll('.cat-tab-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.selectedCategory = btn.dataset.cat;
+          renderCategories(filtered);
+        });
+      });
+
+      const toShow = state.selectedCategory === 'ALL'
+        ? CATEGORY_DEFS.filter(c => buckets[c.id].length > 0)
+        : CATEGORY_DEFS.filter(c => c.id === state.selectedCategory);
+
+      const totalVisible = state.selectedCategory === 'ALL'
+        ? filtered.length
+        : (buckets[state.selectedCategory] || []).length;
+      document.getElementById('catActiveSummary').textContent = state.selectedCategory === 'ALL'
+        ? `${toShow.length} categories · ${totalVisible} races`
+        : `${totalVisible} race${totalVisible === 1 ? '' : 's'}`;
+
+      const contentEl = document.getElementById('categoriesContent');
+      if (!totalVisible) {
+        contentEl.innerHTML = `
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-10 text-center space-y-2 shadow-sm">
+            <div class="text-sm font-bold text-[var(--foreground)]">No races in this category match your filters</div>
+            <p class="text-xs text-[var(--muted-foreground)]">Try selecting "All Categories" or clearing your search/state filter.</p>
+          </div>`;
+        return;
+      }
+
+      contentEl.innerHTML = toShow.map(c => {
+        const items = buckets[c.id] || [];
+        const openCnt = items.filter(e => e.status === 'Open').length;
+        return `
+          <div class="space-y-2.5">
+            <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl overflow-hidden shadow-sm">
+              <div class="h-1.5 w-full ${c.bar}"></div>
+              <div class="px-4 py-3 flex flex-wrap items-center justify-between gap-2">
+                <div>
+                  <h3 class="text-sm sm:text-base font-extrabold text-[var(--foreground)]">${escapeHtml(c.label)}</h3>
+                  <p class="text-xs text-[var(--muted-foreground)]">${escapeHtml(c.desc)}</p>
+                </div>
+                <div class="flex items-center gap-1.5 text-xs tabular-nums">
+                  <span class="px-2 py-0.5 rounded-full font-semibold border ${c.badge}">${items.length} race${items.length === 1 ? '' : 's'}</span>
+                  <span class="px-2 py-0.5 rounded-full font-medium bg-[var(--background)] border border-[var(--border)] text-[var(--muted-foreground)]">${openCnt} open</span>
+                </div>
+              </div>
+            </div>
+            <div class="space-y-2.5">${items.map(eventCardHtml).join('')}</div>
+          </div>`;
+      }).join('');
+    }
+
+    const FAMOUS_EVENTS = [
+      {
+        title: 'Kuala Lumpur Standard Chartered Marathon (KLSCM)',
+        short: 'KLSCM',
+        kind: 'Road',
+        tier: 'World Athletics Elite Label',
+        date: '2027-10-02',
+        date_display: '2–3 Oct 2027',
+        venue: 'Dataran Merdeka, Kuala Lumpur',
+        state: 'Kuala Lumpur',
+        distances: ['42KM', '21KM', '10KM', '5KM'],
+        status: 'TBA',
+        highlight: "Malaysia's flagship road marathon & only World Athletics Elite Label race. Official preliminary selection event for the 2027 SEA Games marathon.",
+        url: 'https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html',
+        bar: 'from-amber-400 via-orange-500 to-rose-500',
+        tint: 'from-amber-500/12 via-rose-500/8 to-transparent',
+      },
+      {
+        title: 'SCORE Marathon',
+        short: 'SCORE',
+        kind: 'Road',
+        tier: 'MBOR Largest Run · 51K+',
+        date: '2027-06-12',
+        date_display: '12–13 Jun 2027',
+        venue: 'Putrajaya',
+        state: 'Putrajaya',
+        distances: ['42KM', '21KM', '10KM', '5KM'],
+        status: 'TBA',
+        highlight: 'Recognized by Malaysia Book of Records as the Largest Running Event in Malaysia (51,077 participants over two days in 2026).',
+        url: 'https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html',
+        bar: 'from-sky-400 via-blue-500 to-indigo-500',
+        tint: 'from-blue-500/12 via-indigo-500/8 to-transparent',
+      },
+      {
+        title: 'BOOM+Run',
+        short: 'BOOM Run',
+        kind: 'Road',
+        tier: 'Marquee Annual Run',
+        date: null,
+        date_display: '2027 TBA · Annual ~Sep',
+        venue: 'Palace of Justice / Dataran Wawasan, Putrajaya',
+        state: 'Putrajaya',
+        distances: ['21KM', '10KM', '5KM'],
+        status: 'TBA',
+        highlight: 'Fast, wide, scenic boulevard course in Putrajaya loved for PB attempts (2026 edition held 13 Sep 2026).',
+        url: 'https://lesgo.my/event/boom-run/',
+        bar: 'from-pink-500 via-rose-500 to-orange-400',
+        tint: 'from-pink-500/12 via-orange-500/8 to-transparent',
+      },
+      {
+        title: 'Garmin Run Marathon Series – Malaysia',
+        short: 'Garmin Run',
+        kind: 'Road',
+        tier: '13-City Regional Series',
+        date: null,
+        date_display: '2027 TBA · Annual ~Nov',
+        venue: 'Putrajaya',
+        state: 'Putrajaya',
+        distances: ['42KM', '21KM', '10KM', '5KM'],
+        status: 'TBA',
+        highlight: 'Part of the Garmin Run Marathon Series across Asia — co-hosted with SCORE Malaysia (2026 edition held 1 Nov 2026).',
+        url: 'https://www.garmin.com.my/minisite/garmin-run/',
+        bar: 'from-cyan-400 via-sky-500 to-blue-600',
+        tint: 'from-cyan-500/12 via-blue-500/8 to-transparent',
+      },
+      {
+        title: 'Penang Bridge International Marathon (PBIM)',
+        short: 'PBIM',
+        kind: 'Road',
+        tier: 'Iconic Bridge Race',
+        date: null,
+        date_display: '2027 TBA · Annual ~Dec',
+        venue: '2nd Penang Bridge, Batu Kawan, Penang',
+        state: 'Penang',
+        distances: ['42KM', '21KM', '10KM'],
+        status: 'TBA',
+        highlight: "Run across Sultan Abdul Halim Muadzam Shah Bridge (Penang 2nd Bridge) with 21,000+ runners (2026 edition: 13 Dec 2026).",
+        url: 'https://penangmarathon.gov.my/',
+        bar: 'from-teal-400 via-emerald-500 to-cyan-500',
+        tint: 'from-teal-500/12 via-cyan-500/8 to-transparent',
+      },
+      {
+        title: 'Malaysia Ultra-Trail by UTMB 2027',
+        short: 'UTMB MY',
+        kind: 'Trail',
+        tier: 'UTMB World Series',
+        date: '2027-09-04',
+        date_display: '4–5 Sep 2027',
+        venue: 'Taiping, Perak',
+        state: 'Perak',
+        distances: ['100KM', '50KM', '25KM'],
+        status: 'Open',
+        highlight: "Official UTMB World Series stop in Malaysia — technical rainforest & Maxwell Hill climbs starting from Dataran Warisan.",
+        url: 'https://malaysia.utmb.world/runners/event-schedule',
+        bar: 'from-emerald-400 via-green-500 to-teal-600',
+        tint: 'from-emerald-500/14 via-teal-500/8 to-transparent',
+      },
+      {
+        title: 'Cameron Ultra (CULTRA) 2027',
+        short: 'CULTRA',
+        kind: 'Trail',
+        tier: 'Highland Trail Classic',
+        date: '2027-07-16',
+        date_display: '16–18 Jul 2027',
+        venue: 'Tanah Rata, Cameron Highlands, Pahang',
+        state: 'Pahang',
+        distances: ['100KM', '50KM', '30KM', '15KM'],
+        status: 'TBA',
+        highlight: "Malaysia's iconic cool-climate highland trail ultra winding through Mossy Forest, tea plantations, and mountain ridges.",
+        url: 'https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html',
+        bar: 'from-emerald-500 via-lime-500 to-teal-500',
+        tint: 'from-lime-500/12 via-emerald-500/8 to-transparent',
+      },
+      {
+        title: 'Ultimate Trails of Penang (UToP) 2027',
+        short: 'UToP',
+        kind: 'Trail',
+        tier: 'Premier Island Ultra',
+        date: '2027-10-14',
+        date_display: '14–17 Oct 2027',
+        venue: 'Youth Park, Georgetown, Penang',
+        state: 'Penang',
+        distances: ['100KM', '60KM', '40KM', '20KM'],
+        status: 'Open',
+        highlight: 'Rugged island trail adventure across Penang Hill and coastal forest singletrack right outside Georgetown.',
+        url: 'https://howei.com/event_details/ultimatetrailsofpenang20267',
+        bar: 'from-teal-500 via-emerald-500 to-sky-500',
+        tint: 'from-emerald-500/12 via-sky-500/8 to-transparent',
+      },
+      {
+        title: 'Borneo International Marathon 2027',
+        short: 'BIM',
+        kind: 'Road',
+        tier: 'East Malaysia Classic',
+        date: '2027-05-09',
+        date_display: '9 May 2027',
+        venue: 'Kota Kinabalu, Sabah',
+        state: 'Sabah',
+        distances: ['42KM', '21KM', '10KM'],
+        status: 'Open',
+        highlight: 'Premier coastal marathon in Sabah drawing international destination runners every May.',
+        url: 'http://www.borneomarathon.com',
+        bar: 'from-blue-500 via-cyan-500 to-emerald-400',
+        tint: 'from-cyan-500/12 via-blue-500/8 to-transparent',
+      },
+      {
+        title: 'Kuching Marathon 2027',
+        short: 'Kuching',
+        kind: 'Road',
+        tier: 'Sarawak Flagship',
+        date: '2027-10-17',
+        date_display: '17 Oct 2027',
+        venue: 'Kuching, Sarawak',
+        state: 'Sarawak',
+        distances: ['42KM', '21KM', '10KM', '5KM'],
+        status: 'TBA',
+        highlight: "Sarawak's signature heritage city marathon featuring flat riverside roads and strong community cheering.",
+        url: 'https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html',
+        bar: 'from-amber-500 via-yellow-500 to-orange-500',
+        tint: 'from-amber-500/12 via-yellow-500/8 to-transparent',
+      },
+      {
+        title: 'Twincity Marathon 2027',
+        short: 'Twincity',
+        kind: 'Road',
+        tier: 'Season Opener Classic',
+        date: '2027-01-23',
+        date_display: '23 Jan 2027',
+        venue: 'Cyberjaya, Selangor',
+        state: 'Selangor',
+        distances: ['42KM', '21KM', '12KM', '5KM'],
+        status: 'Closed',
+        highlight: 'One of the most popular early-season marathons in the Klang Valley — regularly sells out months in advance.',
+        url: 'https://twincitymarathon.com/',
+        bar: 'from-indigo-400 via-purple-500 to-pink-500',
+        tint: 'from-indigo-500/12 via-purple-500/8 to-transparent',
+      },
+      {
+        title: 'Malaysia Taman Negara Ultra 2027',
+        short: 'Taman Negara',
+        kind: 'Trail',
+        tier: 'Rainforest Ultra',
+        date: '2027-10-22',
+        date_display: '22–24 Oct 2027',
+        venue: 'Kuala Tahan, Jerantut, Pahang',
+        state: 'Pahang',
+        distances: ['100KM', '50KM', '25KM', '10KM'],
+        status: 'Open',
+        highlight: "Bucket-list trail ultra running deep beside the world's oldest tropical rainforest.",
+        url: 'https://checkpointspot.asia/event/malaysia-taman-negara-ultra-2027',
+        bar: 'from-emerald-600 via-teal-500 to-green-400',
+        tint: 'from-emerald-500/14 via-green-500/8 to-transparent',
+      },
+    ];
+
+    function renderFamous() {
+      const pillsEl = document.getElementById('famousFilterPills');
+      const pills = [
+        { id: 'ALL', label: `All (${FAMOUS_EVENTS.length})` },
+        { id: 'Road', label: `Road (${FAMOUS_EVENTS.filter(e => e.kind === 'Road').length})` },
+        { id: 'Trail', label: `Trail & Ultra (${FAMOUS_EVENTS.filter(e => e.kind === 'Trail').length})` },
+        { id: 'Open', label: `Open (${FAMOUS_EVENTS.filter(e => e.status === 'Open').length})` },
+      ];
+      pillsEl.innerHTML = pills.map(p => `
+        <button data-fam="${p.id}" class="fam-pill px-3 py-1.5 rounded-xl text-xs font-semibold border transition cursor-pointer ${state.famousFilter === p.id ? 'chip-active' : 'bg-[var(--background)] text-[var(--muted-foreground)] border-[var(--border)] hover:text-[var(--foreground)]'}">${p.label}</button>
+      `).join('');
+      pillsEl.querySelectorAll('.fam-pill').forEach(btn => {
+        btn.addEventListener('click', () => { state.famousFilter = btn.dataset.fam; renderFamous(); });
+      });
+
+      const list = FAMOUS_EVENTS.filter(ev => {
+        if (state.famousFilter === 'Road') return ev.kind === 'Road';
+        if (state.famousFilter === 'Trail') return ev.kind === 'Trail';
+        if (state.famousFilter === 'Open') return ev.status === 'Open';
+        return true;
+      });
+
+      document.getElementById('famousGrid').innerHTML = list.map(ev => {
+        const cd = ev.date ? countdownLabel(ev.date) : '';
+        const key = eventKey(ev);
+        const isSaved = savedSet.has(key);
+        const liveBtn = ev.status === 'Open'
+          ? `<a href="${escapeHtml(ev.url)}" target="_blank" rel="noopener noreferrer" class="flex-1 text-center px-3.5 py-2 rounded-xl text-xs font-bold bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90 transition shadow-sm">Register / Official ↗</a>`
+          : `<a href="${escapeHtml(ev.url)}" target="_blank" rel="noopener noreferrer" class="flex-1 text-center px-3.5 py-2 rounded-xl text-xs font-semibold bg-[var(--secondary)] text-[var(--secondary-foreground)] hover:opacity-90 transition">${ev.status === 'Closed' ? 'Official Site (Closed) ↗' : 'Official / Watch ↗'}</a>`;
+        const gcalBtn = ev.date
+          ? `<a href="${escapeHtml(buildGoogleCalUrl({ ...ev, registration_url: ev.url, sources: [ev.tier] }))}" target="_blank" rel="noopener noreferrer" class="px-3 py-2 rounded-xl text-xs font-semibold border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] hover:bg-[var(--secondary)] transition whitespace-nowrap">+ Cal</a>`
+          : '';
+        return `
+          <article class="spotlight-card bg-gradient-to-br ${ev.tint} bg-[var(--card)] border border-[var(--border)] hover:border-[var(--primary)]/50 rounded-2xl overflow-hidden shadow-sm flex flex-col">
+            <div class="h-1.5 w-full bg-gradient-to-r ${ev.bar}"></div>
+            <div class="p-4 sm:p-5 flex-1 flex flex-col justify-between gap-3.5">
+              <div class="space-y-2.5">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-[var(--background)]/90 border border-[var(--border)] text-[var(--foreground)]">${escapeHtml(ev.tier)}</span>
+                  <div class="flex items-center gap-1.5">
+                    ${statusBadgeHtml(ev.status)}
+                    ${cd && cd !== 'Passed' ? `<span class="px-2 py-0.5 rounded-full text-xs font-bold bg-[var(--secondary)] text-[var(--secondary-foreground)] tabular-nums">${escapeHtml(cd)}</span>` : ''}
+                  </div>
+                </div>
+                <h3 class="text-base sm:text-lg font-extrabold text-[var(--foreground)] leading-snug tracking-tight">${escapeHtml(ev.title)}</h3>
+                <p class="text-xs sm:text-sm text-[var(--muted-foreground)] leading-relaxed">${escapeHtml(ev.highlight)}</p>
+                <div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs font-medium text-[var(--foreground)]/90 pt-0.5">
+                  <span>📅 ${escapeHtml(ev.date_display)}</span>
+                  <span>📍 ${escapeHtml(ev.venue)}</span>
+                </div>
+                <div class="flex flex-wrap gap-1 pt-0.5">
+                  ${ev.distances.map(d => `<span class="px-2 py-0.5 rounded-md text-xs font-mono font-semibold bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)]">${escapeHtml(d)}</span>`).join('')}
+                </div>
+              </div>
+              <div class="flex items-center gap-2 pt-2 border-t border-[var(--border)]/70">
+                ${liveBtn}
+                ${gcalBtn}
+                <button data-fam-save="${escapeHtml(key)}" class="fam-save-btn inline-flex items-center justify-center p-2 rounded-xl border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--secondary)] cursor-pointer transition" title="${isSaved ? 'Remove bookmark' : 'Save race'}">${heartSvg(isSaved)}</button>
+              </div>
+            </div>
+          </article>`;
+      }).join('');
+
+      document.querySelectorAll('.fam-save-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const k = btn.dataset.famSave;
+          if (savedSet.has(k)) savedSet.delete(k); else savedSet.add(k);
+          persistSaved();
+          renderFamous();
+          renderQuickChips();
+        });
+      });
+    }
+
+    function render() {
+      const filtered = getFilteredEvents();
+      const unfiltered = !state.search && !state.type && !state.region && !state.source && !state.status && !state.savedOnly;
+      renderKPIs(filtered);
+      renderQuickChips();
+
+      document.getElementById('spotlightSection').classList.toggle('hidden', state.tab !== 'list' || !unfiltered);
+      document.getElementById('listSection').classList.toggle('hidden', state.tab !== 'list');
+      document.getElementById('famousView').classList.toggle('hidden', state.tab !== 'famous');
+      document.getElementById('categoriesView').classList.toggle('hidden', state.tab !== 'categories');
+      document.getElementById('calendarView').classList.toggle('hidden', state.tab !== 'calendar');
+      document.getElementById('sourcesView').classList.toggle('hidden', state.tab !== 'sources');
+      document.getElementById('filterBar').classList.toggle('hidden', state.tab === 'sources' || state.tab === 'famous');
+
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        const active = btn.dataset.tab === state.tab;
+        btn.classList.toggle('tab-active', active);
+        btn.classList.toggle('text-[var(--muted-foreground)]', !active);
+      });
+
+      if (state.tab === 'list') renderList(filtered);
+      if (state.tab === 'famous') renderFamous();
+      if (state.tab === 'categories') renderCategories(filtered);
+      if (state.tab === 'calendar') renderCalendar(filtered);
+      if (state.tab === 'sources') renderSources();
+    }
+
+    // Bindings
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => { state.tab = btn.dataset.tab; render(); });
+    });
+    document.getElementById('searchInput').addEventListener('input', e => {
+      state.search = e.target.value;
+      document.getElementById('clearSearchBtn').classList.toggle('hidden', !state.search);
+      render();
+    });
+    document.getElementById('clearSearchBtn').addEventListener('click', () => {
+      state.search = '';
+      document.getElementById('searchInput').value = '';
+      document.getElementById('clearSearchBtn').classList.add('hidden');
+      render();
+    });
+    document.getElementById('typeFilter').addEventListener('change', e => { state.type = e.target.value; render(); });
+    document.getElementById('stateFilter').addEventListener('change', e => { state.region = e.target.value; render(); });
+    document.getElementById('sourceFilter').addEventListener('change', e => { state.source = e.target.value; render(); });
+    document.getElementById('statusFilter').addEventListener('change', e => { state.status = e.target.value; render(); });
+    document.getElementById('toggleFiltersBtn').addEventListener('click', () => {
+      document.getElementById('filterSelects').classList.toggle('hidden');
+    });
+    document.getElementById('resetFiltersBtn').addEventListener('click', resetAllFilters);
+    document.getElementById('prevMonthBtn').addEventListener('click', () => {
+      state.calMonth -= 1;
+      if (state.calMonth < 0) { state.calMonth = 11; state.calYear -= 1; }
+      render();
+    });
+    document.getElementById('nextMonthBtn').addEventListener('click', () => {
+      state.calMonth += 1;
+      if (state.calMonth > 11) { state.calMonth = 0; state.calYear += 1; }
+      render();
+    });
+    document.getElementById('copyCmdBtn').addEventListener('click', function () {
+      copyText(document.getElementById('refreshCmd').textContent.trim(), this, 'Copy cmd');
+    });
+    document.getElementById('exportCsvBtn').addEventListener('click', exportCsv);
+    document.getElementById('exportJsonBtn').addEventListener('click', () => {
+      downloadFile(JSON.stringify(EVENTS, null, 2), 'malaysia-running-events.json', 'application/json');
+    });
+    document.body.addEventListener('click', e => {
+      const saveBtn = e.target.closest('.save-btn');
+      if (saveBtn) {
+        const ev = EVENTS[Number(saveBtn.dataset.saveIdx)];
+        if (ev) {
+          const key = eventKey(ev);
+          if (savedSet.has(key)) savedSet.delete(key); else savedSet.add(key);
+          persistSaved();
+          render();
+        }
+        return;
+      }
+      const btn = e.target.closest('.open-ev-btn');
+      if (btn) openModal(Number(btn.dataset.evIdx));
+    });
+    document.getElementById('closeModalBtn').addEventListener('click', () => {
+      document.getElementById('eventModal').classList.add('hidden');
+    });
+    document.getElementById('eventModal').addEventListener('click', e => {
+      if (e.target.id === 'eventModal') e.target.classList.add('hidden');
+    });
+
+    populateFilters();
+    renderHeroSpotlight();
+    renderSpotlightStrip();
+    render();
+  </script>
+</body>
+</html>

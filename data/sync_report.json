@@ -1,0 +1,71 @@
+{
+  "fetched_at": "2026-12-22T04:35:11.722744+00:00",
+  "sources": [
+    {
+      "name": "RaceXasia",
+      "url": "https://www.racexasia.com/events",
+      "status": "ok",
+      "count": 41
+    },
+    {
+      "name": "NR Global (ExperienceNR)",
+      "url": "https://experiencenr.com/events",
+      "status": "ok",
+      "count": 8
+    },
+    {
+      "name": "Howei",
+      "url": "https://howei.com/events",
+      "status": "ok",
+      "count": 26
+    },
+    {
+      "name": "JomRun",
+      "url": "https://www.jomrun.com/events",
+      "status": "ok",
+      "count": 9
+    },
+    {
+      "name": "Info Larian Malaysia",
+      "url": "https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html",
+      "status": "ok",
+      "count": 173
+    },
+    {
+      "name": "UTMB World",
+      "url": "https://malaysia.utmb.world/runners/event-schedule",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "name": "CheckPointSpot",
+      "url": "https://checkpointspot.asia/events",
+      "status": "skipped",
+      "note": "HTTP 403 (bot protection) — add via organizer CSV/feed or manual sync",
+      "count": 0
+    },
+    {
+      "name": "Ticket2U",
+      "url": "https://www.ticket2u.com.my/event/list/?cc=sport&scc=running",
+      "status": "skipped",
+      "note": "HTTP 403 (bot protection) — add via organizer CSV/feed or manual sync",
+      "count": 0
+    },
+    {
+      "name": "HeyJom",
+      "url": "https://www.heyjom.com/event/search?section=feature_event",
+      "status": "skipped",
+      "note": "Client-rendered via Helocity JS app — needs API endpoint or headless browser integration",
+      "count": 0
+    },
+    {
+      "name": "LGRA Running",
+      "url": "https://www.lgrarunning.com/race-calendar",
+      "status": "skipped",
+      "note": "Client-rendered SPA — needs API endpoint integration",
+      "count": 0
+    }
+  ],
+  "raw_count": 258,
+  "deduped_count": 230
+}
