@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://wanji.my/sitemap.xml
+Sitemap: https://lari.wanji.my/sitemap.xml
