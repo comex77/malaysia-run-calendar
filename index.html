@@ -724,6 +724,28 @@
       };
     }
 
+    function registrationSiteLabel(url) {
+      if (!url) return 'TBA';
+      const low = url.toLowerCase();
+      if (low.includes('checkpointspot.asia')) return 'CheckPointSpot';
+      if (low.includes('racexasia.com')) return 'RaceXasia';
+      if (low.includes('howei.com')) return 'Howei';
+      if (low.includes('jomrun.com')) return 'JomRun';
+      if (low.includes('ticket2u.com')) return 'Ticket2U';
+      if (low.includes('heyjom.com') || low.includes('helocity.io')) return 'HeyJom';
+      if (low.includes('experiencenr.com')) return 'ExperienceNR';
+      if (low.includes('utmb.world')) return 'UTMB World';
+      if (low.includes('getbiib.com')) return 'GetBIIb';
+      if (low.includes('absolutego.my')) return 'AbsoluteGo';
+      if (low.includes('naisc2go.com')) return 'NAISC2GO';
+      if (low.includes('infolarianmalaysia.blogspot.com')) return 'TBA (Pending)';
+      try {
+        return new URL(url).hostname.replace(/^www\./, '');
+      } catch {
+        return 'Official Site';
+      }
+    }
+
     function eventCardHtml(ev) {
       const idx = EVENTS.indexOf(ev);
       const ds = dayShort(ev.date);
@@ -734,7 +756,7 @@
         `<span class="px-2 py-0.5 rounded-md text-xs font-mono font-semibold bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)]">${escapeHtml(d)}</span>`
       ).join('');
       const srcList = ev.sources || [ev.source];
-      const srcLabel = srcList[0].replace(' (via Info Larian)', '');
+      const regSite = registrationSiteLabel(ev.registration_url);
       const multiBadge = (state.adminMode && srcList.length > 1) ? `<span class="px-2 py-0.5 rounded-full text-xs font-medium bg-[var(--secondary)] text-[var(--secondary-foreground)]">${srcList.length} sources</span>` : '';
       const cdBadge = cd && cd !== 'Passed'
         ? `<span class="px-2 py-0.5 rounded-full text-xs font-semibold bg-[var(--background)] border border-[var(--border)] text-[var(--muted-foreground)] tabular-nums">${escapeHtml(cd)}</span>`
@@ -789,11 +811,10 @@
                     <svg class="w-3.5 h-3.5 shrink-0 opacity-75" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
                     ${escapeHtml(ev.time)}
                   </span>` : ''}
-                ${state.adminMode ? `
-                  <span class="inline-flex items-center gap-1">
-                    <svg class="w-3.5 h-3.5 shrink-0 opacity-75" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/></svg>
-                    ${escapeHtml(srcLabel)}
-                  </span>` : ''}
+                <span class="inline-flex items-center gap-1 font-medium text-[var(--foreground)]/80">
+                  <svg class="w-3.5 h-3.5 shrink-0 opacity-75" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+                  ${escapeHtml(regSite)}
+                </span>
               </div>
 
               ${distHtml ? `<div class="flex flex-wrap gap-1 pt-0.5">${distHtml}</div>` : ''}
@@ -1071,6 +1092,7 @@
         ['Starting Fee', ev.price || 'Check site'],
         ['Distances', (ev.distances || []).length ? ev.distances.join(', ') : 'Check site'],
         ['Reg Closes', ev.reg_close_date || 'Check site'],
+        ['Registration Site', registrationSiteLabel(ev.registration_url)],
       ];
       if (state.adminMode) cells.push(['Listed On', (ev.sources || [ev.source]).join(', ')]);
       document.getElementById('modalBody').innerHTML = `
