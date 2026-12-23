@@ -184,7 +184,8 @@
     "state": "Virtual",
     "type": "Virtual",
     "distances": [
-      "10KM"
+      "10KM",
+      "5KM"
     ],
     "price": "From RM 10",
     "status": "Open",
@@ -1121,6 +1122,7 @@
     "state": "Selangor",
     "type": "Road / Fun Run",
     "distances": [
+      "5KM",
       "4KM"
     ],
     "price": "From RM 39",
@@ -1520,8 +1522,7 @@
     "state": "Pahang",
     "type": "Road / Fun Run",
     "distances": [
-      "7KM",
-      "5KM"
+      "7KM"
     ],
     "price": "From RM 35",
     "status": "Open",
@@ -2957,7 +2958,9 @@
     "venue": "Putrajaya, Anjung Floria, Putrajaya",
     "state": "Putrajaya",
     "type": "Road / Fun Run",
-    "distances": [],
+    "distances": [
+      "5KM"
+    ],
     "price": "From RM 50",
     "status": "Open",
     "source": "Howei",
@@ -3099,7 +3102,10 @@
     "state": "Malaysia",
     "type": "Marathon / Half",
     "distances": [
-      "42KM"
+      "42KM",
+      "21KM",
+      "10KM",
+      "5KM"
     ],
     "price": "",
     "status": "TBA",
@@ -3107,7 +3113,8 @@
     "registration_url": "https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html",
     "sources": [
       "Info Larian Malaysia"
-    ]
+    ],
+    "badge": "MBOR Largest Run"
   },
   {
     "title": "Hulu Selangor Half Marathon",
@@ -3565,14 +3572,20 @@
     "venue": "Pahang",
     "state": "Pahang",
     "type": "Trail / Ultra",
-    "distances": [],
+    "distances": [
+      "100KM",
+      "50KM",
+      "30KM",
+      "15KM"
+    ],
     "price": "",
     "status": "TBA",
     "source": "Info Larian Malaysia",
     "registration_url": "https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html",
     "sources": [
       "Info Larian Malaysia"
-    ]
+    ],
+    "badge": "Highland Trail Classic"
   },
   {
     "title": "Seremban Half 2027 Powered By JomRun®",
@@ -3957,7 +3970,8 @@
     "registration_url": "https://malaysia.utmb.world/runners/event-schedule",
     "sources": [
       "UTMB World"
-    ]
+    ],
+    "badge": "UTMB World Series"
   },
   {
     "title": "Tanjong Karang Half Marathon",
@@ -4131,7 +4145,10 @@
     "state": "Kuala Lumpur",
     "type": "Marathon / Half",
     "distances": [
-      "42KM"
+      "42KM",
+      "21KM",
+      "10KM",
+      "5KM"
     ],
     "price": "",
     "status": "TBA",
@@ -4139,7 +4156,8 @@
     "registration_url": "https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html",
     "sources": [
       "Info Larian Malaysia"
-    ]
+    ],
+    "badge": "World Athletics Elite Label"
   },
   {
     "title": "Muallim Ultra",
@@ -4203,10 +4221,9 @@
     "distances": [
       "200KM",
       "100KM",
-      "60KM",
       "50KM",
-      "40KM",
-      "25KM"
+      "25KM",
+      "10KM"
     ],
     "price": "From RM 50",
     "status": "Open",
@@ -4216,14 +4233,15 @@
       "Howei"
     ],
     "cutoffs": {
-      "200KM": 62.0,
-      "100KM": 35.0,
-      "50KM": 16.0,
-      "25KM": 8.0,
-      "10KM": 4.0
+      "200KM": 62,
+      "100KM": 35,
+      "50KM": 16,
+      "25KM": 8,
+      "10KM": 4
     },
-    "cutoff_max_hours": 62.0,
-    "cutoff_display": "200KM: 62h · 100KM: 35h · 50KM: 16h · 25KM: 8h · 10KM: 4h"
+    "cutoff_max_hours": 62,
+    "cutoff_display": "200KM: 62h · 100KM: 35h · 50KM: 16h · 25KM: 8h · 10KM: 4h",
+    "badge": "Premier Island Ultra"
   },
   {
     "title": "Kuching Marathon",
@@ -4252,14 +4270,20 @@
     "venue": "Pahang",
     "state": "Pahang",
     "type": "Trail / Ultra",
-    "distances": [],
+    "distances": [
+      "100KM",
+      "50KM",
+      "25KM",
+      "10KM"
+    ],
     "price": "",
     "status": "Open",
     "source": "CheckPointSpot (via Info Larian)",
     "registration_url": "https://checkpointspot.asia/event/malaysia-taman-negara-ultra-2027",
     "sources": [
       "CheckPointSpot (via Info Larian)"
-    ]
+    ],
+    "badge": "Rainforest Ultra"
   },
   {
     "title": "ULTRA JERAI GEOPARK TRAIL 2027",

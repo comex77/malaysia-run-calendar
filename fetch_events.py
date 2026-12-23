@@ -72,10 +72,33 @@ NON_MALAYSIA_RE = re.compile(
 )
 
 
-def fetch_html(url: str) -> str:
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-    with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
-        return resp.read().decode("utf-8", errors="ignore")
+def fetch_html(url: str, retries: int = 2) -> str:
+    import time
+
+    headers = {
+        "User-Agent": USER_AGENT,
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-MY,en;q=0.9",
+    }
+    last_err: Exception | None = None
+    for attempt in range(retries + 1):
+        try:
+            req = urllib.request.Request(url, headers=headers)
+            with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
+                return resp.read().decode("utf-8", errors="ignore")
+        except urllib.error.HTTPError as err:
+            last_err = err
+            if err.code in (429, 502, 503, 504) and attempt < retries:
+                time.sleep(2.5 * (attempt + 1))
+                continue
+            raise
+        except Exception as err:
+            last_err = err
+            if attempt < retries:
+                time.sleep(1.5 * (attempt + 1))
+                continue
+            raise
+    raise last_err  # type: ignore[misc]
 
 
 def clean_text(raw: str) -> str:
@@ -716,8 +739,41 @@ def enrich_events(events: list[dict[str, Any]], max_items: int = 60) -> int:
     return len(targets)
 
 
+def apply_overrides(events: list[dict[str, Any]]) -> int:
+    overrides_path = DATA_DIR / "overrides.json"
+    if not overrides_path.exists():
+        return 0
+    try:
+        overrides = json.loads(overrides_path.read_text(encoding="utf-8"))
+    except Exception:
+        return 0
+    applied = 0
+    for rule in overrides:
+        needle = str(rule.get("match_title", "")).lower().strip()
+        if not needle:
+            continue
+        for ev in events:
+            if needle in ev.get("title", "").lower():
+                for k, v in rule.items():
+                    if k == "match_title":
+                        continue
+                    ev[k] = v
+                applied += 1
+    return applied
+
+
 def main() -> None:
     DATA_DIR.mkdir(parents=True, exist_ok=True)
+    events_path = DATA_DIR / "events.json"
+    report_path = DATA_DIR / "sync_report.json"
+
+    prev_events: list[dict[str, Any]] = []
+    if events_path.exists():
+        try:
+            prev_events = json.loads(events_path.read_text(encoding="utf-8"))
+        except Exception:
+            prev_events = []
+
     report: dict[str, Any] = {
         "fetched_at": dt.datetime.now(dt.timezone.utc).isoformat(),
         "sources": [],
@@ -740,8 +796,28 @@ def main() -> None:
             report["sources"].append({"name": name, "url": url, "status": "ok", "count": len(items)})
             print(f"[OK] {name}: {len(items)} events")
         except Exception as exc:
-            report["sources"].append({"name": name, "url": url, "status": "error", "error": str(exc), "count": 0})
-            print(f"[ERR] {name}: {exc}")
+            # Carry forward previous events for this source so transient 429s never wipe listings
+            if name == "Info Larian Malaysia":
+                carried = [
+                    dict(e) for e in prev_events
+                    if "Info Larian" in e.get("source", "")
+                    or any("Info Larian" in s for s in e.get("sources", []))
+                ]
+            else:
+                carried = [
+                    dict(e) for e in prev_events
+                    if e.get("source") == name or name in e.get("sources", [])
+                ]
+            raw_events.extend(carried)
+            report["sources"].append({
+                "name": name,
+                "url": url,
+                "status": "cached" if carried else "error",
+                "error": str(exc),
+                "count": len(carried),
+                "note": f"Carried forward {len(carried)} cached events after transient error" if carried else str(exc),
+            })
+            print(f"[ERR->CACHED] {name}: {exc} (kept {len(carried)} cached events)")
 
     # Transparently record sites that block automated HTTP requests (HTTP 403)
     blocked_sources = [
@@ -761,11 +837,13 @@ def main() -> None:
     report["enriched_count"] = enriched_count
     print(f"[ENRICH] Checked {enriched_count} Open event detail pages (distances / fees / close dates)")
 
+    overrides_applied = apply_overrides(deduped)
+    report["overrides_applied"] = overrides_applied
+    print(f"[OVERRIDES] Applied {overrides_applied} manual overrides from data/overrides.json")
+
     report["raw_count"] = len(raw_events)
     report["deduped_count"] = len(deduped)
 
-    events_path = DATA_DIR / "events.json"
-    report_path = DATA_DIR / "sync_report.json"
     events_path.write_text(json.dumps(deduped, indent=2, ensure_ascii=False), encoding="utf-8")
     report_path.write_text(json.dumps(report, indent=2, ensure_ascii=False), encoding="utf-8")
     print(f"\nSaved {len(deduped)} unique events ({len(raw_events)} raw) to {events_path}")

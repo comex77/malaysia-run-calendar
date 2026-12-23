@@ -1,0 +1,41 @@
+[
+  {
+    "match_title": "Malaysia Ultra-Trail by UTMB",
+    "distances": ["100KM", "50KM", "25KM"],
+    "badge": "UTMB World Series"
+  },
+  {
+    "match_title": "Ultimate Trails of Penang 2027",
+    "distances": ["200KM", "100KM", "50KM", "25KM", "10KM"],
+    "cutoffs": {
+      "200KM": 62,
+      "100KM": 35,
+      "50KM": 16,
+      "25KM": 8,
+      "10KM": 4
+    },
+    "cutoff_max_hours": 62,
+    "cutoff_display": "200KM: 62h · 100KM: 35h · 50KM: 16h · 25KM: 8h · 10KM: 4h",
+    "badge": "Premier Island Ultra"
+  },
+  {
+    "match_title": "Kuala Lumpur Standard Chartered Marathon",
+    "distances": ["42KM", "21KM", "10KM", "5KM"],
+    "badge": "World Athletics Elite Label"
+  },
+  {
+    "match_title": "Score Marathon",
+    "distances": ["42KM", "21KM", "10KM", "5KM"],
+    "badge": "MBOR Largest Run"
+  },
+  {
+    "match_title": "Cameron Ultra (CULTRA)",
+    "distances": ["100KM", "50KM", "30KM", "15KM"],
+    "badge": "Highland Trail Classic"
+  },
+  {
+    "match_title": "Malaysia Taman Negara Ultra",
+    "distances": ["100KM", "50KM", "25KM", "10KM"],
+    "badge": "Rainforest Ultra"
+  }
+]

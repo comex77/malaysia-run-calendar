@@ -1,0 +1,2260 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Malaysia Running & Trail Calendar//lari.wanji.my//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Malaysia Running & Trail Calendar
+X-WR-TIMEZONE:Asia/Kuala_Lumpur
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:5bdc1495ae199c86@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Malaysia Dominator Virtual Marathon 2026
+LOCATION:Anywhere
+DESCRIPTION:Register / Info: https://www.racexasia.com/event/malaysia-dominator-virtual-marathon-2026-mdvm26\nDistances: 42KM
+URL:https://www.racexasia.com/event/malaysia-dominator-virtual-marathon-2026-mdvm26
+END:VEVENT
+BEGIN:VEVENT
+UID:a5d72673c2af12ad@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:OG 8th Anniversary Run - Bukit Mertajam
+LOCATION:Penang
+DESCRIPTION:Register / Info: https://www.jomrun.com/event/OG-8th-Anniversary-Run-Bukit-Mertajam
+URL:https://www.jomrun.com/event/OG-8th-Anniversary-Run-Bukit-Mertajam
+END:VEVENT
+BEGIN:VEVENT
+UID:ed615c36c7edb293@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:The Good Vibes Run 2026
+LOCATION:Dataran DBKL\, Kuala Lumpur
+DESCRIPTION:Register / Info: https://www.racexasia.com/event/the-good-vibes-run-2026-tgvr26
+URL:https://www.racexasia.com/event/the-good-vibes-run-2026-tgvr26
+END:VEVENT
+BEGIN:VEVENT
+UID:29f78f89abe8cb14@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Decathlon Merdeka 118 Virtual Run
+LOCATION:Anywhere
+DESCRIPTION:Register / Info: https://howei.com/event_details/decathlonmerdeka118virtualrun\nDistances: 10KM\, 5KM\nFee: From RM 10
+URL:https://howei.com/event_details/decathlonmerdeka118virtualrun
+END:VEVENT
+BEGIN:VEVENT
+UID:9d5c2c26a92e4263@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Saya Anak Malaysia 1.0 Virtual Run 2026
+LOCATION:Anywhere
+DESCRIPTION:Register / Info: https://www.racexasia.com/event/saya-anak-malaysia-1-0-virtual-run-2026-amvr26
+URL:https://www.racexasia.com/event/saya-anak-malaysia-1-0-virtual-run-2026-amvr26
+END:VEVENT
+BEGIN:VEVENT
+UID:102b03d91180372c@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Saya Anak Malaysia 2.0 Virtual Run 2026
+LOCATION:Anywhere
+DESCRIPTION:Register / Info: https://www.racexasia.com/event/saya-anak-malaysia-2-0-virtual-run-2026-alvr26
+URL:https://www.racexasia.com/event/saya-anak-malaysia-2-0-virtual-run-2026-alvr26
+END:VEVENT
+BEGIN:VEVENT
+UID:3b18afc1324d8c93@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Experience Kedah After Dark Run
+LOCATION:Kedah
+DESCRIPTION:Register / Info: https://experiencenr.com/events/experience-kedah-after-dark-run-2027
+URL:https://experiencenr.com/events/experience-kedah-after-dark-run-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:c709d29d9046cf79@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:KL New Year Run
+LOCATION:Kuala Lumpur
+DESCRIPTION:Register / Info: https://racexasia.com/event/kl-new-year-run-2027-nykl27#\nDistances: 10KM\, 5KM\nFee: From RM 50\nRegistration Closes: 2026-12-01
+URL:https://racexasia.com/event/kl-new-year-run-2027-nykl27#
+END:VEVENT
+BEGIN:VEVENT
+UID:d451bafd3fabbc4f@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year Resolution Charity Run ( JomRun / CPS )
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://www.jomrun.com/event/New-Year-Resolution-Charity-Run-2027
+URL:https://www.jomrun.com/event/New-Year-Resolution-Charity-Run-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:8062f164c89cf1d2@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year Tasik Melati Run
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://kakirunning.my/event/new-year-tasik-melati-run-2027-9th-edition/
+URL:https://kakirunning.my/event/new-year-tasik-melati-run-2027-9th-edition/
+END:VEVENT
+BEGIN:VEVENT
+UID:6cd25acc67e18510@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Putrajaya New Year Run 2027
+LOCATION:Dataran Putrajaya
+DESCRIPTION:Register / Info: https://www.racexasia.com/event/putrajaya-new-year-run-2027-ptny27
+URL:https://www.racexasia.com/event/putrajaya-new-year-run-2027-ptny27
+END:VEVENT
+BEGIN:VEVENT
+UID:cfaa0d32258df32e@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Subuh 5KM
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://checkpointspot.asia/event/subuh-5km-run\nDistances: 5KM
+URL:https://checkpointspot.asia/event/subuh-5km-run
+END:VEVENT
+BEGIN:VEVENT
+UID:04f1aad438e2e877@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Bukit Kiara Challenge ( CPS / RaceXAsia )
+LOCATION:Kuala Lumpur
+DESCRIPTION:Register / Info: https://checkpointspot.asia/event/bukit-kiara-ultra-2027
+URL:https://checkpointspot.asia/event/bukit-kiara-ultra-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:3ad8ffed3fd25954@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Bukit Kiara Ultra Challenge 2027
+LOCATION:Wisma WIM\, TTDI\, Kuala Lumpur
+DESCRIPTION:Register / Info: https://www.racexasia.com/event/bukit-kiara-ultra-challenge-2027-bkuc27
+URL:https://www.racexasia.com/event/bukit-kiara-ultra-challenge-2027-bkuc27
+END:VEVENT
+BEGIN:VEVENT
+UID:2a79caa5120328bc@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Kopi Lari 7km Morning Run -Kedah
+LOCATION:Kedah
+DESCRIPTION:Register / Info: https://checkpointspot.asia/event/kopi-lari-7KM-morning-run-2027-volume-II\nDistances: 7KM
+URL:https://checkpointspot.asia/event/kopi-lari-7KM-morning-run-2027-volume-II
+END:VEVENT
+BEGIN:VEVENT
+UID:4b24080063af152a@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:New Year @ Tasik Melati Run
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://experiencenr.com/events/new-year-tasik-melati-run-2027-9th-edition
+URL:https://experiencenr.com/events/new-year-tasik-melati-run-2027-9th-edition
+END:VEVENT
+BEGIN:VEVENT
+UID:42a452c87828a79f@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:New Year Run - Alor Setar
+LOCATION:Kedah
+DESCRIPTION:Register / Info: https://www.jomrun.com/event/New-Year-Run-2027-Alor-Setar
+URL:https://www.jomrun.com/event/New-Year-Run-2027-Alor-Setar
+END:VEVENT
+BEGIN:VEVENT
+UID:f85e2439561d12d1@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Bendang Briskwalk 2027
+LOCATION:PPK Kampung Pelet\, Permatang Pauh
+DESCRIPTION:Register / Info: https://howei.com/event_details/bendangbriskwalk2026\nDistances: 3KM\nFee: From RM 20
+URL:https://howei.com/event_details/bendangbriskwalk2026
+END:VEVENT
+BEGIN:VEVENT
+UID:1cdc5b5a6a958fa2@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Golden Paddy. Half Marathon
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://sbrcwalkrun.com/event/GPHM27\nDistances: 21KM
+URL:https://sbrcwalkrun.com/event/GPHM27
+END:VEVENT
+BEGIN:VEVENT
+UID:7277c10544428796@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Icare Rx Charity Run
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://checkpointspot.asia/event/icare-rx-charity-run-2027
+URL:https://checkpointspot.asia/event/icare-rx-charity-run-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:9b987b291d33a586@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:KL New Year Run 2027
+LOCATION:Dataran Merdeka\, Kuala Lumpur
+DESCRIPTION:Register / Info: https://www.racexasia.com/event/kl-new-year-run-2027-nykl27
+URL:https://www.racexasia.com/event/kl-new-year-run-2027-nykl27
+END:VEVENT
+BEGIN:VEVENT
+UID:fe3e3273a6569fa4@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Matcha 5km Ipoh Fun Run
+LOCATION:Perak
+DESCRIPTION:Register / Info: http://t2u.asia/e/52980\nDistances: 5KM
+URL:http://t2u.asia/e/52980
+END:VEVENT
+BEGIN:VEVENT
+UID:aedb81ad62ea9f9c@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Melaka World Heritage Half Marathon Hey V Run 7.0
+LOCATION:Melaka
+DESCRIPTION:Register / Info: https://checkpointspot.asia/event/melaka-world-heritage-half-marathon27\nDistances: 21KM
+URL:https://checkpointspot.asia/event/melaka-world-heritage-half-marathon27
+END:VEVENT
+BEGIN:VEVENT
+UID:bd5a6ea552be0ecf@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:UiTM Ultra Vol 9
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://uitmultra.com/
+URL:https://uitmultra.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:12ccd6ab172a8cbd@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:16 Sierra Candytopia Run
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://www.jomrun.com/event/16-Sierra-Candytopia-Run
+URL:https://www.jomrun.com/event/16-Sierra-Candytopia-Run
+END:VEVENT
+BEGIN:VEVENT
+UID:df1a473583eaaa10@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:AZH New Year Charity Run
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://checkpointspot.asia/event/azh-new-year-charity-run27
+URL:https://checkpointspot.asia/event/azh-new-year-charity-run27
+END:VEVENT
+BEGIN:VEVENT
+UID:2c7093926527889e@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:B-Quick Khao Yai Marathon
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://run.checkrace.com/event/kym27\nDistances: 42KM
+URL:https://run.checkrace.com/event/kym27
+END:VEVENT
+BEGIN:VEVENT
+UID:b8bca22d8082b7ee@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Happy Steps Glow Walk 2027
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://www.jomrun.com/event/Happy-Steps-Glow-Walk-2027
+URL:https://www.jomrun.com/event/Happy-Steps-Glow-Walk-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:25caaeca267c2ec6@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Melewar Fun Run 3.0
+LOCATION:Padang Awam Seri Menanti\, Kuala Pilah
+DESCRIPTION:Register / Info: https://howei.com/event_details/melewarfunrun30\nDistances: 5KM\nFee: From RM 35
+URL:https://howei.com/event_details/melewarfunrun30
+END:VEVENT
+BEGIN:VEVENT
+UID:160a754ba6937040@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:OG Night Rush
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://www.jomrun.com/event/OG-NIGHT-RUSH-2027
+URL:https://www.jomrun.com/event/OG-NIGHT-RUSH-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:d40ebc6b9fae2f0f@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Pekan Rabu Half Marathon
+LOCATION:Pahang
+DESCRIPTION:Register / Info: https://howei.com/registration/2630/token/ILM\nDistances: 21KM
+URL:https://howei.com/registration/2630/token/ILM
+END:VEVENT
+BEGIN:VEVENT
+UID:f01f1a6b1ded0301@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Southville City Roborun 7km
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://www.jomrun.com/event/Southville-City-RoboRun-7KM-Powered-by-Mah-Sing\nDistances: 7KM
+URL:https://www.jomrun.com/event/Southville-City-RoboRun-7KM-Powered-by-Mah-Sing
+END:VEVENT
+BEGIN:VEVENT
+UID:da6528e904f313d1@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Chinese New Year Run 2027 Powered by JomRun®
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://www.jomrun.com/event/Chinese-New-Year-Run-2027-Powered-by-JomRun
+URL:https://www.jomrun.com/event/Chinese-New-Year-Run-2027-Powered-by-JomRun
+END:VEVENT
+BEGIN:VEVENT
+UID:e1ee7246bf377c88@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Dua Malaysia
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://duamalaysia.com/
+URL:https://duamalaysia.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:afedd7ed22a63ff7@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Indoor Steps Challenge 2026
+LOCATION:Anywhere
+DESCRIPTION:Register / Info: https://www.racexasia.com/event/indoor-steps-challenge-2026-iscv26
+URL:https://www.racexasia.com/event/indoor-steps-challenge-2026-iscv26
+END:VEVENT
+BEGIN:VEVENT
+UID:0310edbaa50a3f2d@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Johor Bahru City Half Marathon
+LOCATION:Johor
+DESCRIPTION:Register / Info: https://www.jomrun.com/event/Johor-Bahru-City-Half-Marathon-2027-Powered-by-JomRun\nDistances: 21KM
+URL:https://www.jomrun.com/event/Johor-Bahru-City-Half-Marathon-2027-Powered-by-JomRun
+END:VEVENT
+BEGIN:VEVENT
+UID:c27fde44f59f7c44@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Kopi Bara Run - Taiping
+LOCATION:Perak
+DESCRIPTION:Register / Info: https://howei.com/registration/2645/token/ILM
+URL:https://howei.com/registration/2645/token/ILM
+END:VEVENT
+BEGIN:VEVENT
+UID:1602624ae90c00e7@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Kuching Half Marathon
+LOCATION:Sarawak
+DESCRIPTION:Register / Info: https://www.jomrun.com/event/Kuching-Half-Marathon-2027-Powered-By-Ultron\nDistances: 21KM
+URL:https://www.jomrun.com/event/Kuching-Half-Marathon-2027-Powered-By-Ultron
+END:VEVENT
+BEGIN:VEVENT
+UID:7fd386ac33167cc2@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Larian Semangat Johor
+LOCATION:Johor
+DESCRIPTION:Register / Info: https://www.jomrun.com/event/Larian-Semangat-Johor-Powered-By-JomRun
+URL:https://www.jomrun.com/event/Larian-Semangat-Johor-Powered-By-JomRun
+END:VEVENT
+BEGIN:VEVENT
+UID:31a7f8d8e8b93e11@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Mamee Monster Run ( CPS / Raceroster ) NEW DATE
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://checkpointspot.asia/event/mamee-monster-run-2026
+URL:https://checkpointspot.asia/event/mamee-monster-run-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:ad4231869eb519e4@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Mamee Monster Run 2026
+LOCATION:Dataran Putrajaya
+DESCRIPTION:Register / Info: https://www.racexasia.com/event/mamee-monster-run-2026-mamr26\nDistances: 21KM\, 10KM\, 5KM\, 3KM\nFee: From RM 20\nRegistration Closes: 2026-12-31
+URL:https://www.racexasia.com/event/mamee-monster-run-2026-mamr26
+END:VEVENT
+BEGIN:VEVENT
+UID:9a61de4bcb48de92@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:New Year Heroes Charity Run - KL ( CPS / RaceXAsia )
+LOCATION:Kuala Lumpur
+DESCRIPTION:Register / Info: https://checkpointspot.asia/event/new-year-heroes-charity-run-2027
+URL:https://checkpointspot.asia/event/new-year-heroes-charity-run-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:c20b651e6102f3a2@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:New Year Heroes Charity Run 2027
+LOCATION:Alam Damai Recreation Park\, Taman Alam Damai\, KL
+DESCRIPTION:Register / Info: https://www.racexasia.com/event/new-year-heroes-charity-run-2027-nyhc27
+URL:https://www.racexasia.com/event/new-year-heroes-charity-run-2027-nyhc27
+END:VEVENT
+BEGIN:VEVENT
+UID:06bc5d48591107a1@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:New Year Run - Seri Manjung
+LOCATION:Perak
+DESCRIPTION:Register / Info: https://www.jomrun.com/event/New-Year-Run-2027-Seri-Manjung
+URL:https://www.jomrun.com/event/New-Year-Run-2027-Seri-Manjung
+END:VEVENT
+BEGIN:VEVENT
+UID:8d78f996b1c85c79@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:No Retreat No Surrender Virtual Marathon 2026
+LOCATION:Anywhere
+DESCRIPTION:Register / Info: https://www.racexasia.com/event/no-retreat-no-surrender-virtual-marathon-2026-nrsv26\nDistances: 42KM
+URL:https://www.racexasia.com/event/no-retreat-no-surrender-virtual-marathon-2026-nrsv26
+END:VEVENT
+BEGIN:VEVENT
+UID:f0eecbc0ce2fa984@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:SkyClimb - Penang Hill Hiking Challenge
+LOCATION:Penang
+DESCRIPTION:Register / Info: https://howei.com/registration/2652/token/ILM
+URL:https://howei.com/registration/2652/token/ILM
+END:VEVENT
+BEGIN:VEVENT
+UID:11000172261ef6ef@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:SkyClimb 2027- Penang Hill Hiking Challenge
+LOCATION:Penang Hill Heritage Arch\, Penang Hilltop
+DESCRIPTION:Register / Info: https://howei.com/event_details/skyclimb2027penanghillhikingchallenge\nDistances: 2.36KM\nFee: From RM 79\nRegistration Closes: 2026-11-30
+URL:https://howei.com/event_details/skyclimb2027penanghillhikingchallenge
+END:VEVENT
+BEGIN:VEVENT
+UID:6d933285d8289768@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Stand Together Malaysia Virtual Marathon 2026 (Batch 2)
+LOCATION:Anywhere
+DESCRIPTION:Register / Info: https://www.racexasia.com/event/stand-together-malaysia-virtual-marathon-2026-batch-2-stmv26\nDistances: 42KM
+URL:https://www.racexasia.com/event/stand-together-malaysia-virtual-marathon-2026-batch-2-stmv26
+END:VEVENT
+BEGIN:VEVENT
+UID:a0800b35ad4036ca@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Route 68 Ultra
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://checkpointspot.asia/event/route68-2027
+URL:https://checkpointspot.asia/event/route68-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:a41f5afa954ba117@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Blooming Butterfly Fun Run
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://www.heyjom.com/event/blooming-butterfly-fun-run
+URL:https://www.heyjom.com/event/blooming-butterfly-fun-run
+END:VEVENT
+BEGIN:VEVENT
+UID:b526de291bb85806@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:City Ride Edisi Ke-11
+LOCATION:Padang Kota Lama
+DESCRIPTION:Register / Info: https://howei.com/event_details/cityrideedisike11\nDistances: 45KM\nFee: From RM 20
+URL:https://howei.com/event_details/cityrideedisike11
+END:VEVENT
+BEGIN:VEVENT
+UID:8da9796644668eb8@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Decathlon Klippa Fun Run 2027
+LOCATION:Decathlon Klippa\, Batu Kawan\,
+DESCRIPTION:Register / Info: https://howei.com/event_details/decathlonklippaanniversaryfunrun2027\nDistances: 5KM\nFee: From RM 10
+URL:https://howei.com/event_details/decathlonklippaanniversaryfunrun2027
+END:VEVENT
+BEGIN:VEVENT
+UID:f87d993ae7121c1a@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Jazz Pink Run
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: http://t2u.asia/e/53102
+URL:http://t2u.asia/e/53102
+END:VEVENT
+BEGIN:VEVENT
+UID:7f5667416bb65324@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Jazz Pink Run: Run for a New You
+LOCATION:Jazz Hotel Penang
+DESCRIPTION:Register / Info: https://howei.com/event_details/jazzpinkrunrunforanewyou\nDistances: 7KM\nFee: From RM 55\nRegistration Closes: 2026-12-31
+URL:https://howei.com/event_details/jazzpinkrunrunforanewyou
+END:VEVENT
+BEGIN:VEVENT
+UID:98099cc6ffe8c1a0@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Kota Kinabalu Marathon
+LOCATION:Sabah
+DESCRIPTION:Register / Info: https://www.jomrun.com/event/Kota-Kinabalu-Marathon-2027-Powered-By-JomRun\nDistances: 42KM
+URL:https://www.jomrun.com/event/Kota-Kinabalu-Marathon-2027-Powered-By-JomRun
+END:VEVENT
+BEGIN:VEVENT
+UID:dc61110a1be04760@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Meow Run Shah Alam 2027
+LOCATION:Bukit Jelutong Space U8
+DESCRIPTION:Register / Info: https://howei.com/event_details/meowrunshahalam2027\nDistances: 5KM\, 4KM\nFee: From RM 39
+URL:https://howei.com/event_details/meowrunshahalam2027
+END:VEVENT
+BEGIN:VEVENT
+UID:67d542f817f3fc70@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Nasi Lemak New Year Run - Miri
+LOCATION:Sarawak
+DESCRIPTION:Register / Info: https://www.jomrun.com/event/Nasi-Lemak-New-Year-Run-2027
+URL:https://www.jomrun.com/event/Nasi-Lemak-New-Year-Run-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:1fc8b5ff277411df@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:New Year Run - Ipoh
+LOCATION:Perak
+DESCRIPTION:Register / Info: https://www.jomrun.com/event/New-Year-Run-2027-Ipoh
+URL:https://www.jomrun.com/event/New-Year-Run-2027-Ipoh
+END:VEVENT
+BEGIN:VEVENT
+UID:2e7e6f407e2bca32@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Nutriplus Makan Run Fest
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://checkpointspot.asia/event/nutriplus-makan-run-fest-2026
+URL:https://checkpointspot.asia/event/nutriplus-makan-run-fest-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:d447c7895fcc31b7@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Run Snap Repeat
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: http://t2u.asia/e/52124
+URL:http://t2u.asia/e/52124
+END:VEVENT
+BEGIN:VEVENT
+UID:45fcb97c2271d3ca@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Denai Run 2027 @ Permatang Pasir
+LOCATION:Jeti Mee Udang Pengkalan Tambang\, Permatang Pasir
+DESCRIPTION:Register / Info: https://howei.com/event_details/denairun2027permatangpasir\nDistances: 5KM\nFee: From RM 33
+URL:https://howei.com/event_details/denairun2027permatangpasir
+END:VEVENT
+BEGIN:VEVENT
+UID:6113f31c26c5fd08@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Puncak Alam Night Run
+LOCATION:Selangor
+DESCRIPTION:Register / Info: https://checkpointspot.asia/event/puncak-alam-night-run-2027
+URL:https://checkpointspot.asia/event/puncak-alam-night-run-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:04b95c76862bef95@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Tok Dun MD2 Challenge
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://kakirunning.my/event/tok-dun-md2-challenge/
+URL:https://kakirunning.my/event/tok-dun-md2-challenge/
+END:VEVENT
+BEGIN:VEVENT
+UID:5716864c0d11efec@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Twincity Marathon
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://twincitymarathon.com/\nDistances: 42KM
+URL:https://twincitymarathon.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:125c000f36667054@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Bintulu Half Marathon
+LOCATION:Sarawak
+DESCRIPTION:Register / Info: https://www.jomrun.com/event/Bintulu-Half-Marathon-2027-Powered-by-JomRun\nDistances: 21KM
+URL:https://www.jomrun.com/event/Bintulu-Half-Marathon-2027-Powered-by-JomRun
+END:VEVENT
+BEGIN:VEVENT
+UID:36ffbc44e2202804@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Costume Fun Run
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://checkpointspot.asia/event/costume-fun-run-2026
+URL:https://checkpointspot.asia/event/costume-fun-run-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:5ad20bb25e7d110f@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Jesselton Half Marathon
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://www.ticket2u.com.my/event/51688/jesselton-half-marathon-2027\nDistances: 21KM
+URL:https://www.ticket2u.com.my/event/51688/jesselton-half-marathon-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:f7124a105026ab55@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Larian Denai Gantok
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://www.timetrack.asia/larian-denai-gantok-ldg-2027/
+URL:https://www.timetrack.asia/larian-denai-gantok-ldg-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:a22f4f2c2d25bab9@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Lunar New Year Run
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://www.heyjom.com/event/lunar-new-year-run-2027
+URL:https://www.heyjom.com/event/lunar-new-year-run-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:51849730fd5c21f1@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Melawati Run 2027
+LOCATION:Lorong Sarawak\, Taman Melawati
+DESCRIPTION:Register / Info: https://www.racexasia.com/event/melawati-run-2027-wati27\nDistances: 15KM\, 7KM\nFee: From RM 45\nRegistration Closes: 2027-01-15
+URL:https://www.racexasia.com/event/melawati-run-2027-wati27
+END:VEVENT
+BEGIN:VEVENT
+UID:851738fdb69b1b39@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:New Year Run - Taiping
+LOCATION:Perak
+DESCRIPTION:Register / Info: https://www.jomrun.com/event/New-Year-Run-2027-Taiping
+URL:https://www.jomrun.com/event/New-Year-Run-2027-Taiping
+END:VEVENT
+BEGIN:VEVENT
+UID:cff73effe346ed9e@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Santorini Botani Run
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://www.heyjom.com/event/santorini-botani-run-2027
+URL:https://www.heyjom.com/event/santorini-botani-run-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:b4ef6aed63aa9c3d@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:TLM Chinese New Year Run 2027
+LOCATION:Lebuh King\, Georgetown
+DESCRIPTION:Register / Info: https://howei.com/event_details/tlmchinesenewyearrun2027\nDistances: 4.5KM\nFee: From RM 38
+URL:https://howei.com/event_details/tlmchinesenewyearrun2027
+END:VEVENT
+BEGIN:VEVENT
+UID:55db6d7644113891@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Crossing Into 2027 Virtual Marathon
+LOCATION:Anywhere
+DESCRIPTION:Register / Info: https://www.racexasia.com/event/crossing-into-2027-virtual-marathon-civm26\nDistances: 42KM\, 21KM\, 5KM\nFee: From RM 10\nRegistration Closes: 2027-01-05
+URL:https://www.racexasia.com/event/crossing-into-2027-virtual-marathon-civm26
+END:VEVENT
+BEGIN:VEVENT
+UID:e0dcbc316cf1d0e3@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Pirate Backyard Ultra Vol 5
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://checkpointspot.asia/event/pirate-backyard-ultra-2027
+URL:https://checkpointspot.asia/event/pirate-backyard-ultra-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:88f38df1ae8107d8@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:SARUNG STRIDE & STRIVE
+LOCATION:KANGAR\, Perlis
+DESCRIPTION:Register / Info: https://experiencenr.com/events/sarung-stride-strive\nDistances: 12KM\, 5KM\, 1KM\nFee: From RM 35
+URL:https://experiencenr.com/events/sarung-stride-strive
+END:VEVENT
+BEGIN:VEVENT
+UID:5f98b08f4ed206e2@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Ang Pau Run
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://www.jomrun.com/event/2027-Ang-Pau-Run
+URL:https://www.jomrun.com/event/2027-Ang-Pau-Run
+END:VEVENT
+BEGIN:VEVENT
+UID:2b529550e845786c@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Beach Blaze
+LOCATION:Pantai Lagenda Pekan
+DESCRIPTION:Register / Info: https://howei.com/event_details/beachblaze\nDistances: 7KM\nFee: From RM 35
+URL:https://howei.com/event_details/beachblaze
+END:VEVENT
+BEGIN:VEVENT
+UID:cb93129b3e3be084@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Fun Run Karnival Santai Anak Muda
+LOCATION:C-MART Serai Wangi Mall
+DESCRIPTION:Register / Info: https://howei.com/event_details/funrunkarnivalsantaianakmuda\nDistances: 5KM\nFee: From RM 32
+URL:https://howei.com/event_details/funrunkarnivalsantaianakmuda
+END:VEVENT
+BEGIN:VEVENT
+UID:0ba63330dc2bbdfc@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Fun Walk Sungai Kechil
+LOCATION:Dataran Sungai Kechil\, Nibong Tebal\, Pulau Pinang
+DESCRIPTION:Register / Info: https://howei.com/event_details/funwalksungaikechil\nDistances: 3.5KM\nFee: From RM 35
+URL:https://howei.com/event_details/funwalksungaikechil
+END:VEVENT
+BEGIN:VEVENT
+UID:b41ef54c9472e462@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Love Kidney Night Fun Run
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://checkpointspot.asia/event/LOVE-KIDNEY-NIGHT-FUN-RUN-2027
+URL:https://checkpointspot.asia/event/LOVE-KIDNEY-NIGHT-FUN-RUN-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:3d57e3d95880f0b1@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Nature Run X
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://www.heyjom.com/event/nature-run-x
+URL:https://www.heyjom.com/event/nature-run-x
+END:VEVENT
+BEGIN:VEVENT
+UID:02435a266db84b62@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:New Year Run - Sg Petani
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://www.jomrun.com/event/New-Year-Run-2027-Sungai-Petani
+URL:https://www.jomrun.com/event/New-Year-Run-2027-Sungai-Petani
+END:VEVENT
+BEGIN:VEVENT
+UID:eb90d8fb182d669e@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Sarung Stride & Strive
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://experiencenr.com/events/sarung-stride-strive
+URL:https://experiencenr.com/events/sarung-stride-strive
+END:VEVENT
+BEGIN:VEVENT
+UID:094e0f281e4e4ad7@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Borneo Half Marathon
+LOCATION:Sarawak
+DESCRIPTION:Register / Info: http://t2u.asia/e/51414\nDistances: 21KM
+URL:http://t2u.asia/e/51414
+END:VEVENT
+BEGIN:VEVENT
+UID:19dddbf6834f2680@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:KL Bar Run
+LOCATION:Kuala Lumpur
+DESCRIPTION:Register / Info: https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html
+URL:https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:a6eabb7b1a0aece3@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:MAIWP RUN 2027
+LOCATION:Dataran Putrajaya
+DESCRIPTION:Register / Info: https://www.racexasia.com/event/maiwp-run-2027-mawp27\nDistances: 21KM\, 10KM\, 5KM\, 3KM\nFee: From RM 35\nRegistration Closes: 2027-01-25
+URL:https://www.racexasia.com/event/maiwp-run-2027-mawp27
+END:VEVENT
+BEGIN:VEVENT
+UID:f2afc252a954479a@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Malaysia-China Friendship Run 2027
+LOCATION:Dataran DBKL\, Kuala Lumpur
+DESCRIPTION:Register / Info: https://www.racexasia.com/event/malaysia-china-friendship-run-2027-mcfr27\nDistances: 7KM\, 5KM\, 3KM\nFee: From RM 35\nRegistration Closes: 2027-01-10
+URL:https://www.racexasia.com/event/malaysia-china-friendship-run-2027-mcfr27
+END:VEVENT
+BEGIN:VEVENT
+UID:f30d02e1040ad12e@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:New Year Run - Bukit Mertajam
+LOCATION:Penang
+DESCRIPTION:Register / Info: https://www.jomrun.com/event/New-Year-Run-2027-Bukit-Mertajam
+URL:https://www.jomrun.com/event/New-Year-Run-2027-Bukit-Mertajam
+END:VEVENT
+BEGIN:VEVENT
+UID:97b85bb081ed56b8@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Nibong Tebal Biri Biri CNY Run 2027
+LOCATION:Firefly Sanctuary Nibong Tebal
+DESCRIPTION:Register / Info: https://howei.com/event_details/biribiricnyrun\nDistances: 4.7KM\nFee: From RM 30
+URL:https://howei.com/event_details/biribiricnyrun
+END:VEVENT
+BEGIN:VEVENT
+UID:4d6cb2b68c280f8a@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Pantai Malindo Half Marathon 2027
+LOCATION:SRJK(C) Yu Chye\, Penang
+DESCRIPTION:Register / Info: https://howei.com/event_details/pantaimalindohalfmarathon2027\nDistances: 21KM\, 20KM\, 10KM\nFee: From RM 65
+URL:https://howei.com/event_details/pantaimalindohalfmarathon2027
+END:VEVENT
+BEGIN:VEVENT
+UID:1d4786f3ae02edfd@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Race Against Cancer
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://www.heyjom.com/event/race-against-cancer-kl-car-free-morning
+URL:https://www.heyjom.com/event/race-against-cancer-kl-car-free-morning
+END:VEVENT
+BEGIN:VEVENT
+UID:5f9cde0478589145@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Race Against Cancer KL Car-Free Morning
+LOCATION:Dataran DBKL\, Kuala Lumpur
+DESCRIPTION:Register / Info: https://www.racexasia.com/event/race-against-cancer-kl-car-free-morning-rccf27\nDistances: 5KM\nFee: From RM 50\nRegistration Closes: 2027-01-30
+URL:https://www.racexasia.com/event/race-against-cancer-kl-car-free-morning-rccf27
+END:VEVENT
+BEGIN:VEVENT
+UID:d7263e30a222fe65@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Rakan Muda Half Marathon Series - Selangor Edition 2027
+LOCATION:Dataran Kemerdekaan Shah Alam
+DESCRIPTION:Register / Info: https://www.racexasia.com/event/rakan-muda-half-marathon-series-selangor-edition-2027-rmhm27\nDistances: 21KM\, 10KM\, 5KM\nFee: From RM 45\nRegistration Closes: 2027-01-15
+URL:https://www.racexasia.com/event/rakan-muda-half-marathon-series-selangor-edition-2027-rmhm27
+END:VEVENT
+BEGIN:VEVENT
+UID:c7a8bb562fd47bb8@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Shakeout Run 2026
+LOCATION:Dataran DBKL\, Kuala Lumpur
+DESCRIPTION:Register / Info: https://www.racexasia.com/event/shakeout-run-2026-skot26\nDistances: 5KM\, 3KM\nFee: From RM 29\nRegistration Closes: 2027-01-20
+URL:https://www.racexasia.com/event/shakeout-run-2026-skot26
+END:VEVENT
+BEGIN:VEVENT
+UID:1308b22cd94b0d76@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Subang Jaya Half Marathon 2027
+LOCATION:Arena MBSJ Subang Jaya
+DESCRIPTION:Register / Info: https://www.racexasia.com/event/subang-jaya-half-marathon-2027-sjhm27\nDistances: 21KM\, 10KM\, 5KM\nCut-off Times: 21KM: 4h · 10KM: 2h · 5KM: 1h\nFee: From RM 40\nRegistration Closes: 2026-12-31
+URL:https://www.racexasia.com/event/subang-jaya-half-marathon-2027-sjhm27
+END:VEVENT
+BEGIN:VEVENT
+UID:b04b5f9b1e9a452f@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:The Joker Virtual Run 2026
+LOCATION:Anywhere
+DESCRIPTION:Register / Info: https://www.racexasia.com/event/the-joker-virtual-run-2026-tjvr26
+URL:https://www.racexasia.com/event/the-joker-virtual-run-2026-tjvr26
+END:VEVENT
+BEGIN:VEVENT
+UID:2f0403bde292b1f1@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Fresh Start Challenge 2027
+LOCATION:Anywhere
+DESCRIPTION:Register / Info: https://howei.com/event_details/freshstartchallenge2027\nDistances: 31KM\nFee: From RM 21.90
+URL:https://howei.com/event_details/freshstartchallenge2027
+END:VEVENT
+BEGIN:VEVENT
+UID:cb32e2df076f76c2@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Pacemakers Anniversary Run ( Heyjom / CPS )
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://www.heyjom.com/event/pacemakers-anniversary-run-2027
+URL:https://www.heyjom.com/event/pacemakers-anniversary-run-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:7b6e39b8799f043b@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Miri Marathon
+LOCATION:Sarawak
+DESCRIPTION:Register / Info: http://www.marathonmiri.com\nDistances: 42KM
+URL:http://www.marathonmiri.com
+END:VEVENT
+BEGIN:VEVENT
+UID:6915f5a31c289522@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Pink Dumbell Run
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: http://t2u.asia/e/50855
+URL:http://t2u.asia/e/50855
+END:VEVENT
+BEGIN:VEVENT
+UID:64104bfad10e8c98@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Seoul Marathon
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: http://en.dongma.club\nDistances: 42KM
+URL:http://en.dongma.club
+END:VEVENT
+BEGIN:VEVENT
+UID:51ec7cf494b426fd@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:LANGKAWI KILIM ULTRA TRAIL 2027
+LOCATION:LANGKAWI ISLAND\, Kedah
+DESCRIPTION:Register / Info: https://experiencenr.com/events/langkawi-kilim-ultra-trail-2027-2\nDistances: 50KM\, 30KM\, 15KM\, 5KM\nFee: From RM 30
+URL:https://experiencenr.com/events/langkawi-kilim-ultra-trail-2027-2
+END:VEVENT
+BEGIN:VEVENT
+UID:997d18edeed23869@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:March RunFest: Grand Prix Race
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://checkpointspot.asia/event/runfest-grand-prix-race-2027
+URL:https://checkpointspot.asia/event/runfest-grand-prix-race-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:99faef488cbaaa96@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Bukit Lagong Challenge
+LOCATION:Selangor
+DESCRIPTION:Register / Info: https://checkpointspot.asia/event/bukit-lagong-challenge-2027
+URL:https://checkpointspot.asia/event/bukit-lagong-challenge-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:ae73be6aaf74d2a0@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Raya Run
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: http://t2u.asia/e/53363
+URL:http://t2u.asia/e/53363
+END:VEVENT
+BEGIN:VEVENT
+UID:934b14fd7471743e@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:5km Meow Run & Walk
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://checkpointspot.asia/event/5km-meow-run-walk2027\nDistances: 5KM
+URL:https://checkpointspot.asia/event/5km-meow-run-walk2027
+END:VEVENT
+BEGIN:VEVENT
+UID:aeb2971df9712a96@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Meow Run & Walk
+LOCATION:Dataran MBI
+DESCRIPTION:Register / Info: https://howei.com/event_details/meowrunwalk\nDistances: 5KM\nFee: From RM 40
+URL:https://howei.com/event_details/meowrunwalk
+END:VEVENT
+BEGIN:VEVENT
+UID:6d987e7231ddf8f1@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Tawau City Half Marathon
+LOCATION:Sabah
+DESCRIPTION:Register / Info: https://tinyurl.com/TawauCityHalfMarathon2027\nDistances: 21KM
+URL:https://tinyurl.com/TawauCityHalfMarathon2027
+END:VEVENT
+BEGIN:VEVENT
+UID:6e0902498c27e16c@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:QUANTUM Virtual Run 2027
+LOCATION:Anywhere
+DESCRIPTION:Register / Info: https://www.racexasia.com/event/quantum-virtual-run-2027-qtvr27\nDistances: 21KM\, 8KM\nFee: From RM 58\nRegistration Closes: 2027-02-28
+URL:https://www.racexasia.com/event/quantum-virtual-run-2027-qtvr27
+END:VEVENT
+BEGIN:VEVENT
+UID:78218eb954540df7@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Borneo Ultra Trail Marathon
+LOCATION:Sarawak
+DESCRIPTION:Register / Info: https://www.borneoultra.com/butm/registration\nDistances: 42KM
+URL:https://www.borneoultra.com/butm/registration
+END:VEVENT
+BEGIN:VEVENT
+UID:e20260a2ebd73ab8@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Kipmall Night Run
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://checkpointspot.asia/event/kipmall-night-run-2027
+URL:https://checkpointspot.asia/event/kipmall-night-run-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:0eb4c6ee6fb57abd@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Telok Melano Ultra
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://getbiib.com/events/1832
+URL:https://getbiib.com/events/1832
+END:VEVENT
+BEGIN:VEVENT
+UID:d32c7906b97d04d4@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Cybercity Half Marathon
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://tinyurl.com/CybercityHalfMarathon2027\nDistances: 21KM
+URL:https://tinyurl.com/CybercityHalfMarathon2027
+END:VEVENT
+BEGIN:VEVENT
+UID:c0d5912b6760b2a2@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Kuching Comic Run
+LOCATION:Sarawak
+DESCRIPTION:Register / Info: https://checkpointspot.asia/event/kuching-comic-run-2027
+URL:https://checkpointspot.asia/event/kuching-comic-run-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:de746d94d7b191ce@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Merchandise Cybercity Half Marathon 2027
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://www.jomrun.com/event/Merchandise-Cybercity-Half-Marathon-2027\nDistances: 21KM
+URL:https://www.jomrun.com/event/Merchandise-Cybercity-Half-Marathon-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:9f562703e7085a42@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:Selama Ultra ( Howei / TimeTrack / CPS ) (Highlight)
+LOCATION:Perak
+DESCRIPTION:Register / Info: https://howei.com/registration/2350/token/ILM
+URL:https://howei.com/registration/2350/token/ILM
+END:VEVENT
+BEGIN:VEVENT
+UID:26b2f8aeba3779ba@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Cameron Night Run
+LOCATION:Pahang
+DESCRIPTION:Register / Info: https://checkpointspot.asia/event/camrun2027
+URL:https://checkpointspot.asia/event/camrun2027
+END:VEVENT
+BEGIN:VEVENT
+UID:4ef3ee7398987a1d@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Malaysia Music Night Run
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://www.heyjom.com/event/malaysia-music-night-run-2027
+URL:https://www.heyjom.com/event/malaysia-music-night-run-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:464dd9e11857bfa8@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Borneo Runfest
+LOCATION:Sarawak
+DESCRIPTION:Register / Info: https://www.jomrun.com/event/Borneo-Runfest
+URL:https://www.jomrun.com/event/Borneo-Runfest
+END:VEVENT
+BEGIN:VEVENT
+UID:e30fea14d309d16f@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Muzik Run - Rakan Muda 4.0
+LOCATION:Dataran Kemerdekaan Shah Alam
+DESCRIPTION:Register / Info: https://www.racexasia.com/event/muzik-run-rakan-muda-4-0-mzrm27\nDistances: 5KM\, 3KM\nFee: From RM 17\nRegistration Closes: 2027-04-01
+URL:https://www.racexasia.com/event/muzik-run-rakan-muda-4-0-mzrm27
+END:VEVENT
+BEGIN:VEVENT
+UID:af94a171b7d77392@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Unimaroon Half Marathon
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://www.heyjom.com/event/unimaroon-half-marathon-2027\nDistances: 21KM
+URL:https://www.heyjom.com/event/unimaroon-half-marathon-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:1aa51dc2fc47df8b@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:JBUtrails
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://checkpointspot.asia/event/jbutrails-2027
+URL:https://checkpointspot.asia/event/jbutrails-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:2bcc63b6459196f5@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Run for Hopes Charity Fun Run
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://www.heyjom.com/event/run-for-hopes-charity-fun-run-2027
+URL:https://www.heyjom.com/event/run-for-hopes-charity-fun-run-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:fc4bc1e2b9d41469@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Iskandar City Half Marathon
+LOCATION:Johor
+DESCRIPTION:Register / Info: https://tinyurl.com/IskandarCityHalfMarathon2027\nDistances: 21KM
+URL:https://tinyurl.com/IskandarCityHalfMarathon2027
+END:VEVENT
+BEGIN:VEVENT
+UID:ec7025971eb7b3c3@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Kuching Half Marathon Heritage Run ( CPS / GetBiib )
+LOCATION:Sarawak
+DESCRIPTION:Register / Info: https://checkpointspot.asia/event/kuching-half-marathon-heritage-run-2027\nDistances: 21KM
+URL:https://checkpointspot.asia/event/kuching-half-marathon-heritage-run-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:dfd1892ed57a2a24@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Run Toward the Light
+LOCATION:Taman Tasik Titiwangsa
+DESCRIPTION:Register / Info: https://www.racexasia.com/event/run-toward-the-light-rttl27
+URL:https://www.racexasia.com/event/run-toward-the-light-rttl27
+END:VEVENT
+BEGIN:VEVENT
+UID:9db17e6d527f43cb@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Sandakan Half Marathon
+LOCATION:Sabah
+DESCRIPTION:Register / Info: https://tinyurl.com/SandakanHalfMarathon2027\nDistances: 21KM
+URL:https://tinyurl.com/SandakanHalfMarathon2027
+END:VEVENT
+BEGIN:VEVENT
+UID:f6d1fbe4410c3173@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Marathon Du Trans Penang 2027
+LOCATION:Country Home and Cafe
+DESCRIPTION:Register / Info: https://howei.com/event_details/marathondutranspenang2027\nDistances: 89.2KM\, 44.6KM\, 35KM\, 24KM\, 19KM\, 11KM\nFee: From RM 260
+URL:https://howei.com/event_details/marathondutranspenang2027
+END:VEVENT
+BEGIN:VEVENT
+UID:cea30090e5bb1cca@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:PENDANG HALF MARATHON 2027
+LOCATION:PENDANG\, Kedah
+DESCRIPTION:Register / Info: https://experiencenr.com/events/pendang-half-marathon-2027\nDistances: 21KM\, 10KM\, 5KM\nFee: From RM 45
+URL:https://experiencenr.com/events/pendang-half-marathon-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:f2c8a3881fa67dba@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Georgetown Half Marathon 2027 Powered by JomRun®
+LOCATION:Penang
+DESCRIPTION:Register / Info: https://www.jomrun.com/event/Georgetown-Half-Marathon-2027-Powered-by-JomRun\nDistances: 21KM
+URL:https://www.jomrun.com/event/Georgetown-Half-Marathon-2027-Powered-by-JomRun
+END:VEVENT
+BEGIN:VEVENT
+UID:5ae62cbe81e1af61@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Kolej JSJ Run 2027
+LOCATION:Padang MBS\, Seremban
+DESCRIPTION:Register / Info: https://www.racexasia.com/event/kolej-jsj-run-2027-kjsj26\nDistances: 5.5KM\nFee: From RM 40\nRegistration Closes: 2027-03-24
+URL:https://www.racexasia.com/event/kolej-jsj-run-2027-kjsj26
+END:VEVENT
+BEGIN:VEVENT
+UID:01393c893a31f827@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Melaka X-Trail
+LOCATION:Melaka
+DESCRIPTION:Register / Info: https://cps4.me/melaka-x-trail-2027
+URL:https://cps4.me/melaka-x-trail-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:e0f486a229f672d3@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Pet Walk 3.0
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://checkpointspot.asia/event/pet-walk-2027
+URL:https://checkpointspot.asia/event/pet-walk-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:11fa97e2ec971f1f@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Direct
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://terengganumarathon.com/?ref=145
+URL:https://terengganumarathon.com/?ref=145
+END:VEVENT
+BEGIN:VEVENT
+UID:8f083b9adc03e383@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:KANGAR ULTRA 2027
+LOCATION:KANGAR\, Perlis
+DESCRIPTION:Register / Info: https://experiencenr.com/events/kangar-ultra-2027-2\nDistances: 75KM\, 50KM\, 25KM\, 5KM\nFee: From RM 30
+URL:https://experiencenr.com/events/kangar-ultra-2027-2
+END:VEVENT
+BEGIN:VEVENT
+UID:ddf349eaa5e47e02@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Direct
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://kakirunning.my/event/kangar-ultra-2027/
+URL:https://kakirunning.my/event/kangar-ultra-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:904db25b45fbc6ff@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Trans Mount Lambak Trail
+LOCATION:Johor
+DESCRIPTION:Register / Info: https://cps4.me/trans-mount-lambak-trail-2027
+URL:https://cps4.me/trans-mount-lambak-trail-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:b53d5fde36db9161@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Watergate 24H
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://emas.etranspay.com/emas/portal/event/watergate-2027-14th-edition
+URL:https://emas.etranspay.com/emas/portal/event/watergate-2027-14th-edition
+END:VEVENT
+BEGIN:VEVENT
+UID:fea35f4728469d9e@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Kuala Kangsar Half Marathon 2027
+LOCATION:PPD Kuala Kangsar\, Perak\, Malaysia
+DESCRIPTION:Register / Info: https://www.racexasia.com/event/kuala-kangsar-half-marathon-2027-kkhm27\nDistances: 21KM\, 10KM\, 5KM\nCut-off Times: 21KM: 4h · 10KM: 2h · 5KM: 1.5h\nFee: From RM 35\nRegistration Closes: 2027-03-31
+URL:https://www.racexasia.com/event/kuala-kangsar-half-marathon-2027-kkhm27
+END:VEVENT
+BEGIN:VEVENT
+UID:e459443b643ae1ce@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:MIRI MEOW RUN
+LOCATION:Sarawak
+DESCRIPTION:Register / Info: https://www.jomrun.com/event/Miri-Meow-Run-2027
+URL:https://www.jomrun.com/event/Miri-Meow-Run-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:e8f0140d8dc14312@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Army Run
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://checkpointspot.asia/event/Army-Run-2027
+URL:https://checkpointspot.asia/event/Army-Run-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:9a27e9d6f637b77e@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Frasers Hill Highland Ultra 2027
+LOCATION:Fraser's Hill\, Pahang
+DESCRIPTION:Register / Info: https://www.racexasia.com/event/frasers-hill-highland-ultra-2027-fhhu27\nDistances: 100KM\, 53KM\, 50KM\, 25KM\, 10KM\nFee: From RM 100\nRegistration Closes: 2027-03-31
+URL:https://www.racexasia.com/event/frasers-hill-highland-ultra-2027-fhhu27
+END:VEVENT
+BEGIN:VEVENT
+UID:6e9b40923b11b974@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Fraser’s Hill Challenge
+LOCATION:Pahang
+DESCRIPTION:Register / Info: https://www.ticket2u.com.my/event/53098/fraser-s-hill-highland-ultra
+URL:https://www.ticket2u.com.my/event/53098/fraser-s-hill-highland-ultra
+END:VEVENT
+BEGIN:VEVENT
+UID:417c7d151b910b7a@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Kailas Penang Skyrace
+LOCATION:Penang
+DESCRIPTION:Register / Info: https://howei.com/registration/2438/token/ILM
+URL:https://howei.com/registration/2438/token/ILM
+END:VEVENT
+BEGIN:VEVENT
+UID:84a2d046a404824d@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:The Magnificient Batangsi Ultra
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html
+URL:https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:232bec39070fea74@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Tuba Ocean Run
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://checkpointspot.asia/event/TUBA-OCEAN-RUN-2027
+URL:https://checkpointspot.asia/event/TUBA-OCEAN-RUN-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:f1a83c8b75a0c0eb@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Borneo International Marathon
+LOCATION:Sarawak
+DESCRIPTION:Register / Info: http://www.borneomarathon.com\nDistances: 42KM
+URL:http://www.borneomarathon.com
+END:VEVENT
+BEGIN:VEVENT
+UID:da4b61ca31edfd04@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Race Against Cancer @ Wangsa Maju
+LOCATION:Aeon Mall Alpha Angle
+DESCRIPTION:Register / Info: https://www.racexasia.com/event/race-against-cancer-wangsa-maju-rcwm26\nDistances: 5KM\nFee: From RM 50\nRegistration Closes: 2027-05-09
+URL:https://www.racexasia.com/event/race-against-cancer-wangsa-maju-rcwm26
+END:VEVENT
+BEGIN:VEVENT
+UID:bc3fe91cf82b5ddf@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:The Great Wall Marathon
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://great-wall-marathon.com/registration\nDistances: 42KM
+URL:https://great-wall-marathon.com/registration
+END:VEVENT
+BEGIN:VEVENT
+UID:9fff3479b0044ac6@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:HSL Samarathon
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: http://lapromenademall.com.my/2027samarathon
+URL:http://lapromenademall.com.my/2027samarathon
+END:VEVENT
+BEGIN:VEVENT
+UID:b92c1cc95e0f3099@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Melaka 24H Ultra Marathon
+LOCATION:Melaka
+DESCRIPTION:Register / Info: https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html\nDistances: 42KM
+URL:https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:233324888dcdbc19@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:One Run Malaysia Half Marathon
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html\nDistances: 21KM
+URL:https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:70d2744219667d1e@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Luna Midnight Run
+LOCATION:Putrajaya\, Anjung Floria\, Putrajaya
+DESCRIPTION:Register / Info: https://howei.com/event_details/lunamidnightrun\nDistances: 5KM\nFee: From RM 50
+URL:https://howei.com/event_details/lunamidnightrun
+END:VEVENT
+BEGIN:VEVENT
+UID:f114050896ab26db@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Wustha X Wakaf Run
+LOCATION:Kompleks Perniagaan Guar Utama\, Jalan Guar Utama 1\, Taman Halaman Damai\, 08800 Guar Chempedak
+DESCRIPTION:Register / Info: https://howei.com/event_details/wusthaxwakafrun\nDistances: 10KM\, 5KM\, 3KM\nFee: From RM 39
+URL:https://howei.com/event_details/wusthaxwakafrun
+END:VEVENT
+BEGIN:VEVENT
+UID:bbee3d1b6a3539b4@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:International Lubuk Batu Challenge
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html
+URL:https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f5f385964f930f13@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Hidden Village Trail Adventure
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://www.timetrack.asia/hidden-village-trail-adventure-2027/
+URL:https://www.timetrack.asia/hidden-village-trail-adventure-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:d9c15601f050a0de@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Sintok Trail Experience
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://howei.com/registration/2410/token/ILM
+URL:https://howei.com/registration/2410/token/ILM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad3f1472e1cc5e13@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Taman Jaya Ultra
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html
+URL:https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:a58a1b52cb12e9b7@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:Hulu Selangor Adventure Challenge
+LOCATION:Selangor
+DESCRIPTION:Register / Info: https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html
+URL:https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:c4785c8586d8d0d1@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:Jagoi Ultra
+LOCATION:Sarawak
+DESCRIPTION:Register / Info: https://cps4.me/jagoi-ultra-2027
+URL:https://cps4.me/jagoi-ultra-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:185af3d68e34d610@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:Score Marathon
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html\nDistances: 42KM\, 21KM\, 10KM\, 5KM
+URL:https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:0dda14e0b5f48334@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:Hulu Selangor Half Marathon
+LOCATION:Selangor
+DESCRIPTION:Register / Info: https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html\nDistances: 21KM
+URL:https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:6c474c5425ac04de@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:Kunak Half Marathon
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html\nDistances: 21KM
+URL:https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:35cbdb090b4224eb@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Trail Des Gombak
+LOCATION:Selangor
+DESCRIPTION:Register / Info: https://checkpointspot.asia/event/trail_des_gombak_2027
+URL:https://checkpointspot.asia/event/trail_des_gombak_2027
+END:VEVENT
+BEGIN:VEVENT
+UID:5971a56a0ae013db@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Durirun Balik Pulau Half Marathon 2027
+LOCATION:Kompleks Sukan Balik Pulau
+DESCRIPTION:Register / Info: https://www.racexasia.com/event/durirun-balik-pulau-half-marathon-2027-bphm27\nDistances: 21KM\, 10KM\, 5KM\nCut-off Times: 21KM: 4h · 10KM: 2h · 5KM: 1h\nFee: From RM 45\nRegistration Closes: 2027-05-31
+URL:https://www.racexasia.com/event/durirun-balik-pulau-half-marathon-2027-bphm27
+END:VEVENT
+BEGIN:VEVENT
+UID:0d0baa7e52b0b6dc@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Perak Duathlon
+LOCATION:Perak
+DESCRIPTION:Register / Info: https://www.racexasia.com/event/perak-multisport-festival-2027-perak-duathlon-pmdu27\nDistances: 20KM\, 5KM\, 2.5KM\nFee: From RM 220\nRegistration Closes: 2027-05-31
+URL:https://www.racexasia.com/event/perak-multisport-festival-2027-perak-duathlon-pmdu27
+END:VEVENT
+BEGIN:VEVENT
+UID:f846013c8757d240@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Perak Multisport Festival 2027 (Aquathlon)
+LOCATION:Teluk Batik Beach\, Lumut\, Perak
+DESCRIPTION:Register / Info: https://www.racexasia.com/event/perak-multisport-festival-2027-aquathlon-pmaq27\nDistances: 5KM\nFee: From RM 200\nRegistration Closes: 2027-05-31
+URL:https://www.racexasia.com/event/perak-multisport-festival-2027-aquathlon-pmaq27
+END:VEVENT
+BEGIN:VEVENT
+UID:024c98d81cf42e36@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Perak Multisport Festival 2027 (Perak Duathlon)
+LOCATION:Teluk Batik Beach\, Lumut\, Perak
+DESCRIPTION:Register / Info: https://www.racexasia.com/event/perak-multisport-festival-2027-perak-duathlon-pmdu27\nDistances: 20KM\, 5KM\, 2.5KM\nFee: From RM 220\nRegistration Closes: 2027-05-31
+URL:https://www.racexasia.com/event/perak-multisport-festival-2027-perak-duathlon-pmdu27
+END:VEVENT
+BEGIN:VEVENT
+UID:9c675ab5716be13a@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Perak Multisport Festival 2027 (Perak Triathlon)
+LOCATION:Teluk Batik Beach\, Lumut Perak
+DESCRIPTION:Register / Info: https://www.racexasia.com/event/perak-multisport-festival-2027-perak-triathlon-pmtr27\nDistances: 40KM\, 20KM\, 10KM\, 5KM\, 2.5KM\, 2KM\nFee: From RM 180\nRegistration Closes: 2027-05-31
+URL:https://www.racexasia.com/event/perak-multisport-festival-2027-perak-triathlon-pmtr27
+END:VEVENT
+BEGIN:VEVENT
+UID:d2a378e47c7b0205@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Perak Triathlon
+LOCATION:Perak
+DESCRIPTION:Register / Info: https://www.racexasia.com/event/perak-multisport-festival-2027-perak-triathlon-pmtr27\nDistances: 40KM\, 20KM\, 10KM\, 5KM\, 2.5KM\, 2KM\nFee: From RM 180\nRegistration Closes: 2027-05-31
+URL:https://www.racexasia.com/event/perak-multisport-festival-2027-perak-triathlon-pmtr27
+END:VEVENT
+BEGIN:VEVENT
+UID:27dc0b2cdb9827dd@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Run to Save Lives 7.0
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: http://t2u.asia/e/52743
+URL:http://t2u.asia/e/52743
+END:VEVENT
+BEGIN:VEVENT
+UID:fe53e4b9e480946c@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:Forest Endurance Run
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://checkpointspot.asia/event/forest-endurance-run-2027
+URL:https://checkpointspot.asia/event/forest-endurance-run-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:0e917439636d02b5@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Majestic Machang Ultra
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html
+URL:https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:5be3f2789b9e15bd@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+SUMMARY:Powerman Malaysia
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html
+URL:https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:57f09ebb6ac88a56@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:Semenyih Ultra Marathon
+LOCATION:Selangor
+DESCRIPTION:Register / Info: https://checkpointspot.asia/event/semenyih-ultra-2027\nDistances: 42KM
+URL:https://checkpointspot.asia/event/semenyih-ultra-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:21141f60aa7e5597@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:Taiping 24H
+LOCATION:Perak
+DESCRIPTION:Register / Info: https://checkpointspot.asia/event/taiping-24h-2027
+URL:https://checkpointspot.asia/event/taiping-24h-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:012a00554f3cd9b1@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:Asics Marathon De Paris
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://in.reg.asicsmarathondeparis.com/marathon-2027\nDistances: 42KM
+URL:https://in.reg.asicsmarathondeparis.com/marathon-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:bbde180f11a672d6@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:Miri Half Marathon 2027 Powered By JomRun®
+LOCATION:Sarawak
+DESCRIPTION:Register / Info: https://www.jomrun.com/event/Miri-Half-Marathon-2027-Powered-By-JomRun\nDistances: 21KM
+URL:https://www.jomrun.com/event/Miri-Half-Marathon-2027-Powered-By-JomRun
+END:VEVENT
+BEGIN:VEVENT
+UID:a11f33bfd8bfe6ec@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:Muallim Cross Country Run
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html
+URL:https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:566be1e2cba13141@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:Pantai Remis Half Marathon
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html\nDistances: 21KM
+URL:https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:a79dc00205d86cc9@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:Ipoh Half Marathon 2027
+LOCATION:Kompleks Belia dan Sukan Negeri Perak
+DESCRIPTION:Register / Info: https://www.racexasia.com/event/ipoh-half-marathon-2027-iphm27\nDistances: 21KM\, 10KM\, 5KM\nCut-off Times: 21KM: 4h · 10KM: 2h · 5KM: 1.5h\nFee: From RM 35\nRegistration Closes: 2027-06-10
+URL:https://www.racexasia.com/event/ipoh-half-marathon-2027-iphm27
+END:VEVENT
+BEGIN:VEVENT
+UID:813a05b2f8091670@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:Taman Botani Trail Run
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://checkpointspot.asia/event/taman-botani-trail-ultra-2027
+URL:https://checkpointspot.asia/event/taman-botani-trail-ultra-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:d8e045d1776c1a51@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:Taman Botani Trail Ultra 2027
+LOCATION:Taman Botani Garden Shah Alam\, Selangor
+DESCRIPTION:Register / Info: https://www.racexasia.com/event/taman-botani-trail-ultra-2027-tbtu27\nDistances: 50KM\, 25KM\, 13KM\, 6KM\, 3KM\nFee: From RM 60\nRegistration Closes: 2027-06-30
+URL:https://www.racexasia.com/event/taman-botani-trail-ultra-2027-tbtu27
+END:VEVENT
+BEGIN:VEVENT
+UID:18d808bca502adc1@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270717
+SUMMARY:Cameron Ultra (CULTRA)
+LOCATION:Pahang
+DESCRIPTION:Register / Info: https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html\nDistances: 100KM\, 50KM\, 30KM\, 15KM
+URL:https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:651880c032188047@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:Seremban Half 2027 Powered By JomRun®
+LOCATION:Negeri Sembilan
+DESCRIPTION:Register / Info: https://www.jomrun.com/event/Seremban-Half-2027-Powered-By-JomRun
+URL:https://www.jomrun.com/event/Seremban-Half-2027-Powered-By-JomRun
+END:VEVENT
+BEGIN:VEVENT
+UID:75a80e25db5ddbab@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+SUMMARY:Alor Setar 10
+LOCATION:Ukir Arena\, Alor Setar\, Kedah
+DESCRIPTION:Register / Info: https://howei.com/event_details/alorsetar10\nDistances: 10KM\, 5KM\nFee: From RM 15
+URL:https://howei.com/event_details/alorsetar10
+END:VEVENT
+BEGIN:VEVENT
+UID:12aeaad93e4f2276@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:THE AMAZING GEORACE 100K @ YAN
+LOCATION:Yan\, Kedah
+DESCRIPTION:Register / Info: https://experiencenr.com/events/the-amazing-georace-100k-yan\nDistances: 100KM\, 50KM\, 25KM\, 5KM\nFee: From RM 40
+URL:https://experiencenr.com/events/the-amazing-georace-100k-yan
+END:VEVENT
+BEGIN:VEVENT
+UID:767894d1993fefef@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Kadamaian Ultra
+LOCATION:Sabah
+DESCRIPTION:Register / Info: https://cps4.me/KAR27
+URL:https://cps4.me/KAR27
+END:VEVENT
+BEGIN:VEVENT
+UID:360ebd149ddf1dfd@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Bintulu Marathon
+LOCATION:Sarawak
+DESCRIPTION:Register / Info: https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html\nDistances: 42KM
+URL:https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:9c829c4221e7084a@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Kadamaian Ultra
+LOCATION:Sabah
+DESCRIPTION:Register / Info: https://cps4.me/KAR27
+URL:https://cps4.me/KAR27
+END:VEVENT
+BEGIN:VEVENT
+UID:4e83743923a21f08@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:Padang Besar Border Night Run 2.0
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://www.mep21-online.com/event-info.php?eid=20092
+URL:https://www.mep21-online.com/event-info.php?eid=20092
+END:VEVENT
+BEGIN:VEVENT
+UID:cf9defd7043e299c@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Sarawak Energy Marathon
+LOCATION:Sarawak
+DESCRIPTION:Register / Info: https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html\nDistances: 42KM
+URL:https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:730099d5573aa80b@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Taiping Half Marathon 2027
+LOCATION:Dataran Warisan\, Taiping\,
+DESCRIPTION:Register / Info: https://howei.com/event_details/taipinghalfmarathon2027\nDistances: 21KM\, 10KM\, 5KM\nFee: From RM 55
+URL:https://howei.com/event_details/taipinghalfmarathon2027
+END:VEVENT
+BEGIN:VEVENT
+UID:e45e366d176630fc@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+SUMMARY:Trail Des Fraser
+LOCATION:Pahang
+DESCRIPTION:Register / Info: https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html
+URL:https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:73f1de0432c21b17@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Malaysia Marathon
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://checkpointspot.asia/event/malaysia-marathon-2027\nDistances: 42KM
+URL:https://checkpointspot.asia/event/malaysia-marathon-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:5a40345bff2d6a98@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:Pahang Eco
+LOCATION:Pahang
+DESCRIPTION:Register / Info: https://getbiib.com/events/1838/
+URL:https://getbiib.com/events/1838/
+END:VEVENT
+BEGIN:VEVENT
+UID:0ee3fc6fd2c7faae@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:Pangkor Ultra Marathon 2027
+LOCATION:Arena Pangkor\, Pulau Pangkor\, Perak
+DESCRIPTION:Register / Info: https://www.racexasia.com/event/pangkor-ultra-marathon-2027-pkum27\nDistances: 100KM\, 50KM\, 21KM\, 5KM\nFee: From RM 60\nRegistration Closes: 2027-06-30
+URL:https://www.racexasia.com/event/pangkor-ultra-marathon-2027-pkum27
+END:VEVENT
+BEGIN:VEVENT
+UID:9fd8e0210048fa97@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+SUMMARY:Batu Gajah Half Marathon
+LOCATION:Perak
+DESCRIPTION:Register / Info: https://naisc2go.com/bghm-2027\nDistances: 21KM
+URL:https://naisc2go.com/bghm-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:f5c05939d96c954f@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+SUMMARY:Cyberjaya Forest Half Marathon
+LOCATION:Selangor
+DESCRIPTION:Register / Info: https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html\nDistances: 21KM
+URL:https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f67f1b2f9eb2f6e4@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:TCS Sydney Marathon
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://raceroster.com/events/2027/139230/2027-tcs-sydney-marathon-presented-by-asics\nDistances: 42KM
+URL:https://raceroster.com/events/2027/139230/2027-tcs-sydney-marathon-presented-by-asics
+END:VEVENT
+BEGIN:VEVENT
+UID:b7e3e36e4bd9dc4b@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+SUMMARY:ALOR SETAR MARATHON 2027
+LOCATION:ALOR SETAR\, Kedah
+DESCRIPTION:Register / Info: https://experiencenr.com/events/alor-setar-marathon-2027-2\nDistances: 42KM\, 21KM\, 10KM\, 5KM\, 1KM\nFee: From RM 25
+URL:https://experiencenr.com/events/alor-setar-marathon-2027-2
+END:VEVENT
+BEGIN:VEVENT
+UID:a096e19bb06c16e0@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+SUMMARY:Malaysia Ultra Trail by UTMB
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://malaysia.utmb.world/
+URL:https://malaysia.utmb.world/
+END:VEVENT
+BEGIN:VEVENT
+UID:435a7a8733e8aba5@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:Alor Setar Marathon
+LOCATION:Kedah
+DESCRIPTION:Register / Info: https://howei.com/registration/2612/token/ILM\nDistances: 42KM
+URL:https://howei.com/registration/2612/token/ILM
+END:VEVENT
+BEGIN:VEVENT
+UID:46789ef81a9f9cf1@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:Malaysia Ultra-Trail by UTMB 2027
+LOCATION:Jalan Kota / Dataran Warisan\, Taiping\, Perak
+DESCRIPTION:Register / Info: https://malaysia.utmb.world/runners/event-schedule\nDistances: 100KM\, 50KM\, 25KM
+URL:https://malaysia.utmb.world/runners/event-schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:d51ddde2cbd0c580@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:Tanjong Karang Half Marathon
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html\nDistances: 21KM
+URL:https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:255532f1fa70c896@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:Kota Bharu Half Marathon
+LOCATION:Kelantan
+DESCRIPTION:Register / Info: https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html\nDistances: 21KM
+URL:https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:573866600ea77d71@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:Oceanman Malaysia
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://checkpointspot.asia/event/oceanman_malaysia_2027
+URL:https://checkpointspot.asia/event/oceanman_malaysia_2027
+END:VEVENT
+BEGIN:VEVENT
+UID:c238736fd56b8e09@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:Pahang Ultra
+LOCATION:Pahang
+DESCRIPTION:Register / Info: https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html
+URL:https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:0b2c7b90882325e1@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:SP Half Marathon
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html\nDistances: 21KM
+URL:https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ca227833b8444079@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:TMBT Ultra Trail Marathon
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html\nDistances: 42KM
+URL:https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:4393fc56a4416720@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+SUMMARY:Tunggul Melati Trail
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://checkpointspot.asia/event/tunggul-melati-trail-2027
+URL:https://checkpointspot.asia/event/tunggul-melati-trail-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:a720f52354afbb78@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+SUMMARY:Malaysia Sarong Music Run
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://checkpointspot.asia/event/malaysia-sarong-music-run2027
+URL:https://checkpointspot.asia/event/malaysia-sarong-music-run2027
+END:VEVENT
+BEGIN:VEVENT
+UID:4a7c6d014268c35e@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:KANGAR HALF 2027
+LOCATION:ARAU\, Perlis
+DESCRIPTION:Register / Info: https://experiencenr.com/events/kangar-half-2027\nDistances: 21KM\nFee: From RM 70
+URL:https://experiencenr.com/events/kangar-half-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:6579de47af535c43@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:Kuala Lumpur Standard Chartered Marathon
+LOCATION:Kuala Lumpur
+DESCRIPTION:Register / Info: https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html\nDistances: 42KM\, 21KM\, 10KM\, 5KM
+URL:https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:5e73e8751120c15f@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:Muallim Ultra
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html
+URL:https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:b59cba87065159c3@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:Perlis Ultramarathon 4.0
+LOCATION:Perlis
+DESCRIPTION:Register / Info: https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html
+URL:https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:7dfe7a1d2c27721e@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:Mount Panti Ultra
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html
+URL:https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:cc8f4cdd173a1133@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:Ultimate Trails of Penang 2027
+LOCATION:Lapangan Memanah\, Youth Park\, Penang
+DESCRIPTION:Register / Info: https://howei.com/event_details/ultimatetrailsofpenang20267\nDistances: 200KM\, 100KM\, 50KM\, 25KM\, 10KM\nCut-off Times: 200KM: 62h · 100KM: 35h · 50KM: 16h · 25KM: 8h · 10KM: 4h\nFee: From RM 50
+URL:https://howei.com/event_details/ultimatetrailsofpenang20267
+END:VEVENT
+BEGIN:VEVENT
+UID:9c556cd027ddd77b@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20271017
+DTEND;VALUE=DATE:20271018
+SUMMARY:Kuching Marathon
+LOCATION:Sarawak
+DESCRIPTION:Register / Info: https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html\nDistances: 42KM
+URL:https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:a6b67c7da599f636@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:Malaysia Taman Negara Ultra
+LOCATION:Pahang
+DESCRIPTION:Register / Info: https://checkpointspot.asia/event/malaysia-taman-negara-ultra-2027\nDistances: 100KM\, 50KM\, 25KM\, 10KM
+URL:https://checkpointspot.asia/event/malaysia-taman-negara-ultra-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:efbba4080a9868ee@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271120
+SUMMARY:ULTRA JERAI GEOPARK TRAIL 2027
+LOCATION:JERAI\, Kedah
+DESCRIPTION:Register / Info: https://experiencenr.com/events/ultra-jerai-geopark-trail-2027\nDistances: 75KM\, 50KM\, 25KM\, 10KM\, 5KM\nFee: From RM 35
+URL:https://experiencenr.com/events/ultra-jerai-geopark-trail-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:26fbe890b10bde05@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
+SUMMARY:Trail Des Lenggeng
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html
+URL:https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:12b451f92172b7fd@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20271212
+DTEND;VALUE=DATE:20271213
+SUMMARY:Penang Bridge International Marathon
+LOCATION:Penang
+DESCRIPTION:Register / Info: https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html\nDistances: 42KM
+URL:https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:351f56d65b56ee40@lari.wanji.my
+DTSTAMP:20261223T061630Z
+DTSTART;VALUE=DATE:20271219
+DTEND;VALUE=DATE:20271220
+SUMMARY:Muallim Half Marathon
+LOCATION:Malaysia (check event page)
+DESCRIPTION:Register / Info: https://absolutego.my/event/muallim-half-marathon-2027\nDistances: 21KM
+URL:https://absolutego.my/event/muallim-half-marathon-2027
+END:VEVENT
+END:VCALENDAR

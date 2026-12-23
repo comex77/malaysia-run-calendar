@@ -49,8 +49,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if ! git diff --quiet data/events.json data/sync_report.json index.html; then
-            git add data/events.json data/sync_report.json index.html
+          if ! git diff --quiet data/events.json data/sync_report.json data/malaysia-races.ics index.html; then
+            git add data/events.json data/sync_report.json data/malaysia-races.ics index.html
             git commit -m "chore: refresh running & trail events ($(date -u +'%Y-%m-%d'))"
             git push
           else
