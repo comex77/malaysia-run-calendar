@@ -24,6 +24,24 @@ jobs:
       - name: Fetch latest Malaysia running & trail events
         run: python3 fetch_events.py
 
+      - name: Safety check (prevent partial overwrite)
+        run: |
+          python3 - <<'EOF'
+          import json, subprocess, sys
+          from pathlib import Path
+
+          old_raw = subprocess.check_output(["git", "show", "HEAD:data/events.json"], text=True)
+          old_count = len(json.loads(old_raw))
+          new_count = len(json.loads(Path("data/events.json").read_text(encoding="utf-8")))
+          min_allowed = max(100, int(old_count * 0.8))
+
+          print(f"Previous events: {old_count} | Fetched events: {new_count} | Min allowed: {min_allowed}")
+          if new_count < min_allowed:
+              print("::error::Fetched event count dropped sharply; keeping previous dataset intact.")
+              subprocess.run(["git", "checkout", "--", "data/events.json", "data/sync_report.json"], check=False)
+              sys.exit(1)
+          EOF
+
       - name: Rebuild static index.html
         run: python3 build_site.py
 
