@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23T06:16:20.179255+00:00",
+  "fetched_at": "2026-12-23T21:08:52.744343+00:00",
   "sources": [
     {
       "name": "RaceXasia",
@@ -17,7 +17,7 @@
       "name": "Howei",
       "url": "https://howei.com/events",
       "status": "ok",
-      "count": 26
+      "count": 27
     },
     {
       "name": "JomRun",
@@ -66,8 +66,8 @@
       "count": 0
     }
   ],
-  "enriched_count": 48,
+  "enriched_count": 49,
   "overrides_applied": 6,
-  "raw_count": 260,
+  "raw_count": 261,
   "deduped_count": 232
 }
