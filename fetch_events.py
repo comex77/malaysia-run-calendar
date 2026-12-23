@@ -633,10 +633,10 @@ def enrich_event_detail(ev: dict[str, Any]) -> None:
             low = min(fees)
             ev["price"] = f"From RM {int(low)}" if low.is_integer() else f"From RM {low:.2f}"
 
-    # Extract registration close date (common on RaceXasia)
+    # Extract registration close date (common on RaceXasia / Howei)
     if not ev.get("reg_close_date"):
         cm = re.search(
-            r"(?:registration\s+close[sd]?|closing\s+date)\s*:?\s*(\d{1,2}\s+[A-Za-z]{3,9}\s+\d{4})",
+            r"(?:registration\s+close[sd]?|closing\s+date|registration\s+ends?)\s*:?\s*(\d{1,2}\s+[A-Za-z]{3,9}\s+\d{4})",
             text,
             re.I,
         )
@@ -644,6 +644,56 @@ def enrich_event_detail(ev: dict[str, Any]) -> None:
             parsed = parse_full_date(cm.group(1))
             if parsed:
                 ev["reg_close_date"] = parsed
+
+    # Extract distance-specific cut-off times, e.g. "21km (4Hrs), 10km (2Hrs), 5km (1.30Hrs)"
+    if not ev.get("cutoffs"):
+        cutoffs: dict[str, float] = {}
+        # Pattern 1: "21km (4Hrs)" or "50KM: 12 hours" or "100km - 24 hrs"
+        for m in re.finditer(
+            r"\b(\d+(?:\.\d+)?)\s?km\b\s*[\(:–-]?\s*(\d{1,2}(?:[.:]\d{1,2})?)\s*(?:hrs?|hours?)\b",
+            text,
+            re.I,
+        ):
+            dist_val = float(m.group(1))
+            if not (1 <= dist_val <= 250):
+                continue
+            dist_key = f"{int(dist_val)}KM" if dist_val.is_integer() else f"{dist_val}KM"
+            raw_hr = m.group(2).replace(":", ".")
+            try:
+                hr_val = float(raw_hr)
+            except ValueError:
+                continue
+            # Convert 1.30 (meaning 1h 30m) into 1.5
+            if "." in raw_hr:
+                whole, frac = raw_hr.split(".", 1)
+                if len(frac) == 2 and int(frac) < 60:
+                    hr_val = int(whole) + int(frac) / 60.0
+            if 0.5 <= hr_val <= 100:
+                cutoffs[dist_key] = round(hr_val, 2)
+
+        if cutoffs:
+            ev["cutoffs"] = dict(sorted(cutoffs.items(), key=lambda kv: float(kv[0][:-2]), reverse=True))
+            ev["cutoff_max_hours"] = max(cutoffs.values())
+            ev["cutoff_display"] = " · ".join(
+                f"{k}: {int(v) if float(v).is_integer() else round(v, 1)}h"
+                for k, v in ev["cutoffs"].items()
+            )
+        else:
+            # Pattern 2: single mentioned cutoff like "cutoff time of 62hrs"
+            single = re.search(
+                r"(?:cut[\s-]?off(?:\s+time)?(?:\s+of)?)\s*:?\s*(\d{1,2}(?:[.:]\d{1,2})?)\s*(?:hrs?|hours?)\b",
+                text,
+                re.I,
+            )
+            if single:
+                raw_hr = single.group(1).replace(":", ".")
+                try:
+                    hr_val = float(raw_hr)
+                except ValueError:
+                    hr_val = 0.0
+                if 0.5 <= hr_val <= 100:
+                    ev["cutoff_max_hours"] = round(hr_val, 2)
+                    ev["cutoff_display"] = f"Max {int(hr_val) if hr_val.is_integer() else round(hr_val, 1)}h"
 
 
 def enrich_events(events: list[dict[str, Any]], max_items: int = 60) -> int:
@@ -657,7 +707,7 @@ def enrich_events(events: list[dict[str, Any]], max_items: int = 60) -> int:
             "racexasia.com/event/" in ev.get("registration_url", "")
             or "howei.com/event_details/" in ev.get("registration_url", "")
         )
-        and (not ev.get("distances") or not ev.get("price") or not ev.get("reg_close_date"))
+        and (not ev.get("distances") or not ev.get("price") or not ev.get("reg_close_date") or not ev.get("cutoff_display"))
     ][:max_items]
     if not targets:
         return 0

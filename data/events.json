@@ -229,21 +229,42 @@
     ]
   },
   {
-    "title": "KL New Year Run 2027",
+    "title": "Experience Kedah After Dark Run",
     "date": "2027-01-01",
-    "date_display": "1st Jan 2027",
+    "date_display": "Fri, 01 Jan 2027",
     "time": "",
-    "venue": "Dataran Merdeka, Kuala Lumpur",
-    "state": "Kuala Lumpur",
+    "venue": "Kedah",
+    "state": "Kedah",
     "type": "Road / Fun Run",
     "distances": [],
     "price": "",
-    "status": "Closed",
+    "status": "Open",
+    "source": "NR Global (ExperienceNR)",
+    "registration_url": "https://experiencenr.com/events/experience-kedah-after-dark-run-2027",
+    "sources": [
+      "NR Global (ExperienceNR)"
+    ]
+  },
+  {
+    "title": "KL New Year Run",
+    "date": "2027-01-01",
+    "date_display": "Fri, 01 Jan 2027",
+    "time": "",
+    "venue": "Kuala Lumpur",
+    "state": "Kuala Lumpur",
+    "type": "Road / Fun Run",
+    "distances": [
+      "10KM",
+      "5KM"
+    ],
+    "price": "From RM 50",
+    "status": "Open",
     "source": "RaceXasia",
-    "registration_url": "https://www.racexasia.com/event/kl-new-year-run-2027-nykl27",
+    "registration_url": "https://racexasia.com/event/kl-new-year-run-2027-nykl27#",
     "sources": [
       "RaceXasia"
-    ]
+    ],
+    "reg_close_date": "2026-12-01"
   },
   {
     "title": "Putrajaya New Year Run 2027",
@@ -297,6 +318,167 @@
     "registration_url": "https://howei.com/event_details/bendangbriskwalk2026",
     "sources": [
       "Howei"
+    ]
+  },
+  {
+    "title": "Golden Paddy. Half Marathon",
+    "date": "2027-01-03",
+    "date_display": "Sun, 03 Jan 2027",
+    "time": "",
+    "venue": "Malaysia (check event page)",
+    "state": "Malaysia",
+    "type": "Marathon / Half",
+    "distances": [
+      "21KM"
+    ],
+    "price": "",
+    "status": "Closed",
+    "source": "Info Larian Malaysia",
+    "registration_url": "https://sbrcwalkrun.com/event/GPHM27",
+    "sources": [
+      "Info Larian Malaysia"
+    ]
+  },
+  {
+    "title": "Icare Rx Charity Run",
+    "date": "2027-01-03",
+    "date_display": "Sun, 03 Jan 2027",
+    "time": "",
+    "venue": "Malaysia (check event page)",
+    "state": "Malaysia",
+    "type": "Road / Fun Run",
+    "distances": [],
+    "price": "",
+    "status": "Open",
+    "source": "CheckPointSpot (via Info Larian)",
+    "registration_url": "https://checkpointspot.asia/event/icare-rx-charity-run-2027",
+    "sources": [
+      "CheckPointSpot (via Info Larian)"
+    ]
+  },
+  {
+    "title": "KL New Year Run 2027",
+    "date": "2027-01-03",
+    "date_display": "3rd Jan 2027",
+    "time": "",
+    "venue": "Dataran Merdeka, Kuala Lumpur",
+    "state": "Kuala Lumpur",
+    "type": "Road / Fun Run",
+    "distances": [],
+    "price": "",
+    "status": "Closed",
+    "source": "RaceXasia",
+    "registration_url": "https://www.racexasia.com/event/kl-new-year-run-2027-nykl27",
+    "sources": [
+      "RaceXasia"
+    ]
+  },
+  {
+    "title": "Matcha 5km Ipoh Fun Run",
+    "date": "2027-01-03",
+    "date_display": "Sun, 03 Jan 2027",
+    "time": "",
+    "venue": "Perak",
+    "state": "Perak",
+    "type": "Road / Fun Run",
+    "distances": [
+      "5KM"
+    ],
+    "price": "",
+    "status": "Open",
+    "source": "Info Larian Malaysia",
+    "registration_url": "http://t2u.asia/e/52980",
+    "sources": [
+      "Info Larian Malaysia"
+    ]
+  },
+  {
+    "title": "Melaka World Heritage Half Marathon Hey V Run 7.0",
+    "date": "2027-01-03",
+    "date_display": "Sun, 03 Jan 2027",
+    "time": "",
+    "venue": "Melaka",
+    "state": "Melaka",
+    "type": "Marathon / Half",
+    "distances": [
+      "21KM"
+    ],
+    "price": "",
+    "status": "Open",
+    "source": "CheckPointSpot (via Info Larian)",
+    "registration_url": "https://checkpointspot.asia/event/melaka-world-heritage-half-marathon27",
+    "sources": [
+      "CheckPointSpot (via Info Larian)"
+    ]
+  },
+  {
+    "title": "UiTM Ultra Vol 9",
+    "date": "2027-01-08",
+    "date_display": "8-10 Jan 2027",
+    "time": "",
+    "venue": "Malaysia (check event page)",
+    "state": "Malaysia",
+    "type": "Trail / Ultra",
+    "distances": [],
+    "price": "",
+    "status": "Closed",
+    "source": "Info Larian Malaysia",
+    "registration_url": "https://uitmultra.com/",
+    "sources": [
+      "Info Larian Malaysia"
+    ]
+  },
+  {
+    "title": "16 Sierra Candytopia Run",
+    "date": "2027-01-09",
+    "date_display": "Sat, 09 Jan 2027",
+    "time": "",
+    "venue": "Malaysia (check event page)",
+    "state": "Malaysia",
+    "type": "Road / Fun Run",
+    "distances": [],
+    "price": "",
+    "status": "Open",
+    "source": "JomRun",
+    "registration_url": "https://www.jomrun.com/event/16-Sierra-Candytopia-Run",
+    "sources": [
+      "JomRun"
+    ]
+  },
+  {
+    "title": "AZH New Year Charity Run",
+    "date": "2027-01-09",
+    "date_display": "Sat, 09 Jan 2027",
+    "time": "",
+    "venue": "Malaysia (check event page)",
+    "state": "Malaysia",
+    "type": "Road / Fun Run",
+    "distances": [],
+    "price": "",
+    "status": "Open",
+    "source": "CheckPointSpot (via Info Larian)",
+    "registration_url": "https://checkpointspot.asia/event/azh-new-year-charity-run27",
+    "sources": [
+      "CheckPointSpot (via Info Larian)"
+    ]
+  },
+  {
+    "title": "B-Quick Khao Yai Marathon",
+    "date": "2027-01-09",
+    "date_display": "9-10 Jan 2027",
+    "time": "",
+    "venue": "Malaysia (check event page)",
+    "state": "Malaysia",
+    "type": "Marathon / Half",
+    "distances": [
+      "42KM"
+    ],
+    "price": "",
+    "status": "Open",
+    "source": "Info Larian Malaysia",
+    "registration_url": "https://run.checkrace.com/event/kym27",
+    "sources": [
+      "Info Larian Malaysia"
     ]
   },
   {
@@ -468,6 +650,40 @@
     ]
   },
   {
+    "title": "Route 68 Ultra",
+    "date": "2027-01-13",
+    "date_display": "13-17 Jan 2027",
+    "time": "",
+    "venue": "Malaysia (check event page)",
+    "state": "Malaysia",
+    "type": "Trail / Ultra",
+    "distances": [],
+    "price": "",
+    "status": "Closed",
+    "source": "CheckPointSpot (via Info Larian)",
+    "registration_url": "https://checkpointspot.asia/event/route68-2027",
+    "sources": [
+      "CheckPointSpot (via Info Larian)"
+    ]
+  },
+  {
+    "title": "Blooming Butterfly Fun Run",
+    "date": "2027-01-17",
+    "date_display": "Sun, 17 Jan 2027",
+    "time": "",
+    "venue": "Malaysia (check event page)",
+    "state": "Malaysia",
+    "type": "Road / Fun Run",
+    "distances": [],
+    "price": "",
+    "status": "Open",
+    "source": "HeyJom (via Info Larian)",
+    "registration_url": "https://www.heyjom.com/event/blooming-butterfly-fun-run",
+    "sources": [
+      "HeyJom (via Info Larian)"
+    ]
+  },
+  {
     "title": "City Ride Edisi Ke-11",
     "date": "2027-01-17",
     "date_display": "Sun, 17 Jan 2027",
@@ -564,6 +780,148 @@
     ]
   },
   {
+    "title": "Puncak Alam Night Run",
+    "date": "2027-01-23",
+    "date_display": "Sat, 23 Jan 2027",
+    "time": "",
+    "venue": "Selangor",
+    "state": "Selangor",
+    "type": "Road / Fun Run",
+    "distances": [],
+    "price": "",
+    "status": "Open",
+    "source": "CheckPointSpot (via Info Larian)",
+    "registration_url": "https://checkpointspot.asia/event/puncak-alam-night-run-2027",
+    "sources": [
+      "CheckPointSpot (via Info Larian)"
+    ]
+  },
+  {
+    "title": "Tok Dun MD2 Challenge",
+    "date": "2027-01-23",
+    "date_display": "Sat, 23 Jan 2027",
+    "time": "",
+    "venue": "Malaysia (check event page)",
+    "state": "Malaysia",
+    "type": "Road / Fun Run",
+    "distances": [],
+    "price": "",
+    "status": "Open",
+    "source": "Info Larian Malaysia",
+    "registration_url": "https://kakirunning.my/event/tok-dun-md2-challenge/",
+    "sources": [
+      "Info Larian Malaysia"
+    ]
+  },
+  {
+    "title": "Twincity Marathon",
+    "date": "2027-01-23",
+    "date_display": "23-24 Jan 2027",
+    "time": "",
+    "venue": "Malaysia (check event page)",
+    "state": "Malaysia",
+    "type": "Marathon / Half",
+    "distances": [
+      "42KM"
+    ],
+    "price": "",
+    "status": "Closed",
+    "source": "Info Larian Malaysia",
+    "registration_url": "https://twincitymarathon.com/",
+    "sources": [
+      "Info Larian Malaysia"
+    ]
+  },
+  {
+    "title": "Bintulu Half Marathon",
+    "date": "2027-01-24",
+    "date_display": "Sun, 24 Jan 2027",
+    "time": "",
+    "venue": "Sarawak",
+    "state": "Sarawak",
+    "type": "Marathon / Half",
+    "distances": [
+      "21KM"
+    ],
+    "price": "",
+    "status": "Open",
+    "source": "JomRun",
+    "registration_url": "https://www.jomrun.com/event/Bintulu-Half-Marathon-2027-Powered-by-JomRun",
+    "sources": [
+      "JomRun"
+    ]
+  },
+  {
+    "title": "Costume Fun Run",
+    "date": "2027-01-24",
+    "date_display": "Sun, 24 Jan 2027",
+    "time": "",
+    "venue": "Malaysia (check event page)",
+    "state": "Malaysia",
+    "type": "Road / Fun Run",
+    "distances": [],
+    "price": "",
+    "status": "Open",
+    "source": "CheckPointSpot (via Info Larian)",
+    "registration_url": "https://checkpointspot.asia/event/costume-fun-run-2026",
+    "sources": [
+      "CheckPointSpot (via Info Larian)"
+    ]
+  },
+  {
+    "title": "Jesselton Half Marathon",
+    "date": "2027-01-24",
+    "date_display": "Sun, 24 Jan 2027",
+    "time": "",
+    "venue": "Malaysia (check event page)",
+    "state": "Malaysia",
+    "type": "Marathon / Half",
+    "distances": [
+      "21KM"
+    ],
+    "price": "",
+    "status": "Open",
+    "source": "Ticket2U (via Info Larian)",
+    "registration_url": "https://www.ticket2u.com.my/event/51688/jesselton-half-marathon-2027",
+    "sources": [
+      "Ticket2U (via Info Larian)"
+    ]
+  },
+  {
+    "title": "Larian Denai Gantok",
+    "date": "2027-01-24",
+    "date_display": "Sun, 24 Jan 2027",
+    "time": "",
+    "venue": "Malaysia (check event page)",
+    "state": "Malaysia",
+    "type": "Road / Fun Run",
+    "distances": [],
+    "price": "",
+    "status": "Open",
+    "source": "Info Larian Malaysia",
+    "registration_url": "https://www.timetrack.asia/larian-denai-gantok-ldg-2027/",
+    "sources": [
+      "Info Larian Malaysia"
+    ]
+  },
+  {
+    "title": "Lunar New Year Run",
+    "date": "2027-01-24",
+    "date_display": "Sun, 24 Jan 2027",
+    "time": "",
+    "venue": "Malaysia (check event page)",
+    "state": "Malaysia",
+    "type": "Road / Fun Run",
+    "distances": [],
+    "price": "",
+    "status": "Open",
+    "source": "HeyJom (via Info Larian)",
+    "registration_url": "https://www.heyjom.com/event/lunar-new-year-run-2027",
+    "sources": [
+      "HeyJom (via Info Larian)"
+    ]
+  },
+  {
     "title": "Melawati Run 2027",
     "date": "2027-01-24",
     "date_display": "24th Jan 2027",
@@ -624,6 +982,23 @@
       "RaceXasia"
     ],
     "reg_close_date": "2027-01-05"
+  },
+  {
+    "title": "Pirate Backyard Ultra Vol 5",
+    "date": "2027-01-29",
+    "date_display": "Fri, 29 Jan 2027",
+    "time": "",
+    "venue": "Malaysia (check event page)",
+    "state": "Malaysia",
+    "type": "Trail / Ultra",
+    "distances": [],
+    "price": "",
+    "status": "Closed",
+    "source": "CheckPointSpot (via Info Larian)",
+    "registration_url": "https://checkpointspot.asia/event/pirate-backyard-ultra-2027",
+    "sources": [
+      "CheckPointSpot (via Info Larian)"
+    ]
   },
   {
     "title": "SARUNG STRIDE & STRIVE",
@@ -872,7 +1247,14 @@
     "sources": [
       "RaceXasia"
     ],
-    "reg_close_date": "2026-12-31"
+    "reg_close_date": "2026-12-31",
+    "cutoffs": {
+      "21KM": 4.0,
+      "10KM": 2.0,
+      "5KM": 1.0
+    },
+    "cutoff_max_hours": 4.0,
+    "cutoff_display": "21KM: 4h · 10KM: 2h · 5KM: 1h"
   },
   {
     "title": "The Joker Virtual Run 2026",
@@ -1175,7 +1557,14 @@
       "RaceXasia",
       "Howei"
     ],
-    "reg_close_date": "2027-03-31"
+    "reg_close_date": "2027-03-31",
+    "cutoffs": {
+      "21KM": 4.0,
+      "10KM": 2.0,
+      "5KM": 1.5
+    },
+    "cutoff_max_hours": 4.0,
+    "cutoff_display": "21KM: 4h · 10KM: 2h · 5KM: 1.5h"
   },
   {
     "title": "MIRI MEOW RUN",
@@ -1298,7 +1687,14 @@
     "sources": [
       "RaceXasia"
     ],
-    "reg_close_date": "2027-05-31"
+    "reg_close_date": "2027-05-31",
+    "cutoffs": {
+      "21KM": 4.0,
+      "10KM": 2.0,
+      "5KM": 1.0
+    },
+    "cutoff_max_hours": 4.0,
+    "cutoff_display": "21KM: 4h · 10KM: 2h · 5KM: 1h"
   },
   {
     "title": "Perak Multisport Festival 2027 (Aquathlon)",
@@ -1383,7 +1779,91 @@
     "source": "JomRun",
     "registration_url": "https://www.jomrun.com/event/Miri-Half-Marathon-2027-Powered-By-JomRun",
     "sources": [
-      "JomRun"
+      "JomRun",
+      "Info Larian Malaysia"
+    ]
+  },
+  {
+    "title": "Muallim Cross Country Run",
+    "date": "2027-07-04",
+    "date_display": "Sun, 04 Jul 2027",
+    "time": "",
+    "venue": "Malaysia (check event page)",
+    "state": "Malaysia",
+    "type": "Road / Fun Run",
+    "distances": [],
+    "price": "",
+    "status": "TBA",
+    "source": "Info Larian Malaysia",
+    "registration_url": "https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html",
+    "sources": [
+      "Info Larian Malaysia"
+    ]
+  },
+  {
+    "title": "Pantai Remis Half Marathon",
+    "date": "2027-07-04",
+    "date_display": "Sun, 04 Jul 2027",
+    "time": "",
+    "venue": "Malaysia (check event page)",
+    "state": "Malaysia",
+    "type": "Marathon / Half",
+    "distances": [
+      "21KM"
+    ],
+    "price": "",
+    "status": "TBA",
+    "source": "Info Larian Malaysia",
+    "registration_url": "https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html",
+    "sources": [
+      "Info Larian Malaysia"
+    ]
+  },
+  {
+    "title": "Ipoh Half Marathon 2027",
+    "date": "2027-07-11",
+    "date_display": "11th Jul 2027",
+    "time": "",
+    "venue": "Kompleks Belia dan Sukan Negeri Perak",
+    "state": "Perak",
+    "type": "Marathon / Half",
+    "distances": [
+      "21KM",
+      "10KM",
+      "5KM"
+    ],
+    "price": "From RM 35",
+    "status": "Open",
+    "source": "RaceXasia",
+    "registration_url": "https://www.racexasia.com/event/ipoh-half-marathon-2027-iphm27",
+    "sources": [
+      "RaceXasia",
+      "Info Larian Malaysia"
+    ],
+    "reg_close_date": "2027-06-10",
+    "cutoffs": {
+      "21KM": 4.0,
+      "10KM": 2.0,
+      "5KM": 1.5
+    },
+    "cutoff_max_hours": 4.0,
+    "cutoff_display": "21KM: 4h · 10KM: 2h · 5KM: 1.5h"
+  },
+  {
+    "title": "Taman Botani Trail Run",
+    "date": "2027-07-11",
+    "date_display": "Sun, 11 Jul 2027",
+    "time": "",
+    "venue": "Malaysia (check event page)",
+    "state": "Malaysia",
+    "type": "Trail / Ultra",
+    "distances": [],
+    "price": "",
+    "status": "Open",
+    "source": "CheckPointSpot (via Info Larian)",
+    "registration_url": "https://checkpointspot.asia/event/taman-botani-trail-ultra-2027",
+    "sources": [
+      "CheckPointSpot (via Info Larian)"
     ]
   },
   {
@@ -1599,7 +2079,16 @@
     "registration_url": "https://howei.com/event_details/ultimatetrailsofpenang20267",
     "sources": [
       "Howei"
-    ]
+    ],
+    "cutoffs": {
+      "200KM": 62.0,
+      "100KM": 35.0,
+      "50KM": 16.0,
+      "25KM": 8.0,
+      "10KM": 4.0
+    },
+    "cutoff_max_hours": 62.0,
+    "cutoff_display": "200KM: 62h · 100KM: 35h · 50KM: 16h · 25KM: 8h · 10KM: 4h"
   },
   {
     "title": "ULTRA JERAI GEOPARK TRAIL 2027",
@@ -1622,6 +2111,61 @@
     "registration_url": "https://experiencenr.com/events/ultra-jerai-geopark-trail-2027",
     "sources": [
       "NR Global (ExperienceNR)"
+    ]
+  },
+  {
+    "title": "Trail Des Lenggeng",
+    "date": "2027-11-26",
+    "date_display": "26-28 Nov 2027",
+    "time": "",
+    "venue": "Malaysia (check event page)",
+    "state": "Malaysia",
+    "type": "Trail / Ultra",
+    "distances": [],
+    "price": "",
+    "status": "TBA",
+    "source": "Info Larian Malaysia",
+    "registration_url": "https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html",
+    "sources": [
+      "Info Larian Malaysia"
+    ]
+  },
+  {
+    "title": "Penang Bridge International Marathon",
+    "date": "2027-12-12",
+    "date_display": "Sun, 12 Dec 2027",
+    "time": "",
+    "venue": "Penang",
+    "state": "Penang",
+    "type": "Marathon / Half",
+    "distances": [
+      "42KM"
+    ],
+    "price": "",
+    "status": "TBA",
+    "source": "Info Larian Malaysia",
+    "registration_url": "https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html",
+    "sources": [
+      "Info Larian Malaysia"
+    ]
+  },
+  {
+    "title": "Muallim Half Marathon",
+    "date": "2027-12-19",
+    "date_display": "Sun, 19 Dec 2027",
+    "time": "",
+    "venue": "Malaysia (check event page)",
+    "state": "Malaysia",
+    "type": "Marathon / Half",
+    "distances": [
+      "21KM"
+    ],
+    "price": "",
+    "status": "Open",
+    "source": "AbsoluteGo (via Info Larian)",
+    "registration_url": "https://absolutego.my/event/muallim-half-marathon-2027",
+    "sources": [
+      "AbsoluteGo (via Info Larian)"
     ]
   }
 ]

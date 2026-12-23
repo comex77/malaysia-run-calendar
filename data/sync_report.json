@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-22T21:17:32.313968+00:00",
+  "fetched_at": "2026-12-23T05:58:05.901756+00:00",
   "sources": [
     {
       "name": "RaceXasia",
       "url": "https://www.racexasia.com/events",
       "status": "ok",
-      "count": 41
+      "count": 42
     },
     {
       "name": "NR Global (ExperienceNR)",
@@ -28,9 +28,8 @@
     {
       "name": "Info Larian Malaysia",
       "url": "https://infolarianmalaysia.blogspot.com/2026/07/2027-malaysia-event-running-calendar.html",
-      "status": "error",
-      "error": "HTTP Error 429: Too Many Requests",
-      "count": 0
+      "status": "ok",
+      "count": 174
     },
     {
       "name": "UTMB World",
@@ -67,7 +66,7 @@
       "count": 0
     }
   ],
-  "enriched_count": 44,
-  "raw_count": 85,
-  "deduped_count": 82
+  "enriched_count": 48,
+  "raw_count": 260,
+  "deduped_count": 232
 }
