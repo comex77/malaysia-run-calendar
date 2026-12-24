@@ -123,26 +123,6 @@
     ]
   },
   {
-    "title": "Decathlon Coalfields Retail Park Virtual Run",
-    "date": "2026-12-24",
-    "date_display": "Thu, 24 Dec 2026",
-    "time": "Anytime",
-    "venue": "Anywhere",
-    "state": "Virtual",
-    "type": "Virtual",
-    "distances": [
-      "10KM",
-      "5KM"
-    ],
-    "price": "From RM 15",
-    "status": "Open",
-    "source": "Howei",
-    "registration_url": "https://howei.com/event_details/decathloncoalfieldsretailparkvirtualrun",
-    "sources": [
-      "Howei"
-    ]
-  },
-  {
     "title": "Malaysia Dominator Virtual Marathon 2026",
     "date": "2026-12-25",
     "date_display": "25th Dec 2026",
@@ -624,10 +604,10 @@
     ]
   },
   {
-    "title": "Happy Steps Glow Walk 2027",
+    "title": "Happy Steps Glow Walk",
     "date": "2027-01-09",
-    "date_display": "9th Jan 2027",
-    "time": "06:00 PM",
+    "date_display": "Sat, 09 Jan 2027",
+    "time": "",
     "venue": "Malaysia (check event page)",
     "state": "Malaysia",
     "type": "Walk / Fun Run",
@@ -716,10 +696,10 @@
     ]
   },
   {
-    "title": "Chinese New Year Run 2027 Powered by JomRun®",
+    "title": "Chinese New Year Run",
     "date": "2027-01-10",
-    "date_display": "10th Jan 2027",
-    "time": "06:15 AM",
+    "date_display": "Sun, 10 Jan 2027",
+    "time": "",
     "venue": "Malaysia (check event page)",
     "state": "Malaysia",
     "type": "Road / Fun Run",
@@ -730,25 +710,6 @@
     "registration_url": "https://www.jomrun.com/event/Chinese-New-Year-Run-2027-Powered-by-JomRun",
     "sources": [
       "JomRun"
-    ]
-  },
-  {
-    "title": "City Ride Edisi Ke-11",
-    "date": "2027-01-10",
-    "date_display": "Sun, 10 Jan 2027",
-    "time": "7:00 AM",
-    "venue": "Padang Kota Lama",
-    "state": "Malaysia",
-    "type": "Multi-sport / Ride",
-    "distances": [
-      "45KM"
-    ],
-    "price": "From RM 20",
-    "status": "Open",
-    "source": "Howei",
-    "registration_url": "https://howei.com/event_details/cityrideedisike11",
-    "sources": [
-      "Howei"
     ]
   },
   {
@@ -968,6 +929,23 @@
     ]
   },
   {
+    "title": "RC Coaching 2027 Cycling Jersey",
+    "date": "2027-01-10",
+    "date_display": "10th Jan 2027",
+    "time": "",
+    "venue": "Malaysia",
+    "state": "Malaysia",
+    "type": "Multi-sport / Ride",
+    "distances": [],
+    "price": "From RM 10",
+    "status": "Open",
+    "source": "RaceXasia",
+    "registration_url": "https://www.racexasia.com/event/rc-coaching-2027-cycling-jersey-rccj27",
+    "sources": [
+      "RaceXasia"
+    ]
+  },
+  {
     "title": "SkyClimb - Penang Hill Hiking Challenge",
     "date": "2027-01-10",
     "date_display": "Sun, 10 Jan 2027",
@@ -1130,6 +1108,25 @@
     "registration_url": "https://www.jomrun.com/event/Kota-Kinabalu-Marathon-2027-Powered-By-JomRun",
     "sources": [
       "JomRun"
+    ]
+  },
+  {
+    "title": "Meow Run Shah Alam 2027",
+    "date": "2027-01-17",
+    "date_display": "Sun, 17 Jan 2027",
+    "time": "19:00-22:00",
+    "venue": "Bukit Jelutong Space U8",
+    "state": "Selangor",
+    "type": "Road / Fun Run",
+    "distances": [
+      "4KM"
+    ],
+    "price": "From RM 39",
+    "status": "Open",
+    "source": "Howei",
+    "registration_url": "https://howei.com/event_details/meowrunshahalam2027",
+    "sources": [
+      "Howei"
     ]
   },
   {
@@ -1380,7 +1377,7 @@
     "sources": [
       "RaceXasia"
     ],
-    "reg_close_date": "2027-01-15"
+    "reg_close_date": "2027-01-22"
   },
   {
     "title": "New Year Run - Taiping",
@@ -1496,10 +1493,10 @@
     ]
   },
   {
-    "title": "Ang Pau Run",
+    "title": "2027 Ang Pau Run",
     "date": "2027-01-30",
-    "date_display": "Sat, 30 Jan 2027",
-    "time": "",
+    "date_display": "30th Jan 2027",
+    "time": "07:00 PM",
     "venue": "Malaysia (check event page)",
     "state": "Malaysia",
     "type": "Road / Fun Run",
@@ -1560,6 +1557,7 @@
     "state": "Penang",
     "type": "Walk / Fun Run",
     "distances": [
+      "5KM",
       "3.5KM"
     ],
     "price": "From RM 35",
@@ -1766,7 +1764,8 @@
     "distances": [
       "21KM",
       "20KM",
-      "10KM"
+      "10KM",
+      "5KM"
     ],
     "price": "From RM 65",
     "status": "Open",
@@ -1936,6 +1935,25 @@
     "registration_url": "https://www.heyjom.com/event/pacemakers-anniversary-run-2027",
     "sources": [
       "HeyJom (via Info Larian)"
+    ]
+  },
+  {
+    "title": "Shine Charity Run & Bazaar",
+    "date": "2027-02-28",
+    "date_display": "Sun, 28 Feb 2027",
+    "time": "7.00 AM",
+    "venue": "Rumah Berhala Tow Boo Kong, Butterworth",
+    "state": "Penang",
+    "type": "Road / Fun Run",
+    "distances": [
+      "5KM"
+    ],
+    "price": "From RM 10",
+    "status": "Open",
+    "source": "Howei",
+    "registration_url": "https://howei.com/event_details/shinecharityrunbazaar",
+    "sources": [
+      "Howei"
     ]
   },
   {
@@ -2239,25 +2257,6 @@
     ]
   },
   {
-    "title": "Merchandise Cybercity Half Marathon 2027",
-    "date": "2027-04-04",
-    "date_display": "4th Apr 2027",
-    "time": "04:00 AM",
-    "venue": "Malaysia (check event page)",
-    "state": "Malaysia",
-    "type": "Marathon / Half",
-    "distances": [
-      "21KM"
-    ],
-    "price": "",
-    "status": "Open",
-    "source": "JomRun",
-    "registration_url": "https://www.jomrun.com/event/Merchandise-Cybercity-Half-Marathon-2027",
-    "sources": [
-      "JomRun"
-    ]
-  },
-  {
     "title": "Selama Ultra ( Howei / TimeTrack / CPS ) (Highlight)",
     "date": "2027-04-08",
     "date_display": "8-11 Apr 2027",
@@ -2324,6 +2323,23 @@
     "sources": [
       "JomRun",
       "Info Larian Malaysia"
+    ]
+  },
+  {
+    "title": "Hello Kitty Run Powered by JomRun® - Melbourne",
+    "date": "2027-04-11",
+    "date_display": "11th Apr 2027",
+    "time": "07:00 AM",
+    "venue": "Malaysia (check event page)",
+    "state": "Malaysia",
+    "type": "Road / Fun Run",
+    "distances": [],
+    "price": "",
+    "status": "Open",
+    "source": "JomRun",
+    "registration_url": "https://www.jomrun.com/event/Hello-Kitty-Run-Powered-by-JomRun-Melbourne",
+    "sources": [
+      "JomRun"
     ]
   },
   {
@@ -2398,6 +2414,23 @@
     "registration_url": "https://www.heyjom.com/event/run-for-hopes-charity-fun-run-2027",
     "sources": [
       "HeyJom (via Info Larian)"
+    ]
+  },
+  {
+    "title": "Hello Kitty Run Powered by JomRun® - Sydney",
+    "date": "2027-04-18",
+    "date_display": "18th Apr 2027",
+    "time": "08:15 AM",
+    "venue": "Malaysia (check event page)",
+    "state": "Malaysia",
+    "type": "Road / Fun Run",
+    "distances": [],
+    "price": "",
+    "status": "Open",
+    "source": "JomRun",
+    "registration_url": "https://www.jomrun.com/event/Hello-Kitty-Run-Powered-by-JomRun-Sydney",
+    "sources": [
+      "JomRun"
     ]
   },
   {
@@ -2521,10 +2554,10 @@
     ]
   },
   {
-    "title": "Georgetown Half Marathon 2027 Powered by JomRun®",
+    "title": "Georgetown Half Marathon",
     "date": "2027-04-25",
-    "date_display": "25th Apr 2027",
-    "time": "03:30 AM",
+    "date_display": "Sun, 25 Apr 2027",
+    "time": "",
     "venue": "Penang",
     "state": "Penang",
     "type": "Marathon / Half",
@@ -2681,6 +2714,23 @@
     "registration_url": "https://emas.etranspay.com/emas/portal/event/watergate-2027-14th-edition",
     "sources": [
       "Info Larian Malaysia"
+    ]
+  },
+  {
+    "title": "Kaamatan Fun Run 2027 Powered by JomRun® - Kota Kinabalu",
+    "date": "2027-05-02",
+    "date_display": "2nd May 2027",
+    "time": "05:30 AM",
+    "venue": "Sabah",
+    "state": "Sabah",
+    "type": "Road / Fun Run",
+    "distances": [],
+    "price": "",
+    "status": "Open",
+    "source": "JomRun",
+    "registration_url": "https://www.jomrun.com/event/Kaamatan-Fun-Run-2027-Powered-by-JomRun",
+    "sources": [
+      "JomRun"
     ]
   },
   {
@@ -3718,6 +3768,38 @@
     ]
   },
   {
+    "title": "PJ Half Marathon 2027",
+    "date": "2027-08-08",
+    "date_display": "8th Aug 2027",
+    "time": "",
+    "venue": "Laman MBPJ, Petaling Jaya",
+    "state": "Selangor",
+    "type": "Marathon / Half",
+    "distances": [
+      "30KM",
+      "21KM",
+      "10KM",
+      "5KM",
+      "1KM"
+    ],
+    "price": "From RM 45",
+    "status": "Open",
+    "source": "RaceXasia",
+    "registration_url": "https://www.racexasia.com/event/pj-half-marathon-2027-hmpj27",
+    "sources": [
+      "RaceXasia"
+    ],
+    "reg_close_date": "2027-06-30",
+    "cutoffs": {
+      "30KM": 5.0,
+      "21KM": 4.0,
+      "10KM": 2.0,
+      "5KM": 1.0
+    },
+    "cutoff_max_hours": 5.0,
+    "cutoff_display": "30KM: 5h · 21KM: 4h · 10KM: 2h · 5KM: 1h"
+  },
+  {
     "title": "Sarawak Energy Marathon",
     "date": "2027-08-08",
     "date_display": "Sun, 08 Aug 2027",
@@ -4361,6 +4443,23 @@
     "registration_url": "https://absolutego.my/event/muallim-half-marathon-2027",
     "sources": [
       "AbsoluteGo (via Info Larian)"
+    ]
+  },
+  {
+    "title": "THE SILENT RUN 6.0 KUCHING 2027",
+    "date": null,
+    "date_display": "0 KUCHING 2027",
+    "time": "06:00 AM",
+    "venue": "Sarawak",
+    "state": "Sarawak",
+    "type": "Road / Fun Run",
+    "distances": [],
+    "price": "",
+    "status": "Open",
+    "source": "JomRun",
+    "registration_url": "https://www.jomrun.com/event/THE-SILENT-RUN-6.0-KUCHING-2027",
+    "sources": [
+      "JomRun"
     ]
   }
 ]
