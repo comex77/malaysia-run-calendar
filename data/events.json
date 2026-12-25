@@ -142,6 +142,25 @@
     ]
   },
   {
+    "title": "Coffee Ground Art & Christmas Party",
+    "date": "2026-12-26",
+    "date_display": "Sat, 26 Dec 2026",
+    "time": "15:00",
+    "venue": "St. Nicholas Home Cafe",
+    "state": "Malaysia",
+    "type": "Road / Fun Run",
+    "distances": [
+      "5KM"
+    ],
+    "price": "",
+    "status": "Open",
+    "source": "Howei",
+    "registration_url": "https://howei.com/event_details/coffeegroundartchristmasparty",
+    "sources": [
+      "Howei"
+    ]
+  },
+  {
     "title": "OG 8th Anniversary Run - Bukit Mertajam",
     "date": "2026-12-27",
     "date_display": "27th Dec 2026",
@@ -411,6 +430,23 @@
     "date": "2027-01-02",
     "date_display": "Sat, 02 Jan 2027",
     "time": "",
+    "venue": "Kedah",
+    "state": "Kedah",
+    "type": "Road / Fun Run",
+    "distances": [],
+    "price": "",
+    "status": "Open",
+    "source": "JomRun",
+    "registration_url": "https://www.jomrun.com/event/New-Year-Run-2027-Alor-Setar",
+    "sources": [
+      "JomRun"
+    ]
+  },
+  {
+    "title": "New Year Run 2027 - Alor Setar",
+    "date": "2027-01-02",
+    "date_display": "2nd Jan 2027",
+    "time": "07:00 AM",
     "venue": "Kedah",
     "state": "Kedah",
     "type": "Road / Fun Run",
@@ -1111,25 +1147,6 @@
     ]
   },
   {
-    "title": "Meow Run Shah Alam 2027",
-    "date": "2027-01-17",
-    "date_display": "Sun, 17 Jan 2027",
-    "time": "19:00-22:00",
-    "venue": "Bukit Jelutong Space U8",
-    "state": "Selangor",
-    "type": "Road / Fun Run",
-    "distances": [
-      "4KM"
-    ],
-    "price": "From RM 39",
-    "status": "Open",
-    "source": "Howei",
-    "registration_url": "https://howei.com/event_details/meowrunshahalam2027",
-    "sources": [
-      "Howei"
-    ]
-  },
-  {
     "title": "Nasi Lemak New Year Run - Miri",
     "date": "2027-01-17",
     "date_display": "Sun, 17 Jan 2027",
@@ -1764,8 +1781,7 @@
     "distances": [
       "21KM",
       "20KM",
-      "10KM",
-      "5KM"
+      "10KM"
     ],
     "price": "From RM 65",
     "status": "Open",
@@ -2077,12 +2093,13 @@
     "state": "Malaysia",
     "type": "Road / Fun Run",
     "distances": [
+      "10KM",
       "5KM"
     ],
     "price": "From RM 39",
     "status": "Open",
     "source": "Howei",
-    "registration_url": "https://howei.com/event_details/rayarun27",
+    "registration_url": "https://howei.com/event_details/rayarun2",
     "sources": [
       "Howei",
       "Info Larian Malaysia"

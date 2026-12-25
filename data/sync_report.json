@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T21:09:45.766068+00:00",
+  "fetched_at": "2026-12-25T21:11:06.051140+00:00",
   "sources": [
     {
       "name": "RaceXasia",
@@ -23,7 +23,7 @@
       "name": "JomRun",
       "url": "https://www.jomrun.com/events",
       "status": "ok",
-      "count": 10
+      "count": 11
     },
     {
       "name": "Info Larian Malaysia",
@@ -68,6 +68,6 @@
   ],
   "enriched_count": 51,
   "overrides_applied": 6,
-  "raw_count": 265,
-  "deduped_count": 237
+  "raw_count": 266,
+  "deduped_count": 238
 }
